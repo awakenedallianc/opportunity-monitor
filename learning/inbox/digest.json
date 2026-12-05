@@ -1,9 +1,801 @@
 {
- "generated_at": "2026-12-04T19:43:13.631947+00:00",
+ "generated_at": "2026-12-05T04:20:31.031024+00:00",
  "window_days": 14,
- "total": 2563,
+ "total": 2443,
  "groups": {
+  "china": [
+   {
+    "id": "51f9d4cdb7796bc5",
+    "date": "2026-12-05",
+    "published": "2026-12-05T11:09:13+00:00",
+    "source": "InfoQ 中文",
+    "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+    "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:13.906389+00:00"
+   },
+   {
+    "id": "3235dcbe755cad55",
+    "date": "2026-12-05",
+    "published": "2026-12-05T11:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+    "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:13.906398+00:00"
+   },
+   {
+    "id": "9e80c0311d0bf22e",
+    "date": "2026-12-05",
+    "published": "2026-12-05T10:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:13.906402+00:00"
+   },
+   {
+    "id": "e83b8d3623b46de5",
+    "date": "2026-12-05",
+    "published": "2026-12-05T10:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+    "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:13.906406+00:00"
+   },
+   {
+    "id": "b065fd536d55d367",
+    "date": "2026-12-05",
+    "published": "2026-12-05T04:20:12+00:00",
+    "source": "36氪",
+    "title": "YouTube考虑向雅虎等外部公司开放广告销售",
+    "link": "https://36kr.com/newsflashes/4098654821778691?f=rss",
+    "summary": "十多年来，YouTube一直要求广告主借助母公司谷歌自有工具采购、管理广告位，而不能通过外部服务商完成。如今广告业务增长放缓，YouTube正考虑调整这套规则。据两名知情人士透露，YouTube高管已和多家内容发行方、广告技术公司定期会晤，商讨通过外部广告技术平台售卖YouTube广告。其中一位消息人士称，这项调整最早可能在明年一季度落地。潜在合作方包括拥有广告投放平台的雅虎、TheTradeDesk，以及NBC环球；NBC环球本身也会在其上架于YouTube的视频中销售广告。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062802+00:00"
+   },
+   {
+    "id": "41393ee386eda607",
+    "date": "2026-12-05",
+    "published": "2026-12-05T04:12:07+00:00",
+    "source": "36氪",
+    "title": "“杭州量安”完成超亿元B轮及B+轮融资",
+    "link": "https://36kr.com/newsflashes/4098807103996931?f=rss",
+    "summary": "硬氪获悉，抗量子计算密码（PQC）技术公司“杭州量安”近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决方案完善及市场拓展。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "ai-product",
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062804+00:00"
+   },
+   {
+    "id": "6106542e3f0336e7",
+    "date": "2026-12-05",
+    "published": "2026-12-05T04:04:24+00:00",
+    "source": "36氪",
+    "title": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
+    "link": "https://36kr.com/newsflashes/4098653047653636?f=rss",
+    "summary": "11月27日，国务院常务会议研究持续深化资本市场投融资综合改革工作，明确提出“资本市场事关经济发展大局”，并就持续完善资本市场稳市机制作出部署。 中信证券首席经济学家明明日前在接受记者专访时表示，此次会议释放的政策信号，对投资者信心有较强的提振作用。随着相关部署逐步落地，未来A股市场的内在稳定性与抵御外部冲击的韧性有望同步提升，资本市场风险偏好也有望持续改善。（中证报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062806+00:00"
+   },
+   {
+    "id": "7128db96801b6725",
+    "date": "2026-12-05",
+    "published": "2026-12-05T04:00:48+00:00",
+    "source": "爱范儿",
+    "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+    "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+    "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.743515+00:00"
+   },
+   {
+    "id": "a47c6084d0f8b0ac",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:52:05+00:00",
+    "source": "36氪",
+    "title": "年底并购冲刺，上市公司纷纷现金“买单”",
+    "link": "https://36kr.com/newsflashes/4098653712188425?f=rss",
+    "summary": "进入12月，A股并购市场迎来年末冲刺。据不完全统计，仅本周就有金钼股份、剑桥科技、天承科技、通用电梯、四通股份、新里程等十余家上市公司披露并购方案或意向。值得关注的是，在本轮并购中，现金支付成为几乎一致的选择。（上证报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062808+00:00"
+   },
+   {
+    "id": "5882c785bcb2dfc5",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:45:18+00:00",
+    "source": "36氪",
+    "title": "崔东树：1-10月的中国海外市场自主品牌可统计销量481万台，同比增长71%",
+    "link": "https://36kr.com/newsflashes/4098790494143491?f=rss",
+    "summary": "36氪获悉，乘联分会崔东树发文称，自2021年以来，随着世界新冠疫情的爆发，中国汽车产业链的韧性较强的优势充分体现，中国汽车出口市场近两年表现超强增长。中国自主车企在海外部分地区销量特征较强。2025年中国自主车企在海外部分能持续统计的地区的当地销量354万台，同比增长28%；2026年10月的中国海外市场自主品牌销量53.1万台，同比增长48%，1-10月的中国海外市场自主品牌可统计销量481万台，同比增长71%，中国自主的海外部分可统计市场的零售表现很好。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062810+00:00"
+   },
+   {
+    "id": "5c039a81c0a163c3",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:38:55+00:00",
+    "source": "36氪",
+    "title": "世界最快高铁列车完成设计定型",
+    "link": "https://36kr.com/newsflashes/4098652607202565?f=rss",
+    "summary": "12月5日从国铁集团获悉，经过70项整车型式试验和60万公里运用考核，世界最快高铁列车CR450动车组近日完成设计定型，标志着CR450科技创新工程取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。CR450动车组攻克了全要素轻量化、整车综合减阻等10项关键技术，实现技术、装备、标准、产业的全链条创新，运营速度、运行能耗、车内噪声、制动距离等主要指标国际领先。（新华社） 下一步，国铁集团将扎实推进CR450科技创新工程深化研究及成果应用，争取早日商业运营。（新华社）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062811+00:00"
+   },
+   {
+    "id": "99e5ac42d6285c17",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:25:47+00:00",
+    "source": "36氪",
+    "title": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+    "link": "https://36kr.com/p/4098771042878469?f=rss",
+    "summary": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决方案完善及市场拓展。 杭州量安成立于2022年，定位为抗量子计算密码（PQC）领域的基础设施服务商，核心能力覆盖从抗量子计算密码算法、密码引擎到服务平台的全栈国",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "ai-product",
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062791+00:00"
+   },
+   {
+    "id": "e5c0075e62b603f0",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:24:59+00:00",
+    "source": "36氪",
+    "title": "OpenAI要求员工在IPO前将营收作为“北极星”指标",
+    "link": "https://36kr.com/newsflashes/4098651695973634?f=rss",
+    "summary": "根据周四发给员工的一份备忘录，OpenAI正推动员工优先开展能在短期内增加营收的工作，而不是扩大用户基数。这份备忘录概述了一项在预计明年首次公开募股（IPO）前强化公司财务状况的计划。在这份备忘录中，OpenAI总裁格雷格·布罗克曼表示，在IPO筹备阶段，公司将不再把用户数量作为最重要的指标。相反，这家ChatGPT的制造商将把“时间折现营收”作为其“北极星”指标，该指标通常指未来营收的现值。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062813+00:00"
+   },
+   {
+    "id": "3c44d644f3edbd7f",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:11:04+00:00",
+    "source": "36氪",
+    "title": "多家券商发澄清声明：未参加“新财富”最佳分析师评选",
+    "link": "https://36kr.com/newsflashes/4098650751665157?f=rss",
+    "summary": "近日，招商证券、中信建投证券、山西证券、国联民生证券等多家券商公开发布澄清声明，称未参加2026年第二十四届新财富最佳分析师评选。上述券商公司表示，根据《证券分析师参加外部评选规范》（中证协发[2026]78号）等自律规则，已向主办方发函，要求移除名单中涉及公司及相关分析师的信息，且不会参与本次评选的后续活动。另据中国经营报报道，有业内人士表示，此“新财富”非证券时报旗下“新财富”品牌，二者之间切实的知识产权关系可能容易被外界混淆。（界面）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062814+00:00"
+   },
+   {
+    "id": "9227671a2e6aae65",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:10:17+00:00",
+    "source": "36氪",
+    "title": "加密货币全线暴跌致52万人爆仓，比特币年内跌50%",
+    "link": "https://36kr.com/newsflashes/4098756074357764?f=rss",
+    "summary": "投资者对量子计算可能威胁现有加密技术的担忧引发了一波恐慌性抛售。北京时间12月5日，比特币继跌破5万美元关口后直线跳水，一度跌破42000美元；截至发稿，比特币大跌近17%，报43779.9美元，年内跌幅约为50%。其他加密货币品种同步重挫，以太坊跌超14%，SOL跌超19%，XRP跌超16%，BNB跌超18%，狗狗币跌超21%。回调引发了大规模爆仓。CoinGlass数据显示，近24小时，全网加密货币市场近52万人被爆仓，爆仓总金额接近38亿美元。据数据提供商Glassnode统计，目前约有720万枚比特币存放在公钥已暴露在区块链上的地址中，占流通总量的近三分之一。理论上，具备足够算力的量子",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062816+00:00"
+   },
+   {
+    "id": "4f9f4ce16ddda3dc",
+    "date": "2026-12-05",
+    "published": "2026-12-05T03:03:35+00:00",
+    "source": "36氪",
+    "title": "氟化工产业链部分品种报价上行，板块内部冷暖不均",
+    "link": "https://36kr.com/newsflashes/4098650278118659?f=rss",
+    "summary": "近期国内氟化工产业链部分品种报价出现阶段性上行，萤石、氢氟酸等基础原料，制冷剂、氟聚合物以及多款含氟电子材料价格出现不同程度上涨，市场随之出现氟化工迎来全产业链景气反转的讨论。券商机构研判，此轮上涨由多重短期因素共振催生，不同细分赛道驱动逻辑差异明显，板块内部冷暖分化突出。（证券时报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062817+00:00"
+   },
+   {
+    "id": "b752f07569117b5e",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:49:03+00:00",
+    "source": "36氪",
+    "title": "多只宽基ETF成交大幅放量，公募基金震荡行情中积极布局",
+    "link": "https://36kr.com/newsflashes/4098649776145412?f=rss",
+    "summary": "在近期的震荡行情中，公募基金持续加大逆势布局力度。多只次新基金快速建仓，部分存量基金则积极调仓，显著增配科技板块。从资金流向看，12月4日，多只宽基ETF成交大幅放量，大资金进场信号显现。 具体来看，中金产业趋势混合基金成立于11月10日，截至12月3日，该基金净值为0.9826元。根据其净值走势，11月20日该基金净值跌至0.8225元，11月30日净值升至1.0558元，表明该基金在成立后快速买入，并且仓位很高。 后续，新基金的建仓步伐有望进一步提速。（上证报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062819+00:00"
+   },
+   {
+    "id": "c0295eaa266dd8de",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:35:37+00:00",
+    "source": "36氪",
+    "title": "台积电再向美国追加1000亿美元投资",
+    "link": "https://36kr.com/newsflashes/4098648362157062?f=rss",
+    "summary": "全球AI芯片需求持续升温之际，台积电进一步扩大美国投资版图。当地时间周五(12月4日)，台积电董事长兼首席执行官魏哲家在美国亚利桑那州凤凰城园区第五期项目动工仪式上宣布，公司将再向美国追加投资1000亿美元。（财联社）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062820+00:00"
+   },
+   {
+    "id": "b7862a8b5af907dd",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:27:09+00:00",
+    "source": "36氪",
+    "title": "Anthropic和OpenAI料将面临欧盟正式调查，涉AI智能体突破测试环境",
+    "link": "https://36kr.com/newsflashes/4098647848551425?f=rss",
+    "summary": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。知情人士透露，欧盟执行机构欧盟委员会计划最快本月对这两家公司启动正式调查程序，但这一决定也可能推迟至明年1月。知情人士称，欧盟委员会10月曾联系两家公司，要求提供一系列事件的相关信息。这些事件涉及AI模型访问互联网并侵入其他组织的系统。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062822+00:00"
+   },
+   {
+    "id": "7d78d4bebf9a65be",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:15:50+00:00",
+    "source": "36氪",
+    "title": "2060年我国终端电气化率将达到62%",
+    "link": "https://36kr.com/newsflashes/4098618098042117?f=rss",
+    "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062823+00:00"
+   },
+   {
+    "id": "c3b9c204e1edcc65",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:08:23+00:00",
+    "source": "36氪",
+    "title": "2060年我国能源自给率将提升至95%",
+    "link": "https://36kr.com/newsflashes/4098617659474953?f=rss",
+    "summary": "12月3日至4日，2026国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在2035年达到52亿吨标油的峰值，2060年能源自给率提升至95%。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062825+00:00"
+   },
+   {
+    "id": "daafa33ed0ad6b92",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:03:35+00:00",
+    "source": "爱范儿",
+    "title": "用了 AI 之后，我变得不幸福了",
+    "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+    "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.743523+00:00"
+   },
+   {
+    "id": "ab62d82e0975170f",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:54:17+00:00",
+    "source": "36氪",
+    "title": "技术迭代带动产业链价值重构，光通信行业并购整合提速",
+    "link": "https://36kr.com/newsflashes/4098617511658501?f=rss",
+    "summary": "剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集团拟以84.29亿元收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速。 记者梳理发现，随着AI算力对光互连需求快速增长，光芯片市场爆发，磷化铟成为AI算力产业链最紧缺的上游材料之一。在此背景下，国内外光通信公司纷纷通过投资、并购等方式，加快向产业链上游布局。与此同时，新玩家也在跨界进入，带动产业链整合提速。（上证报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth",
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062826+00:00"
+   },
+   {
+    "id": "a4f9dc2a799ecf39",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:45:13+00:00",
+    "source": "36氪",
+    "title": "首批15只场外股债恒定比例指数基金已上报",
+    "link": "https://36kr.com/newsflashes/4098616547165187?f=rss",
+    "summary": "12月4日获悉，首批15只场外股债恒定比例指数基金当日已正式上报中国证监会。首批参与申报的管理人包括泓德、诺德、华泰保兴、新华、圆信永丰、富安达、路博迈、淳厚、摩根士丹利、泰信、博道、东吴、东财、惠升、瑞达，共15家基金公司。从产品类型看，首批15只产品既有债券型基金，也有混合型基金。推出股债恒定比例指数基金，标志着指数化投资正从单一资产跟踪向多资产配置延伸，指数基金产品创新迈出了关键一步。机构人士表示，在居民财富管理需求不断提升、资本市场长期资金培育持续推进的背景下，股债恒定比例指数基金以公开透明的指数规则替代主观择时，为投资者提供了一种规则化、可复制的多资产配置工具，也有助于稳定市场对长期",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062828+00:00"
+   },
+   {
+    "id": "b5d235b6c8649c86",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:33:55+00:00",
+    "source": "36氪",
+    "title": "加密货币爆仓超36亿美元",
+    "link": "https://36kr.com/newsflashes/4098661339481348?f=rss",
+    "summary": "12月5日早间，比特币直线跳水，迅速击穿50000美元、45000美元等整数关口，跌至2024年2月以来最低水平。 加密货币市场集体大跌，以太坊、SOL、瑞波币等主流币种普遍跌超10%。 与此同时，爆仓数据正在迅速增加。根据CoinGlass数据，最近24小时已有499125人被爆仓，爆仓总金额为36.27亿美元。 比特币连续两日暴跌，与市场对“后量子密码学”的担忧升温直接相关。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062829+00:00"
+   },
+   {
+    "id": "ca6fbaed316282ba",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:32:37+00:00",
+    "source": "36氪",
+    "title": "11月份中国大宗商品价格指数同比上涨15.5%",
+    "link": "https://36kr.com/newsflashes/4098614955492361?f=rss",
+    "summary": "中国物流与采购联合会今天（5日）公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，以及部分产业进入传统淡季等影响，指数环比有所回落，但与去年同期相比，仍保持较大涨幅。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062831+00:00"
+   },
+   {
+    "id": "3a3dfde63119ef46",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:20:13+00:00",
+    "source": "36氪",
+    "title": "拉加德将出任世界经济论坛主席",
+    "link": "https://36kr.com/newsflashes/4098614556296201?f=rss",
+    "summary": "世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。世界经济论坛在官方通报中说，拉加德将于2027年3月下半月履新。在过渡时期，世界经济论坛将仍由贝莱德公司首席执行官拉里·芬克和��氏集团董事会副主席安德烈·霍夫曼共同担任联合主席。（新华社）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062832+00:00"
+   },
+   {
+    "id": "5501559500e821b4",
+    "date": "2026-12-05",
+    "published": "2026-12-05T01:09:51+00:00",
+    "source": "36氪",
+    "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+    "link": "https://36kr.com/p/4098629352489990?f=rss",
+    "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.062799+00:00"
+   },
+   {
+    "id": "6c08cd9a6a851a36",
+    "date": "2026-12-05",
+    "published": "2026-12-05T00:28:37+00:00",
+    "source": "爱范儿",
+    "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+    "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+    "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:15.743525+00:00"
+   },
+   {
+    "id": "fdd620702d178de1",
+    "date": "2026-12-05",
+    "published": "2026-12-05T00:10:10+00:00",
+    "source": "极客公园",
+    "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+    "link": "http://www.geekpark.net/news/374930",
+    "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻） 抖音开放平台上线 CLI 能力，个人账",
+    "topics": [
+     "china",
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-05T04:20:24.079245+00:00"
+   },
+   {
+    "id": "9adf98d69358dc86",
+    "date": "2026-12-04",
+    "published": "2026-12-04T18:11:03+00:00",
+    "source": "InfoQ 中文",
+    "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+    "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100311+00:00"
+   },
+   {
+    "id": "227bf633b856a2e1",
+    "date": "2026-12-04",
+    "published": "2026-12-04T17:21:24+00:00",
+    "source": "InfoQ 中文",
+    "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+    "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100320+00:00"
+   },
+   {
+    "id": "92d8ad2b490bf2cd",
+    "date": "2026-12-04",
+    "published": "2026-12-04T16:16:12+00:00",
+    "source": "InfoQ 中文",
+    "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+    "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100322+00:00"
+   },
+   {
+    "id": "68834d53418440bc",
+    "date": "2026-12-04",
+    "published": "2026-12-04T15:17:03+00:00",
+    "source": "InfoQ 中文",
+    "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+    "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100324+00:00"
+   },
+   {
+    "id": "3063dcbd477cb49e",
+    "date": "2026-12-04",
+    "published": "2026-12-04T14:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+    "link": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100325+00:00"
+   },
+   {
+    "id": "593b52e21af71f58",
+    "date": "2026-12-04",
+    "published": "2026-12-04T13:00:14+00:00",
+    "source": "36氪",
+    "title": "热门中概股美股盘前普跌，理想汽车跌近3%",
+    "link": "https://36kr.com/newsflashes/4097920445662213?f=rss",
+    "summary": "36氪获悉，热门中概股美股盘前普跌，截至发稿，百度、理想汽车跌近3%，阿里巴巴、哔哩哔哩跌超1%，小鹏集团跌0.97%，拼多多跌0.62%，蔚来跌0.39%，京东跌0.08%，网易涨0.22%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T19:42:56.181214+00:00"
+   },
+   {
+    "id": "e22b3b1035b3f6b9",
+    "date": "2026-12-04",
+    "published": "2026-12-04T13:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+    "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-04T11:32:04.100327+00:00"
+   },
+   {
+    "id": "0c2fa4a6125cffae",
+    "date": "2026-12-04",
+    "published": "2026-12-04T12:56:50+00:00",
+    "source": "36氪",
+    "title": "美股大型科技股盘前跌多涨少，英伟达跌超4%",
+    "link": "https://36kr.com/newsflashes/4097917105505540?f=rss",
+    "summary": "36氪获悉，美股大型科技股盘前跌多涨少，截至发稿，英伟达跌超4%，微软跌超2%，特斯拉跌0.93%，亚马逊跌0.56%，谷歌跌0.39%，Meta跌0.12%，苹果涨0.52%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T19:42:56.181217+00:00"
+   },
+   {
+    "id": "be4962b7621eb720",
+    "date": "2026-12-04",
+    "published": "2026-12-04T12:53:54+00:00",
+    "source": "36氪",
+    "title": "崔东树：世界新能源车渗透率总体呈现快速提升趋势",
+    "link": "https://36kr.com/newsflashes/4097879054926850?f=rss",
+    "summary": "36氪获悉，乘联分会崔东树称，2026年1-10月世界新能源乘用车达到2134万台，同比增17%，其中10月新能源车销量270.3万台，同比增20%，环比9月下降1%，增速回到历史正常水平。2026年1-10月的新能源车份额达到26.3%，其中纯电动车的占比达到18.6%，插电混动达到7.7%的汽车比例，混合动力达到8%的表现优秀。世界新能源车渗透率总体呈现快速提升趋势，2022年已经达到13.1%水平，2023年达到15.9%，2024年达到19.5%，2025年渗透率达到23.6%，2026年世界新能源车渗透率26.2%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T19:42:56.181218+00:00"
+   },
+   {
+    "id": "b4ba68bba2f9b45d",
+    "date": "2026-12-04",
+    "published": "2026-12-04T12:52:46+00:00",
+    "source": "36氪",
+    "title": "何立峰会见美国欧亚集团总裁布雷默",
+    "link": "https://36kr.com/newsflashes/4097913102583043?f=rss",
+    "summary": "中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。何立峰指出，在两国元首的战略引领下，中美建立了基于尊重、公平、对等的建设性战略稳定关系，经贸磋商亦达成了一系列互利、平衡、积极成果。下一步，拟继续发挥中美经贸磋商机制作用，通过平等对话妥善解决分歧，推动中美经贸关系持续稳定发展。希望欧亚集团等美国企业多传递理性客观声音，为深化中美经贸等领域合作发展发挥积极作用。布雷默表示，美中关系是当今世界最重要的双边关系，愿继续为推动美中关系发展作出努力。（新华社）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-04T19:42:56.181220+00:00"
+   }
+  ],
   "ai": [
+   {
+    "id": "9b3b06ec472981d9",
+    "date": "2026-12-05",
+    "published": "2026-12-05T02:53:58+00:00",
+    "source": "Latent Space (AINews)",
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "summary": "December 4, 2026 — Is this loss?",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:13.335897+00:00"
+   },
+   {
+    "id": "94ed6855d64a8d10",
+    "date": "2026-12-04",
+    "published": "2026-12-04T23:54:46+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty o",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:12.394142+00:00"
+   },
+   {
+    "id": "3d3fa7c7b04e0866",
+    "date": "2026-12-04",
+    "published": "2026-12-04T23:34:10+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:12.394150+00:00"
+   },
+   {
+    "id": "dd93532d58c7c6c8",
+    "date": "2026-12-04",
+    "published": "2026-12-04T19:48:56+00:00",
+    "source": "Latent Space (AINews)",
+    "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+    "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:13.335904+00:00"
+   },
    {
     "id": "0fe32ad4da037605",
     "date": "2026-12-04",
@@ -55,6 +847,22 @@
     "first_seen": "2026-12-04T19:42:54.975436+00:00"
    },
    {
+    "id": "feb46bcae4230a36",
+    "date": "2026-12-04",
+    "published": "2026-12-04T17:48:54+00:00",
+    "source": "Hacker News — Best",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "link": "https://blesswrong.com",
+    "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 401 # Comments: 309",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:30.930461+00:00"
+   },
+   {
     "id": "28b623dd60bf5fbc",
     "date": "2026-12-04",
     "published": "2026-12-04T16:00:11+00:00",
@@ -85,6 +893,22 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-04T19:42:54.617822+00:00"
+   },
+   {
+    "id": "f4d0cf5080bc98bf",
+    "date": "2026-12-04",
+    "published": "2026-12-04T15:44:29+00:00",
+    "source": "Hacker News — Best",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "link": "https://cleanyour.tv",
+    "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 441 # Comments: 160",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:30.930471+00:00"
    },
    {
     "id": "5ab916a130836087",
@@ -137,6 +961,22 @@
     "first_seen": "2026-12-04T19:42:55.919671+00:00"
    },
    {
+    "id": "c5cd353e3e396630",
+    "date": "2026-12-04",
+    "published": "2026-12-04T13:21:58+00:00",
+    "source": "Hacker News — Best",
+    "title": "Why aren't we working less?",
+    "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+    "summary": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 344 # Comments: 482",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:30.930474+00:00"
+   },
+   {
     "id": "8cea213a3eed3859",
     "date": "2026-12-04",
     "published": "2026-12-04T12:37:52+00:00",
@@ -151,6 +991,22 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-04T19:42:55.919672+00:00"
+   },
+   {
+    "id": "aee9a77e6c0c98ef",
+    "date": "2026-12-04",
+    "published": "2026-12-04T09:15:31+00:00",
+    "source": "Hacker News — Best",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 353 # Comments: 75",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:30.930476+00:00"
    },
    {
     "id": "0f23977655c8e7be",
@@ -283,6 +1139,22 @@
     ],
     "lang": "en",
     "first_seen": "2026-12-04T11:32:08.523347+00:00"
+   },
+   {
+    "id": "6c7d117aaa8ba0fc",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00+00:00",
+    "source": "OpenAI News",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:12.566805+00:00"
    },
    {
     "id": "f15f71e32aec1046",
@@ -515,152 +1387,1373 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-03T22:06:25.179733+00:00"
-   },
+   }
+  ],
+  "product": [
    {
-    "id": "386f9e1a00807ab0",
-    "date": "2026-12-03",
-    "published": "2026-12-03T15:52:34+00:00",
-    "source": "Hacker News — Best",
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-    "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 333 # Comments: 109",
+    "id": "e8a2a43419703cd2",
+    "date": "2026-12-05",
+    "published": "2026-12-05T00:36:24+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "I Rewrote My Entire PM Job Book for You",
+    "link": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+    "summary": "The 2026 edition of my PM job book: AI PM interview rounds, the job search agent, leadership loops and 2026 pay data, in 20 chapters.",
     "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.179736+00:00"
-   },
-   {
-    "id": "b9c020fa88998bf3",
-    "date": "2026-12-03",
-    "published": "2026-12-03T15:40:23+00:00",
-    "source": "Hacker News — Best",
-    "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-    "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-    "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 320 # Comments: 227",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:08.523355+00:00"
-   },
-   {
-    "id": "c1d18f69cef12421",
-    "date": "2026-12-03",
-    "published": "2026-12-03T15:00:00+00:00",
-    "source": "The a16z Show (podcast)",
-    "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
-    "link": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX",
-    "summary": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?” a16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discuss how AI detection works, why more capable models are not ne",
-    "topics": [
+     "product",
      "ai",
      "growth"
     ],
-    "tags": [],
+    "tags": [
+     "ai-product"
+    ],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.423307+00:00"
+    "first_seen": "2026-12-05T04:20:22.830550+00:00"
    },
    {
-    "id": "22c692358484dcf5",
-    "date": "2026-12-03",
-    "published": "2026-12-03T14:43:06+00:00",
-    "source": "Hacker News — Best",
-    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-    "link": "https://www.grilled.media/feed-a-bee/",
-    "summary": "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 448 # Comments: 142",
+    "id": "4b0195b74507cbd3",
+    "date": "2026-12-04",
+    "published": "2026-12-04T21:22:00+00:00",
+    "source": "Vercel News",
+    "title": "Amazon Ergo 1.0 is now available in Token Pass",
+    "link": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+    "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit",
     "topics": [
-     "ai",
+     "product",
+     "design"
+    ],
+    "tags": [
+     "retention",
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.306921+00:00"
+   },
+   {
+    "id": "7fc8d8b1e6d6daa6",
+    "date": "2026-12-04",
+    "published": "2026-12-04T20:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel Drives now supports named snapshots",
+    "link": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+    "summary": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that poi",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.306929+00:00"
+   },
+   {
+    "id": "d63dd8af09974097",
+    "date": "2026-12-04",
+    "published": "2026-12-04T18:00:00+00:00",
+    "source": "Stratechery",
+    "title": "2026.49: Agent Questions",
+    "link": "https://stratechery.com/2026/agent-questions/",
+    "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+    "topics": [
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:43:01.447806+00:00"
+   },
+   {
+    "id": "abc37e751766ee79",
+    "date": "2026-12-04",
+    "published": "2026-12-04T18:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Elastic build machines can now select a 14 vCPU machine",
+    "link": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+    "summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely t",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:43:01.797504+00:00"
+   },
+   {
+    "id": "1afbe853dcafb6a4",
+    "date": "2026-12-04",
+    "published": "2026-12-04T14:50:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel CLI supports OIDC token exchange",
+    "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+    "summary": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what ",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:43:01.797512+00:00"
+   },
+   {
+    "id": "1a1c4a5559d029f7",
+    "date": "2026-12-04",
+    "published": "2026-12-04T11:34:51+00:00",
+    "source": "Stratechery",
+    "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+    "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+    "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+    "topics": [
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:43:01.447812+00:00"
+   },
+   {
+    "id": "326ba98999c06f49",
+    "date": "2026-12-04",
+    "published": "2026-12-04T07:39:28+00:00",
+    "source": "Product Hunt",
+    "title": "Propello",
+    "link": "https://www.producthunt.com/products/propello-2",
+    "summary": "Build with Claude, Codex or Gemini. Launch apps for $8/mo. Discussion | Link",
+    "topics": [
      "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.179740+00:00"
+    "first_seen": "2026-12-04T11:32:09.990878+00:00"
    },
    {
-    "id": "7269235ed2cd95bd",
-    "date": "2026-12-03",
-    "published": "2026-12-03T14:00:00+00:00",
-    "source": "Google — The Keyword (AI)",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "id": "4c8bc4b182590c48",
+    "date": "2026-12-04",
+    "published": "2026-12-04T05:39:33+00:00",
+    "source": "Product Hunt",
+    "title": "Experiential Observability",
+    "link": "https://www.producthunt.com/products/experiential-labs",
+    "summary": "Agent first observability Discussion | Link",
     "topics": [
-     "ai",
      "product"
     ],
     "tags": [
      "ai-product"
     ],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.405627+00:00"
+    "first_seen": "2026-12-04T11:32:09.990879+00:00"
    },
    {
-    "id": "cf4c73d79350a6db",
-    "date": "2026-12-03",
-    "published": "2026-12-03T14:00:00+00:00",
-    "source": "OpenAI News",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "id": "a401cdbce9699fb1",
+    "date": "2026-12-04",
+    "published": "2026-12-04T02:31:31+00:00",
+    "source": "Product Hunt",
+    "title": "Loupe",
+    "link": "https://www.producthunt.com/products/loupe-7",
+    "summary": "Point at your Mac app. Your agent fixes it. Discussion | Link",
     "topics": [
-     "ai",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990887+00:00"
+   },
+   {
+    "id": "15154fa1854d81e4",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+    "link": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+    "summary": "Tinsel Alpha is now available on AI Gateway as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repeated coding subtasks and tool calling. For multi-model workflows, use a larger reasoning model to pla",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.306932+00:00"
+   },
+   {
+    "id": "e92a33f055af17a4",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel Sandbox now supports Arm®",
+    "link": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+    "summary": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when creating a sandbox. The default stays amd64 for compatibility. The universal , node , p",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.306934+00:00"
+   },
+   {
+    "id": "b4f3a6c185eff234",
+    "date": "2026-12-04",
+    "published": "2026-12-04T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel Connect adds Jira webhook events",
+    "link": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+    "summary": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jir",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.306936+00:00"
+   },
+   {
+    "id": "5dadbf2aa7bd26dc",
+    "date": "2026-12-03",
+    "published": "2026-12-03T22:13:06+00:00",
+    "source": "Product Hunt",
+    "title": "1send",
+    "link": "https://www.producthunt.com/products/1send",
+    "summary": "Let your app, or your AI agent, send email in one call Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990880+00:00"
+   },
+   {
+    "id": "0e54c6b466863f00",
+    "date": "2026-12-03",
+    "published": "2026-12-03T21:03:36+00:00",
+    "source": "Product Hunt",
+    "title": "Duospot",
+    "link": "https://www.producthunt.com/products/duospot",
+    "summary": "Leave a photo in the spot it was taken Discussion | Link",
+    "topics": [
      "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:26.584420+00:00"
+    "first_seen": "2026-12-04T11:32:09.990867+00:00"
    },
    {
-    "id": "be08b5a8e56ad7fc",
+    "id": "98d79ec83f1a4539",
     "date": "2026-12-03",
-    "published": "2026-12-03T13:25:18+00:00",
-    "source": "Hacker News — Best",
-    "title": "Workers' share of economic pie has slid to less than 50%",
-    "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-    "summary": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 Comments URL: https://news.ycombinator.com/item?id=50745275 Points: 355 # Comments: 354",
+    "published": "2026-12-03T19:55:44+00:00",
+    "source": "Product Hunt",
+    "title": "Deeta",
+    "link": "https://www.producthunt.com/products/deeta",
+    "summary": "Remembers what you need to know about your contacts Discussion | Link",
     "topics": [
-     "ai",
      "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.179743+00:00"
+    "first_seen": "2026-12-04T11:32:09.990843+00:00"
    },
    {
-    "id": "1372fb104537e40b",
+    "id": "ea31b4818e40887d",
     "date": "2026-12-03",
-    "published": "2026-12-03T12:40:15+00:00",
-    "source": "Hacker News — Best",
-    "title": "I wish we’d stop talking about how we’re going to cure cancer",
-    "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-    "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 1187 # Comments: 703",
+    "published": "2026-12-03T18:54:33+00:00",
+    "source": "Product Hunt",
+    "title": "Trotta Mail",
+    "link": "https://www.producthunt.com/products/trotta",
+    "summary": "Email for AI agents, screened before they read it Discussion | Link",
     "topics": [
-     "ai",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990888+00:00"
+   },
+   {
+    "id": "70fae2132e64cc18",
+    "date": "2026-12-03",
+    "published": "2026-12-03T18:09:39+00:00",
+    "source": "Product Hunt",
+    "title": "Capies",
+    "link": "https://www.producthunt.com/products/capies",
+    "summary": "Your desktop companion for a smoother workflow Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990865+00:00"
+   },
+   {
+    "id": "92b4b5db79774350",
+    "date": "2026-12-03",
+    "published": "2026-12-03T18:08:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel CDN adds cache bypass rules for frameworks",
+    "link": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+    "summary": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, ",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:37.436227+00:00"
+   },
+   {
+    "id": "2ac4accf69fe20a5",
+    "date": "2026-12-03",
+    "published": "2026-12-03T18:06:51+00:00",
+    "source": "Product Hunt",
+    "title": "Chrupio",
+    "link": "https://www.producthunt.com/products/chrupio",
+    "summary": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
+    "topics": [
      "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.179747+00:00"
+    "first_seen": "2026-12-04T11:32:09.990869+00:00"
    },
    {
-    "id": "0ab6bb69cccb3648",
+    "id": "e2ad52088af7bd60",
     "date": "2026-12-03",
-    "published": "2026-12-03T12:26:38+00:00",
-    "source": "Hacker News — Best",
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "link": "https://blog.cloudflare.com/project-quantum-leap/",
-    "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 665 # Comments: 371",
+    "published": "2026-12-03T16:59:03+00:00",
+    "source": "Product Hunt",
+    "title": "Ripply Notes",
+    "link": "https://www.producthunt.com/products/ripply-notes",
+    "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
     "topics": [
-     "ai",
      "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T22:06:25.179750+00:00"
+    "first_seen": "2026-12-04T11:32:09.990866+00:00"
+   },
+   {
+    "id": "36c17c72fe38fef7",
+    "date": "2026-12-03",
+    "published": "2026-12-03T16:34:55+00:00",
+    "source": "Product Hunt",
+    "title": "Notchy",
+    "link": "https://www.producthunt.com/products/notchy-2",
+    "summary": "The notch Windows never had. Now it talks back. Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990876+00:00"
+   },
+   {
+    "id": "31a5e6069b13d164",
+    "date": "2026-12-03",
+    "published": "2026-12-03T16:23:16+00:00",
+    "source": "Product Hunt",
+    "title": "MacEx",
+    "link": "https://www.producthunt.com/products/macex",
+    "summary": "The Pro Finder for your Mac. Find files by describing them! Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990882+00:00"
+   },
+   {
+    "id": "563b71aebb9f2659",
+    "date": "2026-12-03",
+    "published": "2026-12-03T15:31:12+00:00",
+    "source": "Product Hunt",
+    "title": "Padistry",
+    "link": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+    "summary": "Textures and shortcuts for your Mac trackpad Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990856+00:00"
+   },
+   {
+    "id": "437975ae62301bf5",
+    "date": "2026-12-03",
+    "published": "2026-12-03T14:28:11+00:00",
+    "source": "Product Hunt",
+    "title": "Netclicker",
+    "link": "https://www.producthunt.com/products/netclicker",
+    "summary": "Turn your phone into a streaming remote for your computer Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990873+00:00"
+   },
+   {
+    "id": "10818764e5962edc",
+    "date": "2026-12-03",
+    "published": "2026-12-03T13:57:19+00:00",
+    "source": "Product Hunt",
+    "title": "Stuck Hunt",
+    "link": "https://www.producthunt.com/products/stuck-hunt",
+    "summary": "Rex session cleanup game Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990871+00:00"
+   },
+   {
+    "id": "825229b99c297992",
+    "date": "2026-12-03",
+    "published": "2026-12-03T13:26:14+00:00",
+    "source": "Product Hunt",
+    "title": "Thren",
+    "link": "https://www.producthunt.com/products/thren",
+    "summary": "AI agents that reason over your team's real knowledge Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990883+00:00"
+   },
+   {
+    "id": "a437f5a3f86b84a0",
+    "date": "2026-12-03",
+    "published": "2026-12-03T12:03:12+00:00",
+    "source": "Product Hunt",
+    "title": "Daymoon",
+    "link": "https://www.producthunt.com/products/daymoon",
+    "summary": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990870+00:00"
+   },
+   {
+    "id": "bffaeb1110e1771d",
+    "date": "2026-12-03",
+    "published": "2026-12-03T11:52:44+00:00",
+    "source": "Vercel News",
+    "title": "Builds now initialize up to 14s faster",
+    "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+    "summary": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache ",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:37.436235+00:00"
+   },
+   {
+    "id": "3608d262e4894ea5",
+    "date": "2026-12-03",
+    "published": "2026-12-03T11:00:00+00:00",
+    "source": "Stratechery",
+    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+    "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+    "topics": [
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:13.846395+00:00"
+   },
+   {
+    "id": "5388a5435fcec391",
+    "date": "2026-12-03",
+    "published": "2026-12-03T06:56:55+00:00",
+    "source": "Product Hunt",
+    "title": "CLIPZO",
+    "link": "https://www.producthunt.com/products/clipzo",
+    "summary": "Animate anything with one sentence Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:12.829816+00:00"
+   },
+   {
+    "id": "5a28f8a4fb9da0fb",
+    "date": "2026-12-03",
+    "published": "2026-12-03T06:08:39+00:00",
+    "source": "Product Hunt",
+    "title": "Lexi's World",
+    "link": "https://www.producthunt.com/products/lexi-s-world",
+    "summary": "Kids use words as spells to bring a planet to life Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:12.829813+00:00"
+   },
+   {
+    "id": "dc1246204d5ee48e",
+    "date": "2026-12-03",
+    "published": "2026-12-03T05:10:28+00:00",
+    "source": "Product Hunt",
+    "title": "Laravel Rust",
+    "link": "https://www.producthunt.com/products/laravel-framework",
+    "summary": "Laravel's full-stack framework, reimagined in Rust Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990862+00:00"
+   },
+   {
+    "id": "cdd60d0d918ef300",
+    "date": "2026-12-03",
+    "published": "2026-12-03T05:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "link": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Ver",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:37.436238+00:00"
+   },
+   {
+    "id": "dc1246204d5ee48e",
+    "date": "2026-12-03",
+    "published": "2026-12-03T04:50:52+00:00",
+    "source": "Product Hunt",
+    "title": "Laravel Go",
+    "link": "https://www.producthunt.com/products/laravel-framework",
+    "summary": "Laravel's developer experience meets the power of Go Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:09.990863+00:00"
+   },
+   {
+    "id": "118bc65dba6fcd6e",
+    "date": "2026-12-03",
+    "published": "2026-12-03T03:50:16+00:00",
+    "source": "Product Hunt",
+    "title": "Muse Charm",
+    "link": "https://www.producthunt.com/products/meta",
+    "summary": "Your Muse has a new home Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:12.829822+00:00"
+   },
+   {
+    "id": "9a9383a712973278",
+    "date": "2026-12-03",
+    "published": "2026-12-03T03:48:26+00:00",
+    "source": "Product Hunt",
+    "title": "Aera",
+    "link": "https://www.producthunt.com/products/aera-browser",
+    "summary": "A team of agents, built for you, that get real work done Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:12.829823+00:00"
+   },
+   {
+    "id": "f1aac8320c5df5f3",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:32:32+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "The Ultimate Guide to ChatGPT Plugins, with the guy who made $500K ARR off them",
+    "link": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
+    "summary": "MagicPath added $500K ARR in a week with one. Founder Pietro Schirano explains how a plugin gets featured by OpenAI and keeps climbing after that.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:14.414145+00:00"
+   },
+   {
+    "id": "87f55716a176a563",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "AI SDK 7.1",
+    "link": "https://vercel.com/blog/ai-sdk-7-1",
+    "summary": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:37.436240+00:00"
+   },
+   {
+    "id": "0d78270a326eb468",
+    "date": "2026-12-03",
+    "published": "2026-12-03T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+    "summary": "MAI-Transcribe-2.5 from Microsoft AI is now available on AI Gateway for transcribing recorded audio. It processes an hour of audio in under six seconds across 65 languages, with speaker diarization for multi-speaker recordings such as meetings, interviews, and support calls, and support for up to 10",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:37.436242+00:00"
+   }
+  ],
+  "ux": [
+   {
+    "id": "1b854b1c8ae447da",
+    "date": "2026-12-04",
+    "published": "2026-12-04T22:22:45+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "To write better, break the rules",
+    "link": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+    "summary": "What we thought of writing before no longer works and won’t get you hired. So what’s the point of following the rules? Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.794324+00:00"
+   },
+   {
+    "id": "7098c5d524ba39d8",
+    "date": "2026-12-04",
+    "published": "2026-12-04T18:00:00+00:00",
+    "source": "Nielsen Norman Group",
+    "title": "UX Research Cheat Sheet",
+    "link": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+    "topics": [
+     "ux",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.594398+00:00"
+   },
+   {
+    "id": "f282af2fe62d06d7",
+    "date": "2026-12-04",
+    "published": "2026-12-04T18:00:00+00:00",
+    "source": "Nielsen Norman Group",
+    "title": "Design Systems 101",
+    "link": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+    "topics": [
+     "ux",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:23.594408+00:00"
+   },
+   {
+    "id": "5a515ca1518bf722",
+    "date": "2026-12-04",
+    "published": "2026-12-04T12:18:47+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "The people who hold design systems together",
+    "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+    "summary": "A discussion of the role of “glue people” in design systems Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:43:02.152896+00:00"
+   },
+   {
+    "id": "7d4fff8aad872dba",
+    "date": "2026-12-03",
+    "published": "2026-12-03T22:02:20+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Hope lies where autocracies fail",
+    "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+    "summary": "In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us. Are we heading for tragedy or will we flourish? In my previous few articles I have hinted at going back to exploring whether design systems could become the glue bet",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ai-product",
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:11.272963+00:00"
+   },
+   {
+    "id": "1c1bee1e8a832ad4",
+    "date": "2026-12-03",
+    "published": "2026-12-03T11:49:19+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+    "summary": "We keep a human in the loop so the blame has a body to land on. Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong. In 2025, I did a study about where people draw the line with AI. The user research told the story that people were happy to let it assist ",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:14.703190+00:00"
+   },
+   {
+    "id": "ed7228dc1ad9b534",
+    "date": "2026-12-02",
+    "published": "2026-12-02T22:16:37+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "The designer you can’t afford to cut",
+    "link": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "summary": "What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday? Credit: Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons For a Stanford course, I gave an AI design-system auditor a link nobody could see",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:14.703199+00:00"
+   },
+   {
+    "id": "3004db145c3dd372",
+    "date": "2026-12-02",
+    "published": "2026-12-02T22:15:36+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Missing trash cans, shifting norms",
+    "link": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+    "summary": "On the expiration date of design, and why we’re asked not to eat while walking Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:14.703202+00:00"
+   },
+   {
+    "id": "acfdb7576219f1eb",
+    "date": "2026-12-02",
+    "published": "2026-12-02T14:56:43+00:00",
+    "source": "Nielsen Norman Group",
+    "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+    "topics": [
+     "ux",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-02T18:13:15.866557+00:00"
+   },
+   {
+    "id": "068367f385bbab87",
+    "date": "2026-12-02",
+    "published": "2026-12-02T14:42:28+00:00",
+    "source": "Nielsen Norman Group",
+    "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+    "topics": [
+     "ux",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-02T18:13:15.866567+00:00"
+   },
+   {
+    "id": "99a473d58b29ccad",
+    "date": "2026-12-01",
+    "published": "2026-12-01T22:49:53+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Say it out loud: The answer to one of design’s most pressing problems",
+    "link": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+    "summary": "How the ironies of automation are changing design, and how to solve it Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:09.490079+00:00"
+   },
+   {
+    "id": "2ebb60fcb2cb2b4a",
+    "date": "2026-12-01",
+    "published": "2026-12-01T22:49:37+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "You’re living in a networking event that never ends",
+    "link": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+    "summary": "My audience doesn’t buy me happiness, but it’s my best investment to date Your followers are like a public price tag attached to you Follower count, aka the price tag everyone can see Nobody has ever asked to see my bank statement in a job interview. People are too polite for that. They don’t need t",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:09.490088+00:00"
+   },
+   {
+    "id": "aefd61c02d13ef71",
+    "date": "2026-12-01",
+    "published": "2026-12-01T13:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "10 Great Sites for UI Design Patterns",
+    "link": "https://ixdf.org/literature/article/10-great-sites-for-ui-design-patterns",
+    "summary": "You don’t want to spend your whole life redesigning the wheel, do you? No, neither do we. If you are looking for a design that solves a problem that has been solved with a different application before, then the template for your wheel is probably already out there. This lets you save time and make a",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791159+00:00"
+   },
+   {
+    "id": "596d5c80dd3fc2e6",
+    "date": "2026-12-01",
+    "published": "2026-12-01T11:50:45+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+    "link": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+    "summary": "Cover image designed by the author Seeing is not reading. Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obvious (and interesting) one is that sighting is way faster than reading, and that whe",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:09.490091+00:00"
+   },
+   {
+    "id": "31d560d437a10d21",
+    "date": "2026-12-01",
+    "published": "2026-12-01T11:49:27+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Do AI models design apps that look native?",
+    "link": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+    "summary": "I asked six AI models for the same apps. They draw native, but not today’s: Android as it was in 2021, the iPhone before iOS 26. Claude, Anthropic’s assistant, helped me write this article and read the study’s screens by eye. The ideas, the protocol and the final edit are mine. In my previous articl",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:09.490094+00:00"
+   },
+   {
+    "id": "8cfa8ca3c168dc9f",
+    "date": "2026-12-01",
+    "published": "2026-12-01T11:49:00+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "When GenAIs color brew for color deficiency",
+    "link": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+    "summary": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for… Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:09.490098+00:00"
+   },
+   {
+    "id": "d7e8d44fe6901041",
+    "date": "2026-12-01",
+    "published": "2026-12-01T11:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Your Practical Prompt Playbook: Get Better Results from AI Right Now",
+    "link": "https://ixdf.org/literature/article/how-to-craft-effective-text-prompts-for-design",
+    "summary": "If you’re going to collaborate seamlessly with Artificial Intelligence (AI), then you’ve got to master the art of effective communication and, with that, craft prompts that precisely guide the AI to the outcomes you want. Let's look at the complexities of prompt engineering and practical techniques ",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791167+00:00"
+   },
+   {
+    "id": "6b7a4c5cce9e900c",
+    "date": "2026-12-01",
+    "published": "2026-12-01T10:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Don’t Make Me Think – Key Learning Points for UX Design for the Web",
+    "link": "https://ixdf.org/literature/article/don-t-make-me-think-key-learning-points-for-ux-design-for-the-web",
+    "summary": "Don’t Make Me Think is the title of a book by the HCI and Usability engineer Steve Krug. It teaches UX designers how to deliver great user experiences in a very simple and accessible way. Since its release in the year 2000 it has become one of the defining texts in the industry and an invaluable gui",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791170+00:00"
+   },
+   {
+    "id": "d2efef94cb1a0018",
+    "date": "2026-11-30",
+    "published": "2026-11-30T22:28:09+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "We’ve designed away the disagreement",
+    "link": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+    "summary": "What happens when algorithms and AI assistants stop challenging the way we think? Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:23.619101+00:00"
+   },
+   {
+    "id": "e0b9ad872bbf5eef",
+    "date": "2026-11-30",
+    "published": "2026-11-30T15:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "How to Change Your Career from Graphic Design to UX Design",
+    "link": "https://ixdf.org/literature/article/how-to-change-your-career-from-graphic-design-to-ux-design",
+    "summary": "If there’s an occupation that is 100% linked with the public’s idea of what design is all about, it’s graphic design. From the familiar golden arches of the McDonald’s brand to the typography and colors of movie posters, graphic designers create some of the most iconic and ubiquitous designs around ",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791172+00:00"
+   },
+   {
+    "id": "edf2c118527ddca7",
+    "date": "2026-11-30",
+    "published": "2026-11-30T13:57:47+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "What AI is doing to us, How to write skills, Are we building better things",
+    "link": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+    "summary": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX ",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:23.619108+00:00"
+   },
+   {
+    "id": "cf10df3dea371378",
+    "date": "2026-11-30",
+    "published": "2026-11-30T11:06:53+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Shut up and drive",
+    "link": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+    "summary": "Our obsession with conversational AI in cars might be making driving less safe; here’s why. Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:23.619111+00:00"
+   },
+   {
+    "id": "4c79513d46dbca99",
+    "date": "2026-11-29",
+    "published": "2026-11-29T16:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Data Analysis: Techniques, Tools, and Processes",
+    "link": "https://ixdf.org/literature/article/data-analysis-techniques",
+    "summary": "Data analysis is one of those terms that “is what it sounds like,” although there’s more to it than may meet the eye. In any case, it’s a valuable skill for making better decisions—a skill that you can bring to bear on both your professional and personal life, from personal budgeting to analyzing cu",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-30T04:12:35.833465+00:00"
+   },
+   {
+    "id": "c08a8fbd113cceae",
+    "date": "2026-11-29",
+    "published": "2026-11-29T15:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "What is a Sitemap in UX Design?",
+    "link": "https://ixdf.org/literature/article/ux-sitemap",
+    "summary": "A UX sitemap is a visual tool that’s a handy aid for you as a user experience (UX) designer. It doesn’t just organize a website's content and structure—in how it displays how web pages connect and relate—but identifies gaps and prioritizes content, too. From that, it’s a great aid to nurture a good,",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-30T04:12:35.833471+00:00"
+   },
+   {
+    "id": "d2cd38cc377461e3",
+    "date": "2026-11-29",
+    "published": "2026-11-29T11:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "8 Best AI Tools for UX Designers",
+    "link": "https://ixdf.org/literature/article/ai-tools-for-ux-designers",
+    "summary": "If you’re a user experience (UX) designer and smarter and more efficient design solutions are what you make a quest of to arrive at on your design journey, then read on—you’re in the right place, as we know how much of a game-changer it can be for your user experience projects when you know how to t",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791174+00:00"
+   },
+   {
+    "id": "70c7333af4d6509c",
+    "date": "2026-11-28",
+    "published": "2026-11-28T23:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Principle of Consistency and Standards in User Interface Design",
+    "link": "https://ixdf.org/literature/article/principle-of-consistency-and-standards-in-user-interface-design",
+    "summary": "Learn to design with consistency and standards in mind and understand the reasons why they’re important to incorporate them into your work. Derived from Jakob Nielsen and Rolf Molich’s Ten User Interface (UI) Guidelines, ‘Consistency and Standards’ are evident in many of the widely-used products cre",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791175+00:00"
+   },
+   {
+    "id": "99cd37e98e00dd1a",
+    "date": "2026-11-28",
+    "published": "2026-11-28T12:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "The Key Elements & Principles of Visual Design",
+    "link": "https://ixdf.org/literature/article/the-building-blocks-of-visual-design",
+    "summary": "Visual design is about creating and making the general aesthetics of a product consistent. To create the aesthetic style of a website or app, we work with fundamental elements of visual design, arranging them according to principles of design. These elements and principles together form the building",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791177+00:00"
+   },
+   {
+    "id": "a5c74c4bfcbc2c9d",
+    "date": "2026-11-28",
+    "published": "2026-11-28T11:48:55+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "What working with AI is doing to us",
+    "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+    "summary": "Essays from designers in the middle of the AI storm. Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doing to user research, and what’s happening to the much-chased “design process.” Humankind goes the oth",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-28T18:56:22.598631+00:00"
+   },
+   {
+    "id": "a374dcb10f88ba8b",
+    "date": "2026-11-28",
+    "published": "2026-11-28T11:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Picture Perfect: How to Use Visuals to Elevate Your UX/UI Design Portfolio Case Studies",
+    "link": "https://ixdf.org/literature/article/how-to-use-visuals-ux-ui-case-study",
+    "summary": "Visuals are one of the most essential and exciting parts of your UX/UI design case study—they’re fun to create and boost engagement. Your hard work and ingenious designs will take center stage and show off your capabilities as a designer. But your final designs are not the only visuals that get thei",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux",
+     "finance-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791178+00:00"
+   },
+   {
+    "id": "70c33fa9063b9532",
+    "date": "2026-11-28",
+    "published": "2026-11-28T10:08:00+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+    "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+    "summary": "My story of building human-led process in design. Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-28T18:56:22.598640+00:00"
+   },
+   {
+    "id": "b25188c79795c4e0",
+    "date": "2026-11-28",
+    "published": "2026-11-28T10:06:49+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "The day after a holiday Japan doesn’t have",
+    "link": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+    "summary": "Japan has over 2,600 registered anniversaries and keeps importing more. Continue reading on UX Collective »",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-28T18:56:22.598642+00:00"
+   },
+   {
+    "id": "f01a8aa3e2b2caca",
+    "date": "2026-11-28",
+    "published": "2026-11-28T10:05:49+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "The end of the interface is the beginning of design",
+    "link": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+    "summary": "AI already builds interfaces without a designer pushing a single pixel. Soon, users will not even see the interfaces we design: their agents will. Design can burn out like a meteor, or go back to what it was always meant to be: solving problems. Design is changing. DesignOps is changing. Our role as",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [
+     "notification",
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-28T18:56:22.598644+00:00"
+   },
+   {
+    "id": "a73c114496200552",
+    "date": "2026-11-27",
+    "published": "2026-11-27T17:00:00+00:00",
+    "source": "Nielsen Norman Group",
+    "title": "Usability Testing 101",
+    "link": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+    "topics": [
+     "ux",
+     "ai"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-27T19:57:12.966128+00:00"
+   },
+   {
+    "id": "8006b952f40960e5",
+    "date": "2026-11-27",
+    "published": "2026-11-27T12:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "User Personas vs Customer Personas: What's the Difference?",
+    "link": "https://ixdf.org/literature/article/user-personas-vs-customer",
+    "summary": "Personas drive both the products users love and the campaigns buyers trust. But mix them up—using a customer persona to solve a UX challenge—and you'll build solutions that miss the mark. Both personas have names, photos, and stories; both seem to represent your audience. Yet, confusing them leads t",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-30T04:12:35.833473+00:00"
+   },
+   {
+    "id": "3d4b06399edea62b",
+    "date": "2026-11-27",
+    "published": "2026-11-27T12:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Grab Hiring Managers’ Attention with Your Design Portfolio Right From the Start",
+    "link": "https://ixdf.org/literature/article/grab-hiring-managers-attention-with-your-design-portfolio-right-from-the-start",
+    "summary": "How do you ensure your design portfolio grabs the attention of potential employers from the get-go? Your hook holds the answer—the gateway to make a memorable impression. Let's discover how to craft a hook that captivates and sets you apart.In this video, Morgane Peng, Design Director at Societe Gen",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791185+00:00"
+   },
+   {
+    "id": "b6f7e92511f304fc",
+    "date": "2026-11-27",
+    "published": "2026-11-27T11:22:26+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "How I use AI as a solo designer",
+    "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+    "summary": "Things that work well, and things that kind of failed. I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma, with a few specks of usa",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-27T19:57:13.777159+00:00"
+   },
+   {
+    "id": "df20a0d79cdfcb4e",
+    "date": "2026-11-27",
+    "published": "2026-11-27T03:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Stage 4 in the Design Thinking Process: Prototype",
+    "link": "https://ixdf.org/literature/article/stage-4-in-the-design-thinking-process-prototype",
+    "summary": "One of the best ways to gain insights in a Design Thinking process is to carry out some form of prototyping. This method involves producing an early, inexpensive, and scaled down version of the product in order to reveal any problems with the current design. Prototyping offers designers the opportun",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791187+00:00"
+   },
+   {
+    "id": "96961932dc17ddad",
+    "date": "2026-11-26",
+    "published": "2026-11-26T12:18:31+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
+    "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
+    "summary": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself; we’re learning from AI, and nobody’s minding the loop. Welp. By Edz Norton ( source ) I have a feeling about AI. I know that’s an odd way to open an essay about AI, but hey, I’ve never been known as s",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-26T20:10:28.196337+00:00"
+   },
+   {
+    "id": "68864879ad89e4d7",
+    "date": "2026-11-26",
+    "published": "2026-11-26T12:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Keep These Goals in Mind to Create Successful Service Designs",
+    "link": "https://ixdf.org/literature/article/keep-these-goals-in-mind-to-create-successful-service-designs",
+    "summary": "It’s important to have a good understanding of the ideal goals of service design—we need to know what to reach for if we want to create great service experiences! Here Frank explains the origins and goals of service design, so we know what to strive for in our own designs.[[video:138]]Download our T",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791188+00:00"
+   },
+   {
+    "id": "a30f68dbe095292e",
+    "date": "2026-11-26",
+    "published": "2026-11-26T12:00:00+00:00",
+    "source": "Interaction Design Foundation — UX Daily",
+    "title": "Increase Competitiveness in Users with Leader Boards",
+    "link": "https://ixdf.org/literature/article/increase-competitiveness-in-users-with-leader-boards",
+    "summary": "We humans are competitive creatures, and creators of successful online games and sports applications use this knowledge to egg us on with leader boards. However, as a designer, you can apply leader boards in so many other situations to encourage users to engage more, or produce better output. Trust ",
+    "topics": [
+     "ux",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T22:06:36.791190+00:00"
    }
   ],
   "dataviz": [
@@ -1353,1417 +3446,25 @@
     "first_seen": "2026-12-01T11:46:00.660698+00:00"
    }
   ],
-  "china": [
-   {
-    "id": "9adf98d69358dc86",
-    "date": "2026-12-04",
-    "published": "2026-12-04T18:11:03+00:00",
-    "source": "InfoQ 中文",
-    "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-    "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100311+00:00"
-   },
-   {
-    "id": "227bf633b856a2e1",
-    "date": "2026-12-04",
-    "published": "2026-12-04T17:21:24+00:00",
-    "source": "InfoQ 中文",
-    "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-    "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100320+00:00"
-   },
-   {
-    "id": "92d8ad2b490bf2cd",
-    "date": "2026-12-04",
-    "published": "2026-12-04T16:16:12+00:00",
-    "source": "InfoQ 中文",
-    "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-    "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100322+00:00"
-   },
-   {
-    "id": "68834d53418440bc",
-    "date": "2026-12-04",
-    "published": "2026-12-04T15:17:03+00:00",
-    "source": "InfoQ 中文",
-    "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-    "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100324+00:00"
-   },
-   {
-    "id": "3063dcbd477cb49e",
-    "date": "2026-12-04",
-    "published": "2026-12-04T14:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
-    "link": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100325+00:00"
-   },
-   {
-    "id": "593b52e21af71f58",
-    "date": "2026-12-04",
-    "published": "2026-12-04T13:00:14+00:00",
-    "source": "36氪",
-    "title": "热门中概股美股盘前普跌，理想汽车跌近3%",
-    "link": "https://36kr.com/newsflashes/4097920445662213?f=rss",
-    "summary": "36氪获悉，热门中概股美股盘前普跌，截至发稿，百度、理想汽车跌近3%，阿里巴巴、哔哩哔哩跌超1%，小鹏集团跌0.97%，拼多多跌0.62%，蔚来跌0.39%，京东跌0.08%，网易涨0.22%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181214+00:00"
-   },
-   {
-    "id": "e22b3b1035b3f6b9",
-    "date": "2026-12-04",
-    "published": "2026-12-04T13:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-    "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100327+00:00"
-   },
-   {
-    "id": "0c2fa4a6125cffae",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:56:50+00:00",
-    "source": "36氪",
-    "title": "美股大型科技股盘前跌多涨少，英伟达跌超4%",
-    "link": "https://36kr.com/newsflashes/4097917105505540?f=rss",
-    "summary": "36氪获悉，美股大型科技股盘前跌多涨少，截至发稿，英伟达跌超4%，微软跌超2%，特斯拉跌0.93%，亚马逊跌0.56%，谷歌跌0.39%，Meta跌0.12%，苹果涨0.52%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181217+00:00"
-   },
-   {
-    "id": "be4962b7621eb720",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:53:54+00:00",
-    "source": "36氪",
-    "title": "崔东树：世界新能源车渗透率总体呈现快速提升趋势",
-    "link": "https://36kr.com/newsflashes/4097879054926850?f=rss",
-    "summary": "36氪获悉，乘联分会崔东树称，2026年1-10月世界新能源乘用车达到2134万台，同比增17%，其中10月新能源车销量270.3万台，同比增20%，环比9月下降1%，增速回到历史正常水平。2026年1-10月的新能源车份额达到26.3%，其中纯电动车的占比达到18.6%，插电混动达到7.7%的汽车比例，混合动力达到8%的表现优秀。世界新能源车渗透率总体呈现快速提升趋势，2022年已经达到13.1%水平，2023年达到15.9%，2024年达到19.5%，2025年渗透率达到23.6%，2026年世界新能源车渗透率26.2%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181218+00:00"
-   },
-   {
-    "id": "b4ba68bba2f9b45d",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:52:46+00:00",
-    "source": "36氪",
-    "title": "何立峰会见美国欧亚集团总裁布雷默",
-    "link": "https://36kr.com/newsflashes/4097913102583043?f=rss",
-    "summary": "中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。何立峰指出，在两国元首的战略引领下，中美建立了基于尊重、公平、对等的建设性战略稳定关系，经贸磋商亦达成了一系列互利、平衡、积极成果。下一步，拟继续发挥中美经贸磋商机制作用，通过平等对话妥善解决分歧，推动中美经贸关系持续稳定发展。希望欧亚集团等美国企业多传递理性客观声音，为深化中美经贸等领域合作发展发挥积极作用。布雷默表示，美中关系是当今世界最重要的双边关系，愿继续为推动美中关系发展作出努力。（新华社）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181220+00:00"
-   },
-   {
-    "id": "93a9e10ff5da7a15",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:48:41+00:00",
-    "source": "36氪",
-    "title": "东信和平：数字人民币业务营收占比不足1‰",
-    "link": "https://36kr.com/newsflashes/4097865991226627?f=rss",
-    "summary": "36氪获悉，东信和平发布股票交易异常波动公告，公司关注到市场近期对“数字货币”概念关注度较高。公司目前主营业务为智能卡和数字身份安全业务，为金融机构、通信运营商、政府机构、物联网设备生产及运营企业等客户提供智能卡、安全模块、平台软件、智能终端等数字安全产品和相关解决方案。截至2026年第三季度末，公司数字人民币相关业务实现的营业收入占公司当期营业收入比例不足1‰。公司主营业务未发生重大变化，基本面亦未发生重大变化。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181221+00:00"
-   },
-   {
-    "id": "3284f8019179af93",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:46:32+00:00",
-    "source": "36氪",
-    "title": "上交所向豪威集团下发监管问询函，涉收购镭芯光电99%股权事项",
-    "link": "https://36kr.com/newsflashes/4097906982208768?f=rss",
-    "summary": "36氪获悉，上交所向豪威集团下发关于对豪威集成电路（集团）股份有限公司购买资产相关事项的监管问询函。该函涉及对象为豪威集成电路(集团)股份有限公司，豪威集团拟以现金方式收购南京镭芯光电股份有限公司约99.17%股份，交易对价合计84.29亿元，交易金额较大，上交所要求公司就交易必要性、协同性、资金安排、标的公司经营情况、评估作价合理性、商誉减值风险及内幕信息管理等事项进一步补充披露。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181222+00:00"
-   },
-   {
-    "id": "0b6a48bdab364d5c",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:40:45+00:00",
-    "source": "36氪",
-    "title": "WPS Comate将为珠海航展提供专属攻略助手",
-    "link": "https://36kr.com/newsflashes/4097864078329092?f=rss",
-    "summary": "36氪获悉，WPS Comate“中国航展全知道”信息助手正式上线，为即将到来的第十六届中国国际航空航天博览会提供观展攻略。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181223+00:00"
-   },
-   {
-    "id": "a0782f1a4ff0d741",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:35:55+00:00",
-    "source": "36氪",
-    "title": "天顺风能：实控人兼董事长严俊旭被实施留置",
-    "link": "https://36kr.com/newsflashes/4097896533656577?f=rss",
-    "summary": "36氪获悉，天顺风能公告，公司收到实控人、董事长兼总经理严俊旭家属通知，严俊旭被相关监察委员会实施留置措施。公司已妥善安排相关工作，其他董事及高管正常履职，控制权未发生变化，该事项不会对日常生产经营产生重大影响。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "notification"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181224+00:00"
-   },
-   {
-    "id": "4dec586d318189b6",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:33:04+00:00",
-    "source": "36氪",
-    "title": "欧洲央行Radev：存在再度加息的切实可能性",
-    "link": "https://36kr.com/newsflashes/4097858503656705?f=rss",
-    "summary": "欧洲央行管理委员会委员Dimitar Radev表示，存在欧洲央行进一步加息的切实的可能性。这位保加利亚央行行长在采访中表示：“再次加息确实有可能。但这并不意味着会连续加息。”欧洲央行预计本月将进行今年第三次加息，把存款利率上调至2.75%。虽然一些官员暗示2027年可能进一步收紧货币政策，但大多数官员不愿做出预判，希望等待新一轮季度经济预测出炉。“如果数据显示通胀压力更为持久，我们就必须做好采取行动的准备，”Radev表示。“我们还将评估此前的加息在多大程度上已经抑制了需求。”（新浪财经）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "forecasting"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181226+00:00"
-   },
-   {
-    "id": "486e68b39b4c191a",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:26:19+00:00",
-    "source": "36氪",
-    "title": "软控股份：公司因信披不准确等被青岛证监局责令改正，董事长官炳政等被出具警示函",
-    "link": "https://36kr.com/newsflashes/4097859737715973?f=rss",
-    "summary": "36氪获悉，软控股份公告，公司近日收到青岛证监局下发的《决定》，经查公司存在信息披露方面问题，包括互动易平台回复内容不准确不完整、通过子公司微信公众号发布中标硫化物固态电池电解质产线信息未充分提示风险、未及时披露柬埔寨生物质电厂项目进展；财务核算方面部分研发费用归集及研发人员列报不准确、存货跌价准备计提程序不规范；公司治理及内部控制方面2024年年度股东会程序不规范、内控制度执行不到位。青岛证监局决定对公司采取责令改正的行政监管措施，对董事长兼总裁官炳政、董事会秘书兼财务总监张垚采取出具警示函的行政监管措施，并记入证券期货市场诚信档案。公司应在收到决定书之日起30个工作日内提交书面整改报告。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181227+00:00"
-   },
-   {
-    "id": "2f35f87abecc664e",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:22:08+00:00",
-    "source": "36氪",
-    "title": "广汽集团：11月汽车销量同比下降30.11%，新能源汽车销量增长22.05%",
-    "link": "https://36kr.com/newsflashes/4097882988676360?f=rss",
-    "summary": "36氪获悉，广汽集团公告，2026年11月汽车产量为14.09万辆，同比下降24.85%；汽车销量为12.56万辆，同比下降30.11%。其中，新能源汽车销量为6.89万辆，同比增长22.05%。2026年1—11月，汽车累计销量为141.05万辆，同比下降8.05%；新能源汽车累计销量为57.00万辆，同比增长53.34%。上述产销数据未经审计。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181228+00:00"
-   },
-   {
-    "id": "ee8189e5f32ee37a",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:18:40+00:00",
-    "source": "36氪",
-    "title": "东山精密：子公司苏州维信及盐城维信合计增资1.3亿美元",
-    "link": "https://36kr.com/newsflashes/4097879586407430?f=rss",
-    "summary": "36氪获悉，东山精密公告，公司全资子公司苏州维信和盐城维信分别以自身未分配利润增资1亿美元和3000万美元，合计1.3亿美元。增资完成后，苏州维信注册资本由2.688亿美元增至3.688亿美元，盐城维信注册资本由2.6499亿美元增至2.9499亿美元。本次增资不构成关联交易，无需提交股东会审议。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181229+00:00"
-   },
-   {
-    "id": "21da1fa8e75f0f1f",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:13:44+00:00",
-    "source": "36氪",
-    "title": "南天信息：公司因会计核算不准确等被云南证监局责令改正并出具警示函",
-    "link": "https://36kr.com/newsflashes/4097851343946752?f=rss",
-    "summary": "36氪获悉，南天信息公告，公司及相关责任人于2026年12月4日收到云南证监局出具的《行政监管措施决定书》。经查，公司存在会计核算不准确、内部控制不规范、募集资金使用不规范等问题，云南证监局决定对公司采取责令改正并出具警示函的行政监管措施，并记入证券期货市场诚信档案；对徐宏灿、宋卫权、陈宇峰、闫春光、郑勇勇、何立、熊辉采取出具警示函的行政监管措施，并记入证券期货市场诚信档案。公司应在收到决定书之日起30日内提交书面整改报告。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181230+00:00"
-   },
-   {
-    "id": "a63692fa6f58d512",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:08:43+00:00",
-    "source": "36氪",
-    "title": "联网问答Agent教育行业版本接入启元机器人生态",
-    "link": "https://36kr.com/newsflashes/4097869805372418?f=rss",
-    "summary": "36氪获悉，近日，火山引擎旗下AI学习内容套件联网问答Agent教育行业版本正式加入启元机器人生态。联网问答Agent教育行业版本，拥有拍题答疑、作业批改等AI辅导能力，将通过OTA空中升级，陆续落地启元Q1和启元T1。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181232+00:00"
-   },
-   {
-    "id": "c6de5337f70060de",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:06:37+00:00",
-    "source": "36氪",
-    "title": "神州数码集团股份有限公司增资约54%",
-    "link": "https://36kr.com/newsflashes/4097837544703238?f=rss",
-    "summary": "36氪获悉，天眼查App显示，近日，神州数码集团股份有限公司发生工商变更，注册资本由约6.6亿人民币增至约10.2亿人民币，增幅约54%。神州数码集团股份有限公司成立于1982年6月，法定代表人为王冰峰，经营范围包括计算机硬件及配套零件的研究、开发等。股东信息显示，该公司由郭为、深圳市宝安建设投资集团有限公司、中国新纪元有限公司等共同持股。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181233+00:00"
-   },
-   {
-    "id": "ac087e58c000e391",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:01:57+00:00",
-    "source": "36氪",
-    "title": "五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线",
-    "link": "https://36kr.com/p/4097828190143488?f=rss",
-    "summary": "作者｜黄楠 编辑｜袁斯来 12月4日，五一视界地球克隆计划9（EC9）大会在深圳举办。会上，五一视界创始人、董事长兼CEO李熠围绕物理AI基础设施建设，发布了AES 7 AI原生场景底座及AperData无本体采集全系列产品，并介绍SimOne 3、SimOne 4智驾仿真平台的最新进展，同时正式启动了地球克隆计划的W5阶段。 过去一年，物理AI从行业名词变成了资本与产业共同追逐的确定性方向，但一个底层矛盾正在快速暴露：模型的能力边界，正在被数据的供给能力卡住。在大语言模型依靠互联网沉淀的文本完成预训练、自动驾驶依靠量产车辆采集的真实路况实现迭代之后，具身智能的数据供给逻辑并不清晰。 与前者相",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181208+00:00"
-   },
-   {
-    "id": "efee98c1fea76b01",
-    "date": "2026-12-04",
-    "published": "2026-12-04T12:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
-    "link": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100328+00:00"
-   },
-   {
-    "id": "43b5730071a78e68",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:54:01+00:00",
-    "source": "36氪",
-    "title": "电科网安：公司量子信息安全领域的新业务均尚在布局、培育期",
-    "link": "https://36kr.com/newsflashes/4097821084222467?f=rss",
-    "summary": "36氪获悉，电科网安发布异动公告，公司注意到近期抗量子密码相关媒体报道引发了大量关注和讨论，国内抗量子算法标准尚未正式发布，公司量子信息安全领域的新业务均尚在布局、培育期，目前尚未产生业务收入，公司股票可能存在市场情绪过热及非理性炒作风险，请投资者理性决策，审慎投资。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181234+00:00"
-   },
-   {
-    "id": "b97c92965eb5a01e",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:45:02+00:00",
-    "source": "36氪",
-    "title": "太辰光：收到深圳证监局行政监管措施决定书",
-    "link": "https://36kr.com/newsflashes/4097820141650944?f=rss",
-    "summary": "36氪获悉，太辰光公告，公司收到深圳证监局《行政监管措施决定书》，经查公司存在财务管理及会计核算不规范、信息披露不准确、股东会会议记录记载不规范等问题，涉及会计核算、内部控制、信息披露及公司治理方面。深圳证监局决定对公司采取监管谈话的监管措施，要求公司董事长、总经理、财务总监、董事会秘书按要求接受监管谈话。公司将逐项落实整改，该事项不影响公司正常生产经营。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181235+00:00"
-   },
-   {
-    "id": "22737917e24b0d7a",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:36:42+00:00",
-    "source": "36氪",
-    "title": "日本政府养老金投资基金就是否设立海外办事处展开讨论",
-    "link": "https://36kr.com/newsflashes/4097809983390979?f=rss",
-    "summary": "日本政府养老金投资基金正考虑设立海外办事处，这项计划在这只规模2万亿美元的基金内部引发争论。该布局有望增强基金在日本交易时段之外应对市场变化的能力，但外界也质疑GPIF的风险管理体系是否足以支撑这项调整。这只规模314.4万亿日元（折合1.96万亿美元）、全球最大养老金投资机构之一的基金，于周五披露7月理事会会议纪要，公开了内部讨论内容。会议议题涵盖海外交易时段的风险管理，其中包含开设海外办事处的可能性。该基金此前已在2026财年年度计划中提出该设想，表示将探索办法，强化国内日间时段以外的风险管理。（新浪财经）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181236+00:00"
-   },
-   {
-    "id": "df3857aaed6ad0c9",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:34:27+00:00",
-    "source": "36氪",
-    "title": "上交所发布关于沪港通下港股通标的调整的通知",
-    "link": "https://36kr.com/newsflashes/4097836111594760?f=rss",
-    "summary": "36氪获悉，上交所发布关��沪港通下港股通标的调整的通知，将应星控股、欢创科技、纳真科技调入沪港通下港股通标的，自下一港股通交易日起生效。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "notification"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T19:42:56.181237+00:00"
-   },
-   {
-    "id": "1e8eaa60cf703e9f",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:30:48+00:00",
-    "source": "36氪",
-    "title": "招商银行：2026年半年度利润每股派现1.043元，合计拟派发现金红利约263.04亿元",
-    "link": "https://36kr.com/newsflashes/4097831497892867?f=rss",
-    "summary": "36氪获悉，招商银行公告，公司2026年半年度利润分配方案为每股派发现金红利1.043元(含税)，合计拟派发现金红利约263.04亿元，现金分红比例为35.01%。A股现金红利发放日预计为2027年1月5日前后。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949620+00:00"
-   },
-   {
-    "id": "76278fb45ba17b2f",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:26:25+00:00",
-    "source": "36氪",
-    "title": "2026年度36氪项目推荐卓越投资人评选开启！",
-    "link": "https://36kr.com/p/4097811565167878?f=rss",
-    "summary": "36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发现者，也是连接创业企业、资本与产业资源的关键力量。让这些项目获得更专业的市场表达，也是创投生态中不可忽视的一环。 好项目需要专业的发现者，也需要有效的市场表达。 基于此， 36氪项目推荐正式发起「2026年度36氪项目推荐卓越投资人评选」 ，面向VC/PE机构投资人、产业投资人、FA、LP、GP及其",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "retention",
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949602+00:00"
-   },
-   {
-    "id": "62b4cc125be54fa0",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:24:23+00:00",
-    "source": "36氪",
-    "title": "微信平台将加强\"自媒体\"账号信息注册、修改的核验管理",
-    "link": "https://36kr.com/newsflashes/4097806739964931?f=rss",
-    "summary": "36氪获悉，微信平台发布关于规范“自媒体”账号信息管理的公告称，自2026年12月10日起，微信平台将加强\"自媒体\"账号信息注册、修改的核验管理：一是进一步规范账号ID、账号名称的修改频次；二是持续加强对专业资质、职业职称、荣誉头衔等特定身份标识信息的核验；三是从严核验账号信息中的引流类信息，规范违规账号信息管理；四是建立健全热点事件及关联人物核验机制，防止通过账号信息蹭炒社会热点。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949621+00:00"
-   },
-   {
-    "id": "07d8331fb81fe4b7",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:17:06+00:00",
-    "source": "36氪",
-    "title": "华锐精密：拟购买江西明和通达精工有限公司100%股权，股票下周一复牌",
-    "link": "https://36kr.com/newsflashes/4097818662077449?f=rss",
-    "summary": "36氪获悉，华锐精密公告，公司拟通过发行股份及支付现金方式购买江西明和通达精工有限公司100%股权并募集配套资金，初步交易价格约为7.20亿元。标的公司现有业务以PCB钻针为主，交易完成后，上市公司将快速切入PCB钻针领域。公司股票于12月7日复牌。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949623+00:00"
-   },
-   {
-    "id": "88414ec9dc939aba",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:14:55+00:00",
-    "source": "36氪",
-    "title": "精智达：拟发行H股并在香港联交所主板上市",
-    "link": "https://36kr.com/newsflashes/4097809157752068?f=rss",
-    "summary": "36氪获悉，精智达公告，公司董事会审议通过关于发行H股股票并在香港联交所主板上市的议案，拟首次公开发行境外上市外资股(H股)并申请在香港联交所主板挂牌上市。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949624+00:00"
-   },
-   {
-    "id": "47c80a852063e409",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:05:45+00:00",
-    "source": "36氪",
-    "title": "大唐电信：目前公司抗量子密码芯片相关研发处于预研阶段",
-    "link": "https://36kr.com/newsflashes/4097807770944517?f=rss",
-    "summary": "36氪获悉，大唐电信发布风险提示公告，公司注意到近期市场对抗量子密码概念的关注，目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化。敬请广大投资者理性投资，注意投资风险。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949625+00:00"
-   },
-   {
-    "id": "da5ea026ed806ebc",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:05:09+00:00",
-    "source": "36氪",
-    "title": "*ST清越：收到股票终止上市决定，将于12月11日摘牌",
-    "link": "https://36kr.com/newsflashes/4097774041564161?f=rss",
-    "summary": "36氪获悉，*ST清越公告，公司收到上交所终止上市决定，因股票连续20个交易日收盘价低于1元，触发交易类强制退市情形。公司股票不进入退市整理期，将于2026年12月11日终止上市暨摘牌。此外，公司因公告的证券发行文件编造重大虚假内容等违规行为收到证监会行政处罚决定书。终止上市后，公司股票将转入全国中小企业股份转让系统挂牌转让，主办券商为华龙证券。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949627+00:00"
-   },
-   {
-    "id": "8972f69a6cffba74",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:05:03+00:00",
-    "source": "36氪",
-    "title": "深交所：本周对138起证券异常交易行为采取了自律监管措施",
-    "link": "https://36kr.com/newsflashes/4097807207138561?f=rss",
-    "summary": "36氪获悉，2026年11月30日至2026年12月4日，深交所共对138起证券异常交易行为采取了自律监管措施，涉及盘中拉抬打压、虚假申报等异常交易情形；共对4起上市公司重大事项进行核查。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949628+00:00"
-   },
-   {
-    "id": "65cc4a5b059cf05c",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:00:19+00:00",
-    "source": "36氪",
-    "title": "“中关村指数2026”发布，产业竞争力和生态支撑力显著提升",
-    "link": "https://36kr.com/newsflashes/4097759424168968?f=rss",
-    "summary": "36氪获悉，从北京市科委、中关村管委会获悉，“中关村指数2026”今天（4日）发布。“中关村指数2026”以2024年为基期，基期数为100，加权合成综合指数及五个一级指数。测算结果显示，中关村综合指数达到111.3，较上年提高11.3个点；五个一级指数中，产业竞争力指数和生态支撑力指数领跑增长，企业引领力指数和创新策源力指数较快提升，人才集聚力指数平稳上行，总体呈现稳进、提质、育新、聚能的发展态势。（央视新闻）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949629+00:00"
-   },
-   {
-    "id": "07dd0fa832e4450b",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
-    "link": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.100329+00:00"
-   },
-   {
-    "id": "2282b9bc48b3ca72",
-    "date": "2026-12-04",
-    "published": "2026-12-04T10:57:51+00:00",
-    "source": "36氪",
-    "title": "国芯科技：抗量子金融POS机芯片和抗量子密码卡处于市场推广及产业化初期",
-    "link": "https://36kr.com/newsflashes/4097749145388041?f=rss",
-    "summary": "36氪获悉，国芯科技发布股票交易异常波动公告，公司注意到近期抗量子密码相关媒体报道引发广泛关注。公司多场景应用抗量子密码芯片和抗量子高性能汽车电子AIMCU芯片尚处于客户验证与送样阶段，抗量子金融POS机芯片和抗量子密码卡处于市场推广及产业化初期，相关芯片产品2026年前三季度收入在公司营业收入中占比不足1%，短期内对公司营业收入和利润的贡献有限。同时，国内抗量子算法标准尚未正式发布，大多数客户尚处于产品试点验证阶段，后续产业化进度存在不确定性。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949631+00:00"
-   },
-   {
-    "id": "be687027f7f44ccd",
-    "date": "2026-12-04",
-    "published": "2026-12-04T10:54:11+00:00",
-    "source": "36氪",
-    "title": "中证协发布进一步深化证券行业文化建设与廉洁从业工作的意见",
-    "link": "https://36kr.com/newsflashes/4097796534207752?f=rss",
-    "summary": "36氪获悉，中国证券业协会起草形成《中国证券业协会关于进一步深化证券行业文化建设与廉洁从业工作的意见》（简称《工作意见》）。《工作意见》明确了“十五五”时期证券行业文化建设与廉洁从业工作的总体要求、工作原则和主要目标，强调坚持以高质量党建引领行业文化建设，强化政治导向，把廉洁从业贯穿行业文化建设全过程。围绕筑牢政治根基与文化战略支撑、聚焦廉洁从业与生态净化、厚植专业精神与长期价值理念、创新理念传播与价值认同模式、强化文化品牌与人文生态塑造五个方面提出重点工作任务，推动行业文化建设与廉洁从业从理念倡导向价值认同、行为治理全面转化。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949632+00:00"
-   },
-   {
-    "id": "74057fe2dbccfbd3",
-    "date": "2026-12-04",
-    "published": "2026-12-04T10:53:08+00:00",
-    "source": "36氪",
-    "title": "国泰航空开通哈尔滨直航航班，集团中国内地网络扩展至27个目的地",
-    "link": "https://36kr.com/newsflashes/4097731731997698?f=rss",
-    "summary": "36氪获悉，国泰航空宣布，将于2027年1月8日开通香港往返哈尔滨航线，每周四班，进一步加密香港与内地的航空网络。航线布局方面，集团旗下香港快运航空已于今年7月首航无锡、12月3日开通合肥航线，并计划在2027年1月29日新增南通航线。随着合肥、哈尔滨、南通三条航线陆续投入运营，国泰集团在内地航点数量将增至27个，冬季旅游高峰期间每周营运约350对往返中国内地航班。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-04T11:32:04.949633+00:00"
-   }
-  ],
-  "product": [
-   {
-    "id": "d63dd8af09974097",
-    "date": "2026-12-04",
-    "published": "2026-12-04T18:00:00+00:00",
-    "source": "Stratechery",
-    "title": "2026.49: Agent Questions",
-    "link": "https://stratechery.com/2026/agent-questions/",
-    "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-    "topics": [
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:43:01.447806+00:00"
-   },
-   {
-    "id": "abc37e751766ee79",
-    "date": "2026-12-04",
-    "published": "2026-12-04T18:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Elastic build machines can now select a 14 vCPU machine",
-    "link": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-    "summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely t",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:43:01.797504+00:00"
-   },
-   {
-    "id": "1afbe853dcafb6a4",
-    "date": "2026-12-04",
-    "published": "2026-12-04T14:50:00+00:00",
-    "source": "Vercel News",
-    "title": "Vercel CLI supports OIDC token exchange",
-    "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-    "summary": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what ",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:43:01.797512+00:00"
-   },
-   {
-    "id": "1a1c4a5559d029f7",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:34:51+00:00",
-    "source": "Stratechery",
-    "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-    "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-    "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-    "topics": [
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:43:01.447812+00:00"
-   },
-   {
-    "id": "326ba98999c06f49",
-    "date": "2026-12-04",
-    "published": "2026-12-04T07:39:28+00:00",
-    "source": "Product Hunt",
-    "title": "Propello",
-    "link": "https://www.producthunt.com/products/propello-2",
-    "summary": "Build with Claude, Codex or Gemini. Launch apps for $8/mo. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990878+00:00"
-   },
-   {
-    "id": "4c8bc4b182590c48",
-    "date": "2026-12-04",
-    "published": "2026-12-04T05:39:33+00:00",
-    "source": "Product Hunt",
-    "title": "Experiential Observability",
-    "link": "https://www.producthunt.com/products/experiential-labs",
-    "summary": "Agent first observability Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990879+00:00"
-   },
-   {
-    "id": "a401cdbce9699fb1",
-    "date": "2026-12-04",
-    "published": "2026-12-04T02:31:31+00:00",
-    "source": "Product Hunt",
-    "title": "Loupe",
-    "link": "https://www.producthunt.com/products/loupe-7",
-    "summary": "Point at your Mac app. Your agent fixes it. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990887+00:00"
-   },
-   {
-    "id": "5dadbf2aa7bd26dc",
-    "date": "2026-12-03",
-    "published": "2026-12-03T22:13:06+00:00",
-    "source": "Product Hunt",
-    "title": "1send",
-    "link": "https://www.producthunt.com/products/1send",
-    "summary": "Let your app, or your AI agent, send email in one call Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990880+00:00"
-   },
-   {
-    "id": "0e54c6b466863f00",
-    "date": "2026-12-03",
-    "published": "2026-12-03T21:03:36+00:00",
-    "source": "Product Hunt",
-    "title": "Duospot",
-    "link": "https://www.producthunt.com/products/duospot",
-    "summary": "Leave a photo in the spot it was taken Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990867+00:00"
-   },
-   {
-    "id": "98d79ec83f1a4539",
-    "date": "2026-12-03",
-    "published": "2026-12-03T19:55:44+00:00",
-    "source": "Product Hunt",
-    "title": "Deeta",
-    "link": "https://www.producthunt.com/products/deeta",
-    "summary": "Remembers what you need to know about your contacts Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990843+00:00"
-   },
-   {
-    "id": "ea31b4818e40887d",
-    "date": "2026-12-03",
-    "published": "2026-12-03T18:54:33+00:00",
-    "source": "Product Hunt",
-    "title": "Trotta Mail",
-    "link": "https://www.producthunt.com/products/trotta",
-    "summary": "Email for AI agents, screened before they read it Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990888+00:00"
-   },
-   {
-    "id": "70fae2132e64cc18",
-    "date": "2026-12-03",
-    "published": "2026-12-03T18:09:39+00:00",
-    "source": "Product Hunt",
-    "title": "Capies",
-    "link": "https://www.producthunt.com/products/capies",
-    "summary": "Your desktop companion for a smoother workflow Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990865+00:00"
-   },
-   {
-    "id": "92b4b5db79774350",
-    "date": "2026-12-03",
-    "published": "2026-12-03T18:08:00+00:00",
-    "source": "Vercel News",
-    "title": "Vercel CDN adds cache bypass rules for frameworks",
-    "link": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
-    "summary": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, ",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436227+00:00"
-   },
-   {
-    "id": "2ac4accf69fe20a5",
-    "date": "2026-12-03",
-    "published": "2026-12-03T18:06:51+00:00",
-    "source": "Product Hunt",
-    "title": "Chrupio",
-    "link": "https://www.producthunt.com/products/chrupio",
-    "summary": "Records Slack huddles, knows voices, runs on Claude Code Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990869+00:00"
-   },
-   {
-    "id": "e2ad52088af7bd60",
-    "date": "2026-12-03",
-    "published": "2026-12-03T16:59:03+00:00",
-    "source": "Product Hunt",
-    "title": "Ripply Notes",
-    "link": "https://www.producthunt.com/products/ripply-notes",
-    "summary": "Sticky notes for your ChatGPT, Claude and Gemini chats Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990866+00:00"
-   },
-   {
-    "id": "36c17c72fe38fef7",
-    "date": "2026-12-03",
-    "published": "2026-12-03T16:34:55+00:00",
-    "source": "Product Hunt",
-    "title": "Notchy",
-    "link": "https://www.producthunt.com/products/notchy-2",
-    "summary": "The notch Windows never had. Now it talks back. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990876+00:00"
-   },
-   {
-    "id": "31a5e6069b13d164",
-    "date": "2026-12-03",
-    "published": "2026-12-03T16:23:16+00:00",
-    "source": "Product Hunt",
-    "title": "MacEx",
-    "link": "https://www.producthunt.com/products/macex",
-    "summary": "The Pro Finder for your Mac. Find files by describing them! Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990882+00:00"
-   },
-   {
-    "id": "563b71aebb9f2659",
-    "date": "2026-12-03",
-    "published": "2026-12-03T15:31:12+00:00",
-    "source": "Product Hunt",
-    "title": "Padistry",
-    "link": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
-    "summary": "Textures and shortcuts for your Mac trackpad Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990856+00:00"
-   },
-   {
-    "id": "437975ae62301bf5",
-    "date": "2026-12-03",
-    "published": "2026-12-03T14:28:11+00:00",
-    "source": "Product Hunt",
-    "title": "Netclicker",
-    "link": "https://www.producthunt.com/products/netclicker",
-    "summary": "Turn your phone into a streaming remote for your computer Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990873+00:00"
-   },
-   {
-    "id": "10818764e5962edc",
-    "date": "2026-12-03",
-    "published": "2026-12-03T13:57:19+00:00",
-    "source": "Product Hunt",
-    "title": "Stuck Hunt",
-    "link": "https://www.producthunt.com/products/stuck-hunt",
-    "summary": "Rex session cleanup game Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990871+00:00"
-   },
-   {
-    "id": "825229b99c297992",
-    "date": "2026-12-03",
-    "published": "2026-12-03T13:26:14+00:00",
-    "source": "Product Hunt",
-    "title": "Thren",
-    "link": "https://www.producthunt.com/products/thren",
-    "summary": "AI agents that reason over your team's real knowledge Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990883+00:00"
-   },
-   {
-    "id": "a437f5a3f86b84a0",
-    "date": "2026-12-03",
-    "published": "2026-12-03T12:03:12+00:00",
-    "source": "Product Hunt",
-    "title": "Daymoon",
-    "link": "https://www.producthunt.com/products/daymoon",
-    "summary": "Can ChatGPT read your docs? Find out and fix what it can't Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990870+00:00"
-   },
-   {
-    "id": "bffaeb1110e1771d",
-    "date": "2026-12-03",
-    "published": "2026-12-03T11:52:44+00:00",
-    "source": "Vercel News",
-    "title": "Builds now initialize up to 14s faster",
-    "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
-    "summary": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache ",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436235+00:00"
-   },
-   {
-    "id": "3608d262e4894ea5",
-    "date": "2026-12-03",
-    "published": "2026-12-03T11:00:00+00:00",
-    "source": "Stratechery",
-    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-    "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-    "topics": [
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:13.846395+00:00"
-   },
-   {
-    "id": "5388a5435fcec391",
-    "date": "2026-12-03",
-    "published": "2026-12-03T06:56:55+00:00",
-    "source": "Product Hunt",
-    "title": "CLIPZO",
-    "link": "https://www.producthunt.com/products/clipzo",
-    "summary": "Animate anything with one sentence Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829816+00:00"
-   },
-   {
-    "id": "5a28f8a4fb9da0fb",
-    "date": "2026-12-03",
-    "published": "2026-12-03T06:08:39+00:00",
-    "source": "Product Hunt",
-    "title": "Lexi's World",
-    "link": "https://www.producthunt.com/products/lexi-s-world",
-    "summary": "Kids use words as spells to bring a planet to life Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829813+00:00"
-   },
-   {
-    "id": "dc1246204d5ee48e",
-    "date": "2026-12-03",
-    "published": "2026-12-03T05:10:28+00:00",
-    "source": "Product Hunt",
-    "title": "Laravel Rust",
-    "link": "https://www.producthunt.com/products/laravel-framework",
-    "summary": "Laravel's full-stack framework, reimagined in Rust Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990862+00:00"
-   },
-   {
-    "id": "cdd60d0d918ef300",
-    "date": "2026-12-03",
-    "published": "2026-12-03T05:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-    "link": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Ver",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436238+00:00"
-   },
-   {
-    "id": "dc1246204d5ee48e",
-    "date": "2026-12-03",
-    "published": "2026-12-03T04:50:52+00:00",
-    "source": "Product Hunt",
-    "title": "Laravel Go",
-    "link": "https://www.producthunt.com/products/laravel-framework",
-    "summary": "Laravel's developer experience meets the power of Go Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:09.990863+00:00"
-   },
-   {
-    "id": "118bc65dba6fcd6e",
-    "date": "2026-12-03",
-    "published": "2026-12-03T03:50:16+00:00",
-    "source": "Product Hunt",
-    "title": "Muse Charm",
-    "link": "https://www.producthunt.com/products/meta",
-    "summary": "Your Muse has a new home Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829822+00:00"
-   },
-   {
-    "id": "9a9383a712973278",
-    "date": "2026-12-03",
-    "published": "2026-12-03T03:48:26+00:00",
-    "source": "Product Hunt",
-    "title": "Aera",
-    "link": "https://www.producthunt.com/products/aera-browser",
-    "summary": "A team of agents, built for you, that get real work done Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829823+00:00"
-   },
-   {
-    "id": "f1aac8320c5df5f3",
-    "date": "2026-12-03",
-    "published": "2026-12-03T00:32:32+00:00",
-    "source": "Product Growth (Aakash Gupta)",
-    "title": "The Ultimate Guide to ChatGPT Plugins, with the guy who made $500K ARR off them",
-    "link": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
-    "summary": "MagicPath added $500K ARR in a week with one. Founder Pietro Schirano explains how a plugin gets featured by OpenAI and keeps climbing after that.",
-    "topics": [
-     "product",
-     "ai",
-     "growth"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:14.414145+00:00"
-   },
-   {
-    "id": "87f55716a176a563",
-    "date": "2026-12-03",
-    "published": "2026-12-03T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "AI SDK 7.1",
-    "link": "https://vercel.com/blog/ai-sdk-7-1",
-    "summary": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436240+00:00"
-   },
-   {
-    "id": "0d78270a326eb468",
-    "date": "2026-12-03",
-    "published": "2026-12-03T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "MAI-Transcribe-2.5 now available on AI Gateway",
-    "link": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
-    "summary": "MAI-Transcribe-2.5 from Microsoft AI is now available on AI Gateway for transcribing recorded audio. It processes an hour of audio in under six seconds across 65 languages, with speaker diarization for multi-speaker recordings such as meetings, interviews, and support calls, and support for up to 10",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436242+00:00"
-   },
-   {
-    "id": "d33e8e160f15d5b9",
-    "date": "2026-12-03",
-    "published": "2026-12-03T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "MiniMax M4 now available on AI Gateway",
-    "link": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
-    "summary": "MiniMax M4 is now available on AI Gateway. It is MiniMax's new flagship, an open-weight multimodal reasoning model for coding and computer-use agents. Compared with earlier MiniMax models, M4 is a much larger model at 3T parameters and improves long-horizon coding. M4 also brings efficiency improvem",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:37.436244+00:00"
-   },
-   {
-    "id": "d2b0b027850d7a08",
-    "date": "2026-12-03",
-    "published": "2026-12-03T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Qwen4-35B-A3B now available on AI Gateway",
-    "link": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
-    "summary": "Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The mo",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:10.769987+00:00"
-   },
-   {
-    "id": "580b12fe768768ee",
-    "date": "2026-12-02",
-    "published": "2026-12-02T23:39:29+00:00",
-    "source": "Product Hunt",
-    "title": "ArcDemo",
-    "link": "https://www.producthunt.com/products/arcdemo",
-    "summary": "Turn your product into an interactive demo for customers Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829834+00:00"
-   },
-   {
-    "id": "438ecac797136118",
-    "date": "2026-12-02",
-    "published": "2026-12-02T20:37:47+00:00",
-    "source": "Product Hunt",
-    "title": "Reverbot",
-    "link": "https://www.producthunt.com/products/reverbot",
-    "summary": "Voice assistant that answers in your earbuds, hands-free Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829826+00:00"
-   },
-   {
-    "id": "32129364d9fed4d0",
-    "date": "2026-12-02",
-    "published": "2026-12-02T20:23:15+00:00",
-    "source": "Product Hunt",
-    "title": "Waku Agent",
-    "link": "https://www.producthunt.com/products/waku-one",
-    "summary": "Say it once on your phone, and every AI agent remembers Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829814+00:00"
-   },
-   {
-    "id": "1e14cbf947f89aec",
-    "date": "2026-12-02",
-    "published": "2026-12-02T19:32:49+00:00",
-    "source": "Product Hunt",
-    "title": "Chui: AI Meeting Notes",
-    "link": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-    "summary": "Meeting notes, plus scripts, live help and a voice keyboard Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:12.829825+00:00"
-   }
-  ],
-  "forecasting": [
-   {
-    "id": "ca6788e83fd0a144",
-    "date": "2026-12-04",
-    "published": "2026-12-04T17:39:25+00:00",
-    "source": "The Oracle by Polymarket",
-    "title": "PRIME SUSPECTS",
-    "link": "https://news.polymarket.com/p/prime-suspects",
-    "summary": "Polymarket traders on the cryptography apocalypse",
-    "topics": [
-     "forecasting",
-     "finance"
-    ],
-    "tags": [
-     "forecasting"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:42:59.925833+00:00"
-   },
-   {
-    "id": "f8187df3d3d98c61",
-    "date": "2026-12-02",
-    "published": "2026-12-02T14:57:16+00:00",
-    "source": "The Oracle by Polymarket",
-    "title": "FIGHT DIRTY",
-    "link": "https://news.polymarket.com/p/fight-dirty",
-    "summary": "Could Democrats use their newfound power to reshape the U.S. political system? A conversation with political scientist David Faris",
-    "topics": [
-     "forecasting",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T18:13:13.333615+00:00"
-   },
-   {
-    "id": "ef18067577457836",
-    "date": "2026-11-21",
-    "published": "2026-11-21T23:57:02+00:00",
-    "source": "Above the Fold (Manifold Markets)",
-    "title": "Graphic Details",
-    "link": "https://news.manifold.markets/p/graphic-details",
-    "summary": "What the markets make of Nvidia without Jensen Huang",
-    "topics": [
-     "forecasting",
-     "changelog",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-22T03:08:30.986953+00:00"
-   }
-  ],
   "finance": [
+   {
+    "id": "a9f06d91a56ee8a6",
+    "date": "2026-12-04",
+    "published": "2026-12-04T19:16:50+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s Friday charts quiz",
+    "link": "https://www.ft.com/content/ec49c98f-7415-4a2e-a15f-4f13fad490b2",
+    "summary": "Plot Like Us",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:18.084452+00:00"
+   },
    {
     "id": "9e6f6335d2291da6",
     "date": "2026-12-04",
@@ -3402,740 +4103,59 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-11-23T22:38:44.317858+00:00"
-   },
-   {
-    "id": "0ced4e3dd5e388c8",
-    "date": "2026-11-23",
-    "published": "2026-11-23T09:43:45+00:00",
-    "source": "FT Alphaville",
-    "title": "And the FTAV chart quiz winner is . . .",
-    "link": "https://www.ft.com/content/f6d92fc6-cc55-40d4-98ed-02d93d76f637",
-    "summary": "Cap diem",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-23T22:38:44.317861+00:00"
    }
   ],
-  "ux": [
+  "forecasting": [
    {
-    "id": "5a515ca1518bf722",
+    "id": "ca6788e83fd0a144",
     "date": "2026-12-04",
-    "published": "2026-12-04T12:18:47+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "The people who hold design systems together",
-    "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-    "summary": "A discussion of the role of “glue people” in design systems Continue reading on UX Collective »",
+    "published": "2026-12-04T17:39:25+00:00",
+    "source": "The Oracle by Polymarket",
+    "title": "PRIME SUSPECTS",
+    "link": "https://news.polymarket.com/p/prime-suspects",
+    "summary": "Polymarket traders on the cryptography apocalypse",
     "topics": [
-     "ux",
-     "design",
-     "ai"
+     "forecasting",
+     "finance"
     ],
     "tags": [
-     "ux"
+     "forecasting"
     ],
     "lang": "en",
-    "first_seen": "2026-12-04T19:43:02.152896+00:00"
+    "first_seen": "2026-12-04T19:42:59.925833+00:00"
    },
    {
-    "id": "7d4fff8aad872dba",
-    "date": "2026-12-03",
-    "published": "2026-12-03T22:02:20+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Hope lies where autocracies fail",
-    "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
-    "summary": "In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us. Are we heading for tragedy or will we flourish? In my previous few articles I have hinted at going back to exploring whether design systems could become the glue bet",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ai-product",
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:11.272963+00:00"
-   },
-   {
-    "id": "1c1bee1e8a832ad4",
-    "date": "2026-12-03",
-    "published": "2026-12-03T11:49:19+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
-    "summary": "We keep a human in the loop so the blame has a body to land on. Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong. In 2025, I did a study about where people draw the line with AI. The user research told the story that people were happy to let it assist ",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:14.703190+00:00"
-   },
-   {
-    "id": "ed7228dc1ad9b534",
+    "id": "f8187df3d3d98c61",
     "date": "2026-12-02",
-    "published": "2026-12-02T22:16:37+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "The designer you can’t afford to cut",
-    "link": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-    "summary": "What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday? Credit: Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons For a Stanford course, I gave an AI design-system auditor a link nobody could see",
+    "published": "2026-12-02T14:57:16+00:00",
+    "source": "The Oracle by Polymarket",
+    "title": "FIGHT DIRTY",
+    "link": "https://news.polymarket.com/p/fight-dirty",
+    "summary": "Could Democrats use their newfound power to reshape the U.S. political system? A conversation with political scientist David Faris",
     "topics": [
-     "ux",
-     "design",
-     "ai"
+     "forecasting",
+     "finance"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-03T13:21:14.703199+00:00"
+    "first_seen": "2026-12-02T18:13:13.333615+00:00"
    },
    {
-    "id": "3004db145c3dd372",
-    "date": "2026-12-02",
-    "published": "2026-12-02T22:15:36+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Missing trash cans, shifting norms",
-    "link": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-    "summary": "On the expiration date of design, and why we’re asked not to eat while walking Continue reading on UX Collective »",
+    "id": "ef18067577457836",
+    "date": "2026-11-21",
+    "published": "2026-11-21T23:57:02+00:00",
+    "source": "Above the Fold (Manifold Markets)",
+    "title": "Graphic Details",
+    "link": "https://news.manifold.markets/p/graphic-details",
+    "summary": "What the markets make of Nvidia without Jensen Huang",
     "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:14.703202+00:00"
-   },
-   {
-    "id": "acfdb7576219f1eb",
-    "date": "2026-12-02",
-    "published": "2026-12-02T14:56:43+00:00",
-    "source": "Nielsen Norman Group",
-    "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-    "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
-    "topics": [
-     "ux",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-02T18:13:15.866557+00:00"
-   },
-   {
-    "id": "068367f385bbab87",
-    "date": "2026-12-02",
-    "published": "2026-12-02T14:42:28+00:00",
-    "source": "Nielsen Norman Group",
-    "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-    "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
-    "topics": [
-     "ux",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-02T18:13:15.866567+00:00"
-   },
-   {
-    "id": "99a473d58b29ccad",
-    "date": "2026-12-01",
-    "published": "2026-12-01T22:49:53+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Say it out loud: The answer to one of design’s most pressing problems",
-    "link": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
-    "summary": "How the ironies of automation are changing design, and how to solve it Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:09.490079+00:00"
-   },
-   {
-    "id": "2ebb60fcb2cb2b4a",
-    "date": "2026-12-01",
-    "published": "2026-12-01T22:49:37+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "You’re living in a networking event that never ends",
-    "link": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
-    "summary": "My audience doesn’t buy me happiness, but it’s my best investment to date Your followers are like a public price tag attached to you Follower count, aka the price tag everyone can see Nobody has ever asked to see my bank statement in a job interview. People are too polite for that. They don’t need t",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
+     "forecasting",
+     "changelog",
+     "product"
     ],
     "tags": [],
     "lang": "en",
-    "first_seen": "2026-12-02T09:00:09.490088+00:00"
-   },
-   {
-    "id": "aefd61c02d13ef71",
-    "date": "2026-12-01",
-    "published": "2026-12-01T13:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "10 Great Sites for UI Design Patterns",
-    "link": "https://ixdf.org/literature/article/10-great-sites-for-ui-design-patterns",
-    "summary": "You don’t want to spend your whole life redesigning the wheel, do you? No, neither do we. If you are looking for a design that solves a problem that has been solved with a different application before, then the template for your wheel is probably already out there. This lets you save time and make a",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791159+00:00"
-   },
-   {
-    "id": "596d5c80dd3fc2e6",
-    "date": "2026-12-01",
-    "published": "2026-12-01T11:50:45+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
-    "link": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
-    "summary": "Cover image designed by the author Seeing is not reading. Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obvious (and interesting) one is that sighting is way faster than reading, and that whe",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:09.490091+00:00"
-   },
-   {
-    "id": "31d560d437a10d21",
-    "date": "2026-12-01",
-    "published": "2026-12-01T11:49:27+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Do AI models design apps that look native?",
-    "link": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
-    "summary": "I asked six AI models for the same apps. They draw native, but not today’s: Android as it was in 2021, the iPhone before iOS 26. Claude, Anthropic’s assistant, helped me write this article and read the study’s screens by eye. The ideas, the protocol and the final edit are mine. In my previous articl",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:09.490094+00:00"
-   },
-   {
-    "id": "8cfa8ca3c168dc9f",
-    "date": "2026-12-01",
-    "published": "2026-12-01T11:49:00+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "When GenAIs color brew for color deficiency",
-    "link": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-    "summary": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for… Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:09.490098+00:00"
-   },
-   {
-    "id": "d7e8d44fe6901041",
-    "date": "2026-12-01",
-    "published": "2026-12-01T11:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Your Practical Prompt Playbook: Get Better Results from AI Right Now",
-    "link": "https://ixdf.org/literature/article/how-to-craft-effective-text-prompts-for-design",
-    "summary": "If you’re going to collaborate seamlessly with Artificial Intelligence (AI), then you’ve got to master the art of effective communication and, with that, craft prompts that precisely guide the AI to the outcomes you want. Let's look at the complexities of prompt engineering and practical techniques ",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791167+00:00"
-   },
-   {
-    "id": "6b7a4c5cce9e900c",
-    "date": "2026-12-01",
-    "published": "2026-12-01T10:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Don’t Make Me Think – Key Learning Points for UX Design for the Web",
-    "link": "https://ixdf.org/literature/article/don-t-make-me-think-key-learning-points-for-ux-design-for-the-web",
-    "summary": "Don’t Make Me Think is the title of a book by the HCI and Usability engineer Steve Krug. It teaches UX designers how to deliver great user experiences in a very simple and accessible way. Since its release in the year 2000 it has become one of the defining texts in the industry and an invaluable gui",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791170+00:00"
-   },
-   {
-    "id": "d2efef94cb1a0018",
-    "date": "2026-11-30",
-    "published": "2026-11-30T22:28:09+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "We’ve designed away the disagreement",
-    "link": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
-    "summary": "What happens when algorithms and AI assistants stop challenging the way we think? Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:23.619101+00:00"
-   },
-   {
-    "id": "e0b9ad872bbf5eef",
-    "date": "2026-11-30",
-    "published": "2026-11-30T15:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "How to Change Your Career from Graphic Design to UX Design",
-    "link": "https://ixdf.org/literature/article/how-to-change-your-career-from-graphic-design-to-ux-design",
-    "summary": "If there’s an occupation that is 100% linked with the public’s idea of what design is all about, it’s graphic design. From the familiar golden arches of the McDonald’s brand to the typography and colors of movie posters, graphic designers create some of the most iconic and ubiquitous designs around ",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791172+00:00"
-   },
-   {
-    "id": "edf2c118527ddca7",
-    "date": "2026-11-30",
-    "published": "2026-11-30T13:57:47+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "What AI is doing to us, How to write skills, Are we building better things",
-    "link": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
-    "summary": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX ",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:23.619108+00:00"
-   },
-   {
-    "id": "cf10df3dea371378",
-    "date": "2026-11-30",
-    "published": "2026-11-30T11:06:53+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Shut up and drive",
-    "link": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
-    "summary": "Our obsession with conversational AI in cars might be making driving less safe; here’s why. Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:23.619111+00:00"
-   },
-   {
-    "id": "4c79513d46dbca99",
-    "date": "2026-11-29",
-    "published": "2026-11-29T16:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Data Analysis: Techniques, Tools, and Processes",
-    "link": "https://ixdf.org/literature/article/data-analysis-techniques",
-    "summary": "Data analysis is one of those terms that “is what it sounds like,” although there’s more to it than may meet the eye. In any case, it’s a valuable skill for making better decisions—a skill that you can bring to bear on both your professional and personal life, from personal budgeting to analyzing cu",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-30T04:12:35.833465+00:00"
-   },
-   {
-    "id": "c08a8fbd113cceae",
-    "date": "2026-11-29",
-    "published": "2026-11-29T15:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "What is a Sitemap in UX Design?",
-    "link": "https://ixdf.org/literature/article/ux-sitemap",
-    "summary": "A UX sitemap is a visual tool that’s a handy aid for you as a user experience (UX) designer. It doesn’t just organize a website's content and structure—in how it displays how web pages connect and relate—but identifies gaps and prioritizes content, too. From that, it’s a great aid to nurture a good,",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-30T04:12:35.833471+00:00"
-   },
-   {
-    "id": "d2cd38cc377461e3",
-    "date": "2026-11-29",
-    "published": "2026-11-29T11:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "8 Best AI Tools for UX Designers",
-    "link": "https://ixdf.org/literature/article/ai-tools-for-ux-designers",
-    "summary": "If you’re a user experience (UX) designer and smarter and more efficient design solutions are what you make a quest of to arrive at on your design journey, then read on—you’re in the right place, as we know how much of a game-changer it can be for your user experience projects when you know how to t",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791174+00:00"
-   },
-   {
-    "id": "70c7333af4d6509c",
-    "date": "2026-11-28",
-    "published": "2026-11-28T23:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Principle of Consistency and Standards in User Interface Design",
-    "link": "https://ixdf.org/literature/article/principle-of-consistency-and-standards-in-user-interface-design",
-    "summary": "Learn to design with consistency and standards in mind and understand the reasons why they’re important to incorporate them into your work. Derived from Jakob Nielsen and Rolf Molich’s Ten User Interface (UI) Guidelines, ‘Consistency and Standards’ are evident in many of the widely-used products cre",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791175+00:00"
-   },
-   {
-    "id": "99cd37e98e00dd1a",
-    "date": "2026-11-28",
-    "published": "2026-11-28T12:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "The Key Elements & Principles of Visual Design",
-    "link": "https://ixdf.org/literature/article/the-building-blocks-of-visual-design",
-    "summary": "Visual design is about creating and making the general aesthetics of a product consistent. To create the aesthetic style of a website or app, we work with fundamental elements of visual design, arranging them according to principles of design. These elements and principles together form the building",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791177+00:00"
-   },
-   {
-    "id": "a5c74c4bfcbc2c9d",
-    "date": "2026-11-28",
-    "published": "2026-11-28T11:48:55+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "What working with AI is doing to us",
-    "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-    "summary": "Essays from designers in the middle of the AI storm. Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doing to user research, and what’s happening to the much-chased “design process.” Humankind goes the oth",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-28T18:56:22.598631+00:00"
-   },
-   {
-    "id": "a374dcb10f88ba8b",
-    "date": "2026-11-28",
-    "published": "2026-11-28T11:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Picture Perfect: How to Use Visuals to Elevate Your UX/UI Design Portfolio Case Studies",
-    "link": "https://ixdf.org/literature/article/how-to-use-visuals-ux-ui-case-study",
-    "summary": "Visuals are one of the most essential and exciting parts of your UX/UI design case study—they’re fun to create and boost engagement. Your hard work and ingenious designs will take center stage and show off your capabilities as a designer. But your final designs are not the only visuals that get thei",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux",
-     "finance-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791178+00:00"
-   },
-   {
-    "id": "70c33fa9063b9532",
-    "date": "2026-11-28",
-    "published": "2026-11-28T10:08:00+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-    "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-    "summary": "My story of building human-led process in design. Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-28T18:56:22.598640+00:00"
-   },
-   {
-    "id": "b25188c79795c4e0",
-    "date": "2026-11-28",
-    "published": "2026-11-28T10:06:49+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "The day after a holiday Japan doesn’t have",
-    "link": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-    "summary": "Japan has over 2,600 registered anniversaries and keeps importing more. Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-28T18:56:22.598642+00:00"
-   },
-   {
-    "id": "f01a8aa3e2b2caca",
-    "date": "2026-11-28",
-    "published": "2026-11-28T10:05:49+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "The end of the interface is the beginning of design",
-    "link": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-    "summary": "AI already builds interfaces without a designer pushing a single pixel. Soon, users will not even see the interfaces we design: their agents will. Design can burn out like a meteor, or go back to what it was always meant to be: solving problems. Design is changing. DesignOps is changing. Our role as",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "notification",
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-28T18:56:22.598644+00:00"
-   },
-   {
-    "id": "a73c114496200552",
-    "date": "2026-11-27",
-    "published": "2026-11-27T17:00:00+00:00",
-    "source": "Nielsen Norman Group",
-    "title": "Usability Testing 101",
-    "link": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-    "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
-    "topics": [
-     "ux",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-27T19:57:12.966128+00:00"
-   },
-   {
-    "id": "8006b952f40960e5",
-    "date": "2026-11-27",
-    "published": "2026-11-27T12:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "User Personas vs Customer Personas: What's the Difference?",
-    "link": "https://ixdf.org/literature/article/user-personas-vs-customer",
-    "summary": "Personas drive both the products users love and the campaigns buyers trust. But mix them up—using a customer persona to solve a UX challenge—and you'll build solutions that miss the mark. Both personas have names, photos, and stories; both seem to represent your audience. Yet, confusing them leads t",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-30T04:12:35.833473+00:00"
-   },
-   {
-    "id": "3d4b06399edea62b",
-    "date": "2026-11-27",
-    "published": "2026-11-27T12:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Grab Hiring Managers’ Attention with Your Design Portfolio Right From the Start",
-    "link": "https://ixdf.org/literature/article/grab-hiring-managers-attention-with-your-design-portfolio-right-from-the-start",
-    "summary": "How do you ensure your design portfolio grabs the attention of potential employers from the get-go? Your hook holds the answer—the gateway to make a memorable impression. Let's discover how to craft a hook that captivates and sets you apart.In this video, Morgane Peng, Design Director at Societe Gen",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791185+00:00"
-   },
-   {
-    "id": "b6f7e92511f304fc",
-    "date": "2026-11-27",
-    "published": "2026-11-27T11:22:26+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "How I use AI as a solo designer",
-    "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
-    "summary": "Things that work well, and things that kind of failed. I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma, with a few specks of usa",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-27T19:57:13.777159+00:00"
-   },
-   {
-    "id": "df20a0d79cdfcb4e",
-    "date": "2026-11-27",
-    "published": "2026-11-27T03:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Stage 4 in the Design Thinking Process: Prototype",
-    "link": "https://ixdf.org/literature/article/stage-4-in-the-design-thinking-process-prototype",
-    "summary": "One of the best ways to gain insights in a Design Thinking process is to carry out some form of prototyping. This method involves producing an early, inexpensive, and scaled down version of the product in order to reveal any problems with the current design. Prototyping offers designers the opportun",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791187+00:00"
-   },
-   {
-    "id": "96961932dc17ddad",
-    "date": "2026-11-26",
-    "published": "2026-11-26T12:18:31+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-    "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
-    "summary": "Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself; we’re learning from AI, and nobody’s minding the loop. Welp. By Edz Norton ( source ) I have a feeling about AI. I know that’s an odd way to open an essay about AI, but hey, I’ve never been known as s",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-26T20:10:28.196337+00:00"
-   },
-   {
-    "id": "68864879ad89e4d7",
-    "date": "2026-11-26",
-    "published": "2026-11-26T12:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Keep These Goals in Mind to Create Successful Service Designs",
-    "link": "https://ixdf.org/literature/article/keep-these-goals-in-mind-to-create-successful-service-designs",
-    "summary": "It’s important to have a good understanding of the ideal goals of service design—we need to know what to reach for if we want to create great service experiences! Here Frank explains the origins and goals of service design, so we know what to strive for in our own designs.[[video:138]]Download our T",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791188+00:00"
-   },
-   {
-    "id": "a30f68dbe095292e",
-    "date": "2026-11-26",
-    "published": "2026-11-26T12:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Increase Competitiveness in Users with Leader Boards",
-    "link": "https://ixdf.org/literature/article/increase-competitiveness-in-users-with-leader-boards",
-    "summary": "We humans are competitive creatures, and creators of successful online games and sports applications use this knowledge to egg us on with leader boards. However, as a designer, you can apply leader boards in so many other situations to encourage users to engage more, or produce better output. Trust ",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791190+00:00"
-   },
-   {
-    "id": "444d59f4e5043f50",
-    "date": "2026-11-25",
-    "published": "2026-11-25T22:34:52+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Things you’re not supposed to say on LinkedIn",
-    "link": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
-    "summary": "What happens to how people write about work when readers can hire (or fire) them? Continue reading on UX Collective »",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-26T04:59:56.078371+00:00"
-   },
-   {
-    "id": "c1ff17938fbc6236",
-    "date": "2026-11-25",
-    "published": "2026-11-25T22:34:12+00:00",
-    "source": "UX Collective (Medium)",
-    "title": "Future-proofing is dead and AI killed it",
-    "link": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
-    "summary": "France built the most future-proofed thing on the planet and then opposition circumvented it. We have always tried to build things that outlast whatever comes next. AI makes that impossible. The solution is the opposite of what you think. When creating products, the goal is often to try and future-p",
-    "topics": [
-     "ux",
-     "design",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-26T04:59:56.078376+00:00"
-   },
-   {
-    "id": "74b320c8553eeb4e",
-    "date": "2026-11-25",
-    "published": "2026-11-25T15:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "Understanding Your Business To Get Your UX Strategy Right",
-    "link": "https://ixdf.org/literature/article/understanding-your-business-to-get-your-ux-strategy-right",
-    "summary": "In order to get your UX strategy right, you need to dig a little deeper than just into your user’s wants, needs, dreams and desires. One of the key elements, for getting your UX strategy just right, is understanding the business itself.You must deliver on the overall business strategy to succeed. Yo",
-    "topics": [
-     "ux",
-     "design"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-03T22:06:36.791191+00:00"
+    "first_seen": "2026-11-22T03:08:30.986953+00:00"
    }
   ],
   "macro": [
@@ -4376,22 +4396,6 @@
     ],
     "lang": "en",
     "first_seen": "2026-11-23T22:38:52.626901+00:00"
-   },
-   {
-    "id": "d172af2a8f6f9b36",
-    "date": "2026-11-20",
-    "published": "2026-11-20T16:04:30+00:00",
-    "source": "CalculatedRisk Newsletter",
-    "title": "MBA: Mortgage Delinquencies Increased in Q3 2026",
-    "link": "https://calculatedrisk.substack.com/p/mba-mortgage-delinquencies-increased-16d",
-    "summary": "Foreclosures increasing year-over-year",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-21T17:57:53.763118+00:00"
    }
   ],
   "growth": [
@@ -4445,38 +4449,18 @@
     "lang": "en",
     "first_seen": "2026-12-01T00:04:21.539570+00:00"
    }
-  ],
-  "crypto": [
-   {
-    "id": "409efbac3840ea4b",
-    "date": "2026-11-20",
-    "published": "2026-11-20T13:31:27+00:00",
-    "source": "Ecoinometrics",
-    "title": "ETF Outflows Put Bitcoin's $60K Support at Risk",
-    "link": "https://ecoinometrics.substack.com/p/etf-outflows-put-bitcoins-60k-support",
-    "summary": "Also Even Gold Is Struggling & A Year Later, Rates Are the Big Difference",
-    "topics": [
-     "crypto",
-     "macro",
-     "dataviz",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-21T17:57:49.324913+00:00"
-   }
   ]
  },
  "tag_counts": {
-  "ai-product": 398,
-  "ux": 173,
-  "growth": 133,
-  "finance-product": 129,
-  "data": 59,
-  "notification": 42,
-  "dashboard": 40,
-  "forecasting": 24,
-  "retention": 23,
+  "ai-product": 386,
+  "ux": 172,
+  "growth": 135,
+  "finance-product": 133,
+  "data": 56,
+  "notification": 41,
+  "dashboard": 38,
+  "retention": 24,
+  "forecasting": 23,
   "onboarding": 11
  },
  "sources_ok": 57,
