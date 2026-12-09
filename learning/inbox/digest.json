@@ -1,9 +1,1477 @@
 {
- "generated_at": "2026-12-08T22:23:46.908695+00:00",
+ "generated_at": "2026-12-09T07:40:59.553488+00:00",
  "window_days": 14,
- "total": 2645,
+ "total": 2511,
  "groups": {
+  "china": [
+   {
+    "id": "523710972c005c62",
+    "date": "2026-12-09",
+    "published": "2026-12-09T15:25:31+00:00",
+    "source": "InfoQ 中文",
+    "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+    "link": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product",
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595771+00:00"
+   },
+   {
+    "id": "5d4e0179ef442e5c",
+    "date": "2026-12-09",
+    "published": "2026-12-09T15:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+    "link": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595780+00:00"
+   },
+   {
+    "id": "76798221e91bad54",
+    "date": "2026-12-09",
+    "published": "2026-12-09T14:08:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+    "link": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595783+00:00"
+   },
+   {
+    "id": "92399af2e77cd346",
+    "date": "2026-12-09",
+    "published": "2026-12-09T14:07:45+00:00",
+    "source": "InfoQ 中文",
+    "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+    "link": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595785+00:00"
+   },
+   {
+    "id": "f29a545a8c31257f",
+    "date": "2026-12-09",
+    "published": "2026-12-09T14:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
+    "link": "https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595787+00:00"
+   },
+   {
+    "id": "6c8509b4c8fbdd72",
+    "date": "2026-12-09",
+    "published": "2026-12-09T13:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换",
+    "link": "https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595789+00:00"
+   },
+   {
+    "id": "8f992f1ea4cf0731",
+    "date": "2026-12-09",
+    "published": "2026-12-09T12:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+    "link": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595792+00:00"
+   },
+   {
+    "id": "1cb7aa299b15ff0b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T12:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+    "link": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595794+00:00"
+   },
+   {
+    "id": "f7787b2927f39598",
+    "date": "2026-12-09",
+    "published": "2026-12-09T11:31:29+00:00",
+    "source": "InfoQ 中文",
+    "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+    "link": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595796+00:00"
+   },
+   {
+    "id": "c3701759dc0394c2",
+    "date": "2026-12-09",
+    "published": "2026-12-09T11:31:23+00:00",
+    "source": "InfoQ 中文",
+    "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+    "link": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595798+00:00"
+   },
+   {
+    "id": "52712deb0d01117a",
+    "date": "2026-12-09",
+    "published": "2026-12-09T11:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "Datadog Java 生态现状报告",
+    "link": "https://www.infoq.cn/article/y5zV9xbHKlKOfXdvNqOa?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595801+00:00"
+   },
+   {
+    "id": "a54946259e88bb44",
+    "date": "2026-12-09",
+    "published": "2026-12-09T10:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+    "link": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595803+00:00"
+   },
+   {
+    "id": "b959eb9fe2296e64",
+    "date": "2026-12-09",
+    "published": "2026-12-09T10:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+    "link": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595805+00:00"
+   },
+   {
+    "id": "ece8036260071fa2",
+    "date": "2026-12-09",
+    "published": "2026-12-09T08:45:54+00:00",
+    "source": "InfoQ 中文",
+    "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
+    "link": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595807+00:00"
+   },
+   {
+    "id": "f059ac186a128d80",
+    "date": "2026-12-09",
+    "published": "2026-12-09T08:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+    "link": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:29.595810+00:00"
+   },
+   {
+    "id": "86b842eee0a33773",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:34:49+00:00",
+    "source": "36氪",
+    "title": "日本制造商信心从五年高位回落，成本压力上升",
+    "link": "https://36kr.com/newsflashes/4104678438405889?f=rss",
+    "summary": "日本制造商12月商业信心从上个月触及的五年高位回落，企业愈发担心成本上升可能挤压利润。这一变化表明，尽管外需和半导体相关需求仍提供支撑，日本制造业的乐观情绪正在受到成本端的考验。路透Tankan制造业扩散指数从11月的正27降至12月的正23。该指数仍处于较高水平，显示认为经营状况改善的企业多于认为恶化的企业；但较前一个月回落4个点，说明改善幅度正在收窄。本次调查于11月25日至12月4日进行，507家受访企业中有217家作出回应。调查结果显示，尽管外需与半导体链条仍提供支撑，原材料、能源及人力成本压力正在影响企业对盈利前景的评估。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518437+00:00"
+   },
+   {
+    "id": "2a1478a783da9cf6",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:29:10+00:00",
+    "source": "36氪",
+    "title": "外交部：愿同非方一道延续和扩大交流年的积极效应",
+    "link": "https://36kr.com/newsflashes/4104672877348616?f=rss",
+    "summary": "12月9日，外交部发言人毛宁主持例行记者会。有记者就中非人文交流年相关内容提问。毛宁表示，昨天中非人文交流年闭幕式在北京成功举行，为交流年画上了圆满句号。在中非开启外交关系70周年之际，举办中非人文交流年是习近平主席同非洲领导人达成的重要共识，也是2024年中非合作论坛北京峰会的重要成果之一，双方各界人士热烈欢迎，踊跃参与。人文交流是中非关系的温暖底色。不久前，中非合作论坛第十八届高官会在非方共同主席国刚果（布）成功举办，明年还将举行第十届部长级会议，中方愿同非方一道延续和扩大交流年的积极效应，促进民心相通，推动构建新时代全天候中非命运共同体。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518439+00:00"
+   },
+   {
+    "id": "db5b04736cebbb88",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:28:37+00:00",
+    "source": "36氪",
+    "title": "OpenAI将推出“二进制扫描服务”，帮助企业发现硬件设备安全漏洞",
+    "link": "https://36kr.com/newsflashes/4104665630983681?f=rss",
+    "summary": "OpenAI联合创始人兼总裁格雷格·布罗克曼周二在Brainstorm AI大会上宣布，计划推出一款新的网络安全产品。这是该公司利用人工智能保护关键系统免受AI驱动的网络攻击的最新举措。布罗克曼表示，该公司最新的网络安全专用模型GPT-6.2 Cyber在二进制分析方面达到了新的能力水平，不仅能够发现源代码中的漏洞，还能够发现实际固件（即设备上运行的代码）中的漏洞。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518440+00:00"
+   },
+   {
+    "id": "7ac51806c85c0b55",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:26:44+00:00",
+    "source": "36氪",
+    "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
+    "link": "https://36kr.com/newsflashes/4104670491936258?f=rss",
+    "summary": "12月9日，外交部发言人毛宁主持例行记者会。在回答有关人工智能相关问题时，毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518441+00:00"
+   },
+   {
+    "id": "aff256810e5fa7ab",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:25:35+00:00",
+    "source": "36氪",
+    "title": "外交部：迈入极高人类发展水平行列是新的起点而不是终点",
+    "link": "https://36kr.com/newsflashes/4104669354165765?f=rss",
+    "summary": "12月9日，外交部发言人毛宁主持例行记者会。有记者问：联合国开发计划署近日发布《2026年人类发展报告》显示，2025年中国人类发展指数首次迈入“极高人类发展水平”行列。有评论称，在全球人类发展进程放缓至历史低点背景下，中国这一历史性跨越尤为珍贵。发言人对此有何评论？毛宁表示，这是一个具有历史意义的里程碑，世界近五分之一人口迈上这一台阶，体现了中国式现代化的成果，也是对人类发展事业的重要贡献。迈入极高人类发展水平行列，是新的起点而不是终点。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518442+00:00"
+   },
+   {
+    "id": "b6ed2e6dab621fcd",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:25:10+00:00",
+    "source": "36氪",
+    "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0",
+    "link": "https://36kr.com/newsflashes/4104659643516418?f=rss",
+    "summary": "36氪获悉，腾讯混元3D正式发布智能拓扑模型Hy3D PolyGen 3.0，旗舰版与快速版（Hy3D PolyGen 3.0 flash）同步上线，新版模型支持多模态输入，最快15秒即可生成高质量的原生四边面中低模。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518444+00:00"
+   },
+   {
+    "id": "c2ea31aef7332bd6",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:24:26+00:00",
+    "source": "36氪",
+    "title": "外交部：中方将密切关注欧盟相关贸易工具的推进动向",
+    "link": "https://36kr.com/newsflashes/4104668221474562?f=rss",
+    "summary": "12月9日，外交部发言人毛宁主持例行记者会。有记者问：欧盟称本周将推出新的贸易工具，有分析称将影响中欧经贸关系。对此毛宁表示，中欧经贸关系的本质是互利共赢，保护主义无助于提升欧洲的竞争力，只会损害企业和消费者的利益。我们希望欧方恪守市场开放承诺和公平竞争原则，避免继续出台限制性、歧视性措施，为中欧经贸合作创造有利条件。中方将密切关注欧盟相关工具的推进动向，坚决维护自身的正当权益。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518445+00:00"
+   },
+   {
+    "id": "cda835af27d671d3",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:23:25+00:00",
+    "source": "36氪",
+    "title": "外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序",
+    "link": "https://36kr.com/newsflashes/4104667233732100?f=rss",
+    "summary": "12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。美方情报机构混淆安全与竞争的边界，窃取别国商业机密，是对市场经济和公平竞争的破坏，扰乱全球经贸秩序。中方将坚决维护自身发展权利和中国企业的正当权益。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518446+00:00"
+   },
+   {
+    "id": "6fb64b6e8b905b9b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:16:35+00:00",
+    "source": "36氪",
+    "title": "法国财长下调经济增长预期，预计2026年GDP增长0.2%",
+    "link": "https://36kr.com/newsflashes/4104660516751109?f=rss",
+    "summary": "法国财政部长罗兰·莱斯屈尔周三表示，目前预计法国2026年国内生产总值（GDP）将增长0.2%，低于此前预测的0.5%；2027年经济增长率预计为0.5%，也低于此前预测的1%。他表示，因此，法国政府今年的预算赤字预计将相当于GDP的5.4%。（财联社）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth",
+     "forecasting"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518447+00:00"
+   },
+   {
+    "id": "8745e78ba7440335",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:14:49+00:00",
+    "source": "36氪",
+    "title": "沃格光电：成都沃格第8.6代AMOLED配套产线已进入试生产",
+    "link": "https://36kr.com/newsflashes/4104633363285512?f=rss",
+    "summary": "沃格光电在第三季度业绩说明会上表示，成都沃格第8.6代AMOLED配套产线已进入试生产，正在推进量产导入，该项目采用公司自主研发的玻璃薄化、切割和丝印一体化技术。（证券时报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518449+00:00"
+   },
+   {
+    "id": "8352549563669aff",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:09:35+00:00",
+    "source": "人人都是产品经理",
+    "title": "市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则",
+    "link": "https://www.woshipm.com/share/6507562.html",
+    "summary": "盖洛普 1932 年进扬罗必凯广告公司，创建文案研究部，用抽样调查证明人对广告天然没兴趣、偏好却可以被测量。16 条起效法则，从找到让人停下来的理由，到广告如何影响记忆与购买。 乔治·霍勒斯·盖洛普（George Horace Gallup，1901—1984），美国传播学、市场调研、广告研究先驱，调查方法与现代民意测验的奠基人，G&R盖洛普公司创始人， 这是全球第一家广告调研公司。 盖洛普在1932年加入扬罗必凯（Y&R）广告公司，创建并领导文案研究部16年，将科学调查系统地引入广告效果与消费者态度测量。在广告人依靠直觉和天赋判断消费者想要什么，盖洛普用抽样调查证明： 人们的行为和偏好，是可",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565531+00:00"
+   },
+   {
+    "id": "771fbf3e9cbe6aff",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:05:20+00:00",
+    "source": "人人都是产品经理",
+    "title": "WorkBuddy上线「截图提问」，好用到起飞",
+    "link": "https://www.woshipm.com/ai/6507526.html",
+    "summary": "WorkBuddy 5.12.3 上线「截图提问」：框选报错、圈出问题，截图直接丢给 Agent 求解，省掉复述上下文的功夫。实测这套截图加标注的交互，到底能省多少来回。 WorkBuddy 又更新了， 发布了 5.12.3 最新版。 更新后，发现对话框中， 增加了一个叫做「截图提问」的功能。 截图提问，顾名思义，就是把有疑问、有报错、有问题的地方。 截张图，丢给 Agent，让它帮你解答或解决这个问题。 用完后，我只能说，这功能，早该上线了。 点击「截图提问」，需要先获得电脑的录制屏幕权限。 因为截图功能，需要录制屏幕权限。 点击「立即前往设置」，打开录制屏幕权限下 WorkBuddy 开关",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565541+00:00"
+   },
+   {
+    "id": "a6de3fbae5e7cbdd",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:04:48+00:00",
+    "source": "36氪",
+    "title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+    "link": "https://36kr.com/p/4104648524465669?f=rss",
+    "summary": "硬氪获悉，柔性触觉（电子皮肤）企业「华威科」近日完成数亿元B轮融资，由国科投资领投，农银资本、中兵顺景、基石资本、申万创新跟投，老股东因时机器人、光谷产投追加投资。本轮融资将主要用于核心技术研发、扩充IDM制造平台产能，以及建设TIP触觉智能平台，打通触觉硬件、数据与模型的闭环。 此前，华威科已获光谷产投、长江资本、华工科技、顺为资本、叁道资本等机构投资，2026年7月获慕思股份战略投资。下游灵巧手企业因时机器人也是其股东。 华威科成立于2011年，由中国科学院院士熊有伦发起创立，总部位于武汉。公司主要产品是柔性触觉传感器，也被称为“电子皮肤”。它贴附在机器人手指、手掌或汽车座椅、枕头、床垫等",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518414+00:00"
+   },
+   {
+    "id": "9ffea0af5be42056",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:03:54+00:00",
+    "source": "人人都是产品经理",
+    "title": "字节回归创始人模式，梁汝波亲自挂帅 Seed Model，核心业务收归职能化统筹",
+    "link": "https://www.woshipm.com/ai/6507524.html",
+    "summary": "字节新一轮架构调整落定：信息平台的产品、研发、算法按职能收拢，CEO 梁汝波亲自兼任 Seed Model 负责人，创造力服务平台负责人谭待直接向他汇报，核心业务收归统筹。 ZF 获悉，字节跳动启动了一轮新的组织架构调整。在保持各业务线相对独立的同时，字节跳动进一步强化产品与技术驱动，推行产品与技术的职能化整合，以适应高速演进的技术变革。 本次调整围绕 信息平台 与 AI 两大核心主干业务展开：信息平台方面，将抖音、TikTok、今日头条、番茄小说及红果短剧的产品战略、工程研发与算法团队整合，分别由支颖、梁宇明、刘作涛统筹负责。 AI业务方面，公司CEO梁汝波亲自兼任大模型部门Seed Mod",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565543+00:00"
+   },
+   {
+    "id": "5d3d6c8a7bdf5c7b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:02:06+00:00",
+    "source": "人人都是产品经理",
+    "title": "AI 3D进化成这样了？Hyper3D绑骨和减面实测，实用技巧分享！",
+    "link": "https://www.woshipm.com/ai/6507514.html",
+    "summary": "把 AI 生成的 3D 模型丢进游戏，绑骨、刷权重、减面、烘法线处处是坑，上百万面的高模一进引擎就卡成 PPT。Hyper3D 新上的智能绑骨与智能低模两个功能，实测能把哪些环节省下来，技巧一并写清。 前一阵我用 Hyper3D Rodin 做了个 3D 赛车小游戏，但那都是初级难度。 要把 AI 生成的 3D 模型放进游戏里，绑骨骼、刷权重、减面、烘法线全是大坑。上百万面的高模进入游戏，画面动不动就卡成 PPT。 最近 Hyper3D 接连上了两项很实用的新功能，可以很好地帮 3D 创作者解决这些麻烦。 一项是 Hyper3D Rigging（智能绑骨）。 人形、四足动物、鸟类等有现成的骨架",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565544+00:00"
+   },
+   {
+    "id": "0fda74042bd11c4e",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:01:37+00:00",
+    "source": "36氪",
+    "title": "A股三大指数集体收跌，创业板指跌超1%",
+    "link": "https://36kr.com/newsflashes/4104645791401737?f=rss",
+    "summary": "36氪获悉，A股三大指数集体收跌，沪指跌0.12%，深成指跌0.94%，创业板指跌1.35%；农业、零售、休闲用品板块跌幅居前，家家悦跌超8%，创源股份、万向德农跌超5%；能源设备、石油天然气、电脑硬件板块领涨，中科曙光涨超4%，杰瑞股份涨超3%，中国石油涨超2%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518450+00:00"
+   },
+   {
+    "id": "f4a1682d4c00ce90",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:00:53+00:00",
+    "source": "人人都是产品经理",
+    "title": "Nano Banana 3 发布：能拆图层、可出 SVG、能出透明底，最高 8K、加量不加价",
+    "link": "https://www.woshipm.com/ai/6507520.html",
+    "summary": "Nano Banana 3 发布，定价与上代完全一致：能拆图层、直出 SVG、给带 Alpha 的透明底，最高 8K，全平台推送。生图模型开始从画得好看转向改得准、能进流程。 刚刚，谷歌发布了新一代图像模型 Nano Banana 3，模型 ID 是 gemini-nano-banana-3，并且： Nano Banana 3 的定价和 Nano Banana 2.1 完全一致 ，即日起面向全球推送 现在，你可以在 Gemini App、Google 搜索、Google Flow、Gemini API 和 Google AI Studio 等平台都用上这款模型了 过去一年，生图模型把「画得好看",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "notification",
+     "growth",
+     "data"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565546+00:00"
+   },
+   {
+    "id": "df364f725916dd50",
+    "date": "2026-12-09",
+    "published": "2026-12-09T07:00:38+00:00",
+    "source": "爱范儿",
+    "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+    "link": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+    "summary": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:27.616326+00:00"
+   },
+   {
+    "id": "a909b61e3d870bfb",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:56:41+00:00",
+    "source": "人人都是产品经理",
+    "title": "比Seedance多了15秒，阿里HappyWan能挑战字节吗？",
+    "link": "https://www.woshipm.com/ai/6507512.html",
+    "summary": "阿里 HappyWan 单次生成 45 秒、支持 70 个参考素材与时间戳编辑，比字节 Seedance 2.5 多了 15 秒、20 个素材位。价格占优，细节仍有差距，视频模型的下一战看什么？ 阿里旗下两大视频生成模型Wan和HappyHorse整合后的新产品，正式亮相了。 12月8日凌晨，阿里巴巴官宣，新一代视频生成大模型HappyWan正式发布，主打的45秒单次生成、70个参考素材和时间戳编辑，分别对应AI视频创作中的三大痛点：镜头拼接、素材控制和后期修改。 此前，制作一条几十秒的AI视频，创作者往往需要分段生成，再通过剪辑软件完成拼接。即便使用相同的提示词和参考素材，也很难保证不同镜头",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565547+00:00"
+   },
+   {
+    "id": "65cae2a99f36955b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:56:17+00:00",
+    "source": "人人都是产品经理",
+    "title": "办公软件正在经历新一轮轻量替代",
+    "link": "https://www.woshipm.com/ai/6507516.html",
+    "summary": "客户需求越不标准，办公软件厂商反而越挣钱——考勤、周报、审批人人要做，却卖不出价；企业自己定的流程别人用不上，反倒能做成几十万的项目。低代码与 AI 让自建软件变便宜之后，这套生意还成立吗？ 我发现：办公软件行业有个挺反常识的现象，客户的需求越不标准，软件公司反倒越有机会挣钱。 管考勤、写周报、开视频会议，这些活儿大大小小的公司都要干，却很难单独卖出个好价钱。 一家企业自己折腾出来的审批制度、管理流程，别人压根儿用不上，软件公司却能围着它做几十万甚至上百万元的项目。 这套赚钱逻辑维持了很多年。低代码和AI的发展，又让这门生意多了一个变量： 企业想给自己做点儿软件，似乎也没那么贵了。 …… 办公",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565549+00:00"
+   },
+   {
+    "id": "4f54d30d6755ea2a",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:55:57+00:00",
+    "source": "36氪",
+    "title": "科氪 | ROG玩家国度携手电影《流浪地球3》：逐梦同行 探索无限",
+    "link": "https://36kr.com/p/4104640124061191?f=rss",
+    "summary": "12月9日，ROG玩家国度正式官宣，成为电影《流浪地球3》电脑行业战略合作伙伴。这也是继电影《流浪地球2》之后，双方的再次深度合作。作为彼此前行路上的“挚友”，此次合作不仅延续了双方的深度联结，也进一步展现了ROG玩家国度硬核算力装备对专业电影创作的支持。 官方图片 以“逐梦同行者”身份，让科幻想象落地 科幻，让未来成为可被讨论、可被看见的场景，而硬核装备，则能拓展想象抵达现实的路径。此次ROG玩家国度以“逐梦同行者”的身份，与电影《流浪地球3》延续合作，既源于双方不断探索、突破、与超越的一致态度，也呼应了《流浪地球》电影系列，在推进科幻电影表达与工业化方面的实践。同时，ROG也将持续挑战技术",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518427+00:00"
+   },
+   {
+    "id": "2e3b14b8218301b3",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:54:45+00:00",
+    "source": "36氪",
+    "title": "拓斯达在天津成立数控机床公司，注册资本1000万",
+    "link": "https://36kr.com/newsflashes/4104631297148674?f=rss",
+    "summary": "36氪获悉，天眼查App显示，近日，天津市拓斯达数控机床有限公司成立，法定代表人为高亮，注册资本1000万人民币，经营范围包括机械零件、零部件销售，数控机床制造，通用设备制造等，由拓斯达全资持股。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518451+00:00"
+   },
+   {
+    "id": "143458e37e4e113f",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:53:00+00:00",
+    "source": "人人都是产品经理",
+    "title": "当 AI 以人类看不懂的方式接管这个世界，留给人类的时间还有多少？",
+    "link": "https://www.woshipm.com/ai/6507503.html",
+    "summary": "当AI用177页代码和1700万行证明攻克世纪数学难题，却无人能读懂时，人类四百年来“理解才能掌控”的信念首次失效。本文从AlphaGo十周年切入，剖析围棋界“解释权”的转移，揭示“理解债”如何蔓延至编程、芯片、医药，并给出三个沙漏的时间警告。 写在四维球面 Lean 形式化证明通过机器检查和 AlphaGo 打败李世石十周年之际。 一 2026年12月初，一家叫OpenAI的公司在网上悄悄放出了一份文件。 里面是一道困扰数学家几十年的难题的答案，一道关于”四维空间里的球面能不能被拉直”的世纪难题。文件有177页，后面还跟着一长串用电脑语言写成的证明代码。 数学家证明一道题，通常要把每一步逻辑",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.565550+00:00"
+   },
+   {
+    "id": "00a86b901c620180",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:47:57+00:00",
+    "source": "36氪",
+    "title": "龙蟠科技：当前行业供需偏紧，公司在手订单饱满",
+    "link": "https://36kr.com/newsflashes/4104632364091136?f=rss",
+    "summary": "龙蟠科技在第三季度业绩说明会上表示，当前行业供需偏紧，公司在手订单饱满，加工利润保持稳健。公司订单已覆盖至今年四季度，预计公司产能利用率将维持高位。（证券时报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518452+00:00"
+   },
+   {
+    "id": "c7c689440c184a04",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:44:08+00:00",
+    "source": "36氪",
+    "title": "乘联分会崔东树：1-11月中国汽车出口1092万台，同比增长49%",
+    "link": "https://36kr.com/newsflashes/4104622828996361?f=rss",
+    "summary": "36氪获悉，乘联分会崔东树发文称，2026年我国汽车出口迎来爆发式增长。2026年1-11月汽车出口1092万台，同比大增49%，大幅甩开往年同期水平。其中11月出口118.6万台，同比增速46%，环比大幅上升7%，增长爆发力突出。2026年1-11月汽车出口总额1906亿美元，同比大幅增长52%，增长力度强于销量增速，均价持续提升。11月汽车整车出口211亿美元，同比增52%，环比正增长7%，打破2023-2025年11月偏弱的规律。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-09T07:40:28.518454+00:00"
+   }
+  ],
+  "finance": [
+   {
+    "id": "e2cb4f5bebd50169",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:30:03+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/e6c99e85-9168-4a32-a947-a4c25133b410",
+    "summary": "MrBeast; Derivatives Wonderboy; mathematics; overnight trading; Pitchfork; civilian gallantry; and words",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:30.891819+00:00"
+   },
+   {
+    "id": "a9687b8ac12eb4a7",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:15:07+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 12/08/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12082026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/08/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Why Value and Momentum Work Better Separately [Quantpedia] In Factor Investing, combining the Value Factor and Momentum Factor is a familiar w",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:30.763949+00:00"
+   },
+   {
+    "id": "011587fddbf6440f",
+    "date": "2026-12-09",
+    "published": "2026-12-09T06:00:03+00:00",
+    "source": "FT Alphaville",
+    "title": "Buffett and the lost age of corporate transparency",
+    "link": "https://www.ft.com/content/d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
+    "summary": "There’s still time to save the Sage of Omaha’s signature strategy",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:30.891829+00:00"
+   },
+   {
+    "id": "9f47e2b915d78231",
+    "date": "2026-12-08",
+    "published": "2026-12-08T13:00:03+00:00",
+    "source": "FT Alphaville",
+    "title": "Oracle bonds are too big to flail",
+    "link": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+    "summary": "Investors price this angel as fallen",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:27.667629+00:00"
+   },
+   {
+    "id": "f2535b9df4ec0bee",
+    "date": "2026-12-08",
+    "published": "2026-12-08T10:24:24+00:00",
+    "source": "FT Alphaville",
+    "title": "Alphaville LLC releases its 2027 Outlook",
+    "link": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+    "summary": "Years for no fears",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:27.667647+00:00"
+   },
+   {
+    "id": "d0ebff6aaee9d16f",
+    "date": "2026-12-08",
+    "published": "2026-12-08T06:00:06+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/be4f4c78-1991-4c28-9b67-b8c09df1d9f1",
+    "summary": "Letterboxd; wealth transfers; social sciences; start-ups; War Thunder; Middle Earth; Magnetar; and The Ring",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:22.124373+00:00"
+   },
+   {
+    "id": "076b2f041fc911c6",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:38:42+00:00",
+    "source": "FT Alphaville",
+    "title": "And the FTAV charts quiz winner isn’t…",
+    "link": "https://www.ft.com/content/0837230a-8f8b-43de-ba6c-32244907fd2b",
+    "summary": "Hat’s off",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:45.388157+00:00"
+   },
+   {
+    "id": "7c4b7c7d71c6eea4",
+    "date": "2026-12-07",
+    "published": "2026-12-07T06:30:03+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/91fc810a-80fa-4e8d-af75-ccc07eadbf32",
+    "summary": "Buy-side x AI; Nvidia; trade; urine; uranium; Manchester City; leather jackets; Spain; and Bliss",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:45.388164+00:00"
+   },
+   {
+    "id": "aa785e18bb10243a",
+    "date": "2026-12-07",
+    "published": "2026-12-07T06:00:05+00:00",
+    "source": "FT Alphaville",
+    "title": "The limits to Strategy’s radical transparency",
+    "link": "https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61",
+    "summary": "Digital credit crunch",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:45.388166+00:00"
+   },
+   {
+    "id": "3918431403189138",
+    "date": "2026-12-05",
+    "published": "2026-12-05T06:15:06+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12042026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tape reprices in a hurr",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-05T19:15:04.642903+00:00"
+   },
+   {
+    "id": "a9f06d91a56ee8a6",
+    "date": "2026-12-04",
+    "published": "2026-12-04T19:16:50+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s Friday charts quiz",
+    "link": "https://www.ft.com/content/ec49c98f-7415-4a2e-a15f-4f13fad490b2",
+    "summary": "Plot Like Us",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-05T04:20:18.084452+00:00"
+   },
+   {
+    "id": "9e6f6335d2291da6",
+    "date": "2026-12-04",
+    "published": "2026-12-04T17:27:01+00:00",
+    "source": "FT Alphaville",
+    "title": "Trump Media’s hype men",
+    "link": "https://www.ft.com/content/4dc7554e-318e-4b56-b58b-5223bc43ecb4",
+    "summary": "Feeling the urge to merge?",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:42:59.266414+00:00"
+   },
+   {
+    "id": "92a20323a738a69d",
+    "date": "2026-12-04",
+    "published": "2026-12-04T11:24:39+00:00",
+    "source": "FT Alphaville",
+    "title": "The CEO twist to work-from-home",
+    "link": "https://www.ft.com/content/afbae471-a22b-4e18-b917-bf13db243f17",
+    "summary": "New paper shows that CEOs often relocate HQs for family, not business, reasons",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T19:42:59.266424+00:00"
+   },
+   {
+    "id": "2882b182f8a9581e",
+    "date": "2026-12-04",
+    "published": "2026-12-04T08:53:29+00:00",
+    "source": "FT Alphaville",
+    "title": "Inside Ineos’ Grenadier-based tax assets",
+    "link": "https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57",
+    "summary": "The weird world of Ineos’ deferred tax assets and Ratcliffe’s automotive ‘brainchild’",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:08.610834+00:00"
+   },
+   {
+    "id": "9b5945ff9f97c91b",
+    "date": "2026-12-04",
+    "published": "2026-12-04T06:15:07+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 12/03/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12032026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date approaches, traders m",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:08.393648+00:00"
+   },
+   {
+    "id": "0de094ee2edb7a59",
+    "date": "2026-12-04",
+    "published": "2026-12-04T06:00:03+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/5477cfa0-a925-47c0-8b84-f6a5504a19ce",
+    "summary": "The most dangerous man in Germany; gilt elasticity; LinkedIn AI slop; unnatural maths; death of the symphony",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-04T11:32:08.610849+00:00"
+   },
+   {
+    "id": "73e0786cb7d455ff",
+    "date": "2026-12-03",
+    "published": "2026-12-03T06:00:05+00:00",
+    "source": "FT Alphaville",
+    "title": "Compare international economic statistics at your peril",
+    "link": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
+    "summary": "A deep dive down the telecom productivity rabbit hole",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:08.393659+00:00"
+   },
+   {
+    "id": "d7dcb85b31d598e0",
+    "date": "2026-12-03",
+    "published": "2026-12-03T06:00:05+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/0ecb2702-85f4-4522-9087-1e49c9f94167",
+    "summary": "GTA VI; digital economy; dawn of life; Valveslop; amputated toe",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-03T13:21:08.393668+00:00"
+   },
+   {
+    "id": "d1d28aecbde54bbd",
+    "date": "2026-12-02",
+    "published": "2026-12-02T13:00:32+00:00",
+    "source": "FT Alphaville",
+    "title": "How did Warren Buffett stack up against the world’s mightiest hedge funds?",
+    "link": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+    "summary": "RIP the Oracle of Omaha",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T18:13:12.201716+00:00"
+   },
+   {
+    "id": "1958e4a8b26ced90",
+    "date": "2026-12-02",
+    "published": "2026-12-02T06:30:01+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/a1c33fe1-7914-4b07-bd9e-4a0d90751ca7",
+    "summary": "Michael Caine; analogue>digital; cryptography; invention of supermarkets",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:03.811545+00:00"
+   },
+   {
+    "id": "30741e136be67952",
+    "date": "2026-12-02",
+    "published": "2026-12-02T06:15:06+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 12/01/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12012026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated trading system, from de",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:04.258070+00:00"
+   },
+   {
+    "id": "0a6733df0eb5d222",
+    "date": "2026-12-02",
+    "published": "2026-12-02T06:00:01+00:00",
+    "source": "FT Alphaville",
+    "title": "Find festive gifts for finance nerds at the FT Alphaville swag store",
+    "link": "https://www.ft.com/content/88a31ddf-e356-4b63-8408-f677d4b8cede",
+    "summary": "Give a shirt this Christmas",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-02T09:00:03.811554+00:00"
+   },
+   {
+    "id": "56f21f75d0e85d95",
+    "date": "2026-12-01",
+    "published": "2026-12-01T06:30:08+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+    "summary": "AI wingman; bell hero; cyber security; curiosity; Manure",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-01T11:46:01.447259+00:00"
+   },
+   {
+    "id": "42decd3ecf2998bf",
+    "date": "2026-12-01",
+    "published": "2026-12-01T06:15:06+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 11/30/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11302026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formulate a 10-year forecas",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "finance-product",
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T11:46:01.424842+00:00"
+   },
+   {
+    "id": "69c4b46b32e1ff9c",
+    "date": "2026-12-01",
+    "published": "2026-12-01T06:00:08+00:00",
+    "source": "FT Alphaville",
+    "title": "Wealth distribution trends are annoyingly messy",
+    "link": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
+    "summary": "K popped?",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-01T11:46:01.447268+00:00"
+   },
+   {
+    "id": "cc622d11c518f653",
+    "date": "2026-11-30",
+    "published": "2026-11-30T17:52:05+00:00",
+    "source": "FT Alphaville",
+    "title": "And the FTAV charts quiz winner is…",
+    "link": "https://www.ft.com/content/98c0d32d-3cc4-4f6f-ad52-879dcf8d048c",
+    "summary": "Cap’s locked",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:17.333252+00:00"
+   },
+   {
+    "id": "ef696931c21f4899",
+    "date": "2026-11-30",
+    "published": "2026-11-30T14:23:07+00:00",
+    "source": "FT Alphaville",
+    "title": "Who’s behind the hoax Scottish Mortgage liquidation order?",
+    "link": "https://www.ft.com/content/722ec9e1-8940-43f1-8899-6a5834db9927",
+    "summary": "Amateur hour at LSEG",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:17.333260+00:00"
+   },
+   {
+    "id": "0bf0e99fc32bad30",
+    "date": "2026-11-30",
+    "published": "2026-11-30T12:43:38+00:00",
+    "source": "FT Alphaville",
+    "title": "The Fed should kill calendar-based forecasting, not forward guidance",
+    "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+    "summary": "Ending the central bank’s seasonal affective disorder",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "forecasting"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:17.333263+00:00"
+   },
+   {
+    "id": "cbe5e1469a2a66e2",
+    "date": "2026-11-30",
+    "published": "2026-11-30T06:30:06+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+    "summary": "Forbes’ Dirty 30; a map of the US economy; AI mispricings; China’s Schrödinger surplus; Situational letter; and Calvin and Hobbes",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:17.333265+00:00"
+   },
+   {
+    "id": "9a3f5da9a6f90df2",
+    "date": "2026-11-30",
+    "published": "2026-11-30T06:00:08+00:00",
+    "source": "FT Alphaville",
+    "title": "Congratulations to Citi for winning ‘QIS house of the year’",
+    "link": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
+    "summary": "We’re not saying it’s an omen of the apocalypse, but . . .",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-01T00:04:17.333266+00:00"
+   },
+   {
+    "id": "8c893e0f5a692bc6",
+    "date": "2026-11-29",
+    "published": "2026-11-29T06:15:06+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 11/28/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11282026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear you say. I know how ",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-29T19:14:13.027286+00:00"
+   },
+   {
+    "id": "60eecf3a1e447a9a",
+    "date": "2026-11-27",
+    "published": "2026-11-27T09:38:36+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s Friday charts quiz",
+    "link": "https://www.ft.com/content/ac51c59c-7eb1-46ee-beec-cd0a1589fb46",
+    "summary": "Graphin’ To The Bank",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-27T19:57:07.002928+00:00"
+   },
+   {
+    "id": "0a00bfce3aa0bfe1",
+    "date": "2026-11-27",
+    "published": "2026-11-27T06:00:02+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/637cfd22-c5cc-477f-b351-5c533fcba26d",
+    "summary": "Jensen Huang; stonks; satellites; shipwrecks; OpenAI: artificial consciousness; extractions; and chefs",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-27T19:57:07.002940+00:00"
+   },
+   {
+    "id": "58b3d520e49d2448",
+    "date": "2026-11-27",
+    "published": "2026-11-27T06:00:02+00:00",
+    "source": "FT Alphaville",
+    "title": "Private credit’s ‘alpha’ problem",
+    "link": "https://www.ft.com/content/364fece7-4303-4ed9-afc9-47e953bd4e9f",
+    "summary": "Can direct lending really be replicated in public markets? Yes",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-27T19:57:07.002945+00:00"
+   },
+   {
+    "id": "f56b88db33a6b495",
+    "date": "2026-11-26",
+    "published": "2026-11-26T13:32:02+00:00",
+    "source": "FT Alphaville",
+    "title": "British and European banks have taken on a lot of France risk",
+    "link": "https://www.ft.com/content/022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9",
+    "summary": "Toulouse or not Toulouse",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-26T20:10:24.828365+00:00"
+   },
+   {
+    "id": "7d689b45c4b902ca",
+    "date": "2026-11-26",
+    "published": "2026-11-26T06:00:09+00:00",
+    "source": "FT Alphaville",
+    "title": "Demography may be destiny, but what if we buy stonks?",
+    "link": "https://www.ft.com/content/c4f00955-c593-48d6-9d7f-2d4e86bcb561",
+    "summary": "No easy way to dodge intergenerational transfers",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-26T20:10:24.828375+00:00"
+   },
+   {
+    "id": "328c7ccf72db5106",
+    "date": "2026-11-26",
+    "published": "2026-11-26T06:00:09+00:00",
+    "source": "FT Alphaville",
+    "title": "FTAV’s further reading",
+    "link": "https://www.ft.com/content/fa3bd26e-7fcf-4114-a473-35985b557224",
+    "summary": "TVs; synths; chips; Civ; maths; Lars Peter Hansen; writing; Intel; and flailing",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-26T20:10:24.828377+00:00"
+   },
+   {
+    "id": "821214691e561d4c",
+    "date": "2026-11-25",
+    "published": "2026-11-25T13:32:30+00:00",
+    "source": "FT Alphaville",
+    "title": "About that supposed $312mn Nvidia options insider trade…",
+    "link": "https://www.ft.com/content/1d5c7f01-c1e8-471c-8017-d0f064499456",
+    "summary": "We’ve time-travelled from the past to warn you that a tweet may be misleading",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-25T20:28:39.660213+00:00"
+   },
+   {
+    "id": "15b21cd3f7fda7ac",
+    "date": "2026-11-25",
+    "published": "2026-11-25T10:00:04+00:00",
+    "source": "FT Alphaville",
+    "title": "Under the hood of Global Auto Holdings",
+    "link": "https://www.ft.com/content/bdbeeeff-d7d9-4062-bf9f-b37f180485d5?syn-25a6b1a6=1",
+    "summary": "A low-profile founder, a multi-continent collection of car dealerships, a slew of unexplained related-party transactions, and an IPO in the pipeline",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-11-25T20:28:39.660227+00:00"
+   },
+   {
+    "id": "54fb378bfb294d7b",
+    "date": "2026-11-25",
+    "published": "2026-11-25T06:15:05+00:00",
+    "source": "Quantocracy",
+    "title": "Recent Quant Links from Quantocracy as of 11/24/2026",
+    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11242026/",
+    "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 11/24/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Fitting blunt instrument weights [Investment Idiocy] This is … pauses to check… post #12 in my 2026 series on portfolio optimisation. And it w",
+    "topics": [
+     "finance",
+     "macro"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-11-25T20:28:39.556224+00:00"
+   }
+  ],
   "ai": [
+   {
+    "id": "a61ed4a90f2c6308",
+    "date": "2026-12-09",
+    "published": "2026-12-09T05:52:48+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 1.0a48",
+    "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:25.496507+00:00"
+   },
+   {
+    "id": "5af4c6f83df1231b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T04:01:29+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as ",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:25.496525+00:00"
+   },
+   {
+    "id": "bbf2210fd873f436",
+    "date": "2026-12-08",
+    "published": "2026-12-08T23:58:28+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "The Datasette JSON API (Datasette Advent Day 8)",
+    "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:25.496528+00:00"
+   },
+   {
+    "id": "dc10e040f6b52737",
+    "date": "2026-12-08",
+    "published": "2026-12-08T22:38:00+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Earshot: speech to text that stays on your device",
+    "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:25.496530+00:00"
+   },
+   {
+    "id": "822d43672cad8f7e",
+    "date": "2026-12-08",
+    "published": "2026-12-08T20:58:32+00:00",
+    "source": "Hacker News — Best",
+    "title": "After the Lead Detonation in Iowa",
+    "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 334 # Comments: 216",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:26.225728+00:00"
+   },
+   {
+    "id": "35c58d1d62c1c865",
+    "date": "2026-12-08",
+    "published": "2026-12-08T19:19:10+00:00",
+    "source": "Hacker News — Best",
+    "title": "Vega",
+    "link": "https://www.nianticspatial.com/blog/vega",
+    "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 373 # Comments: 90",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:26.225737+00:00"
+   },
    {
     "id": "ae2745b244287793",
     "date": "2026-12-08",
@@ -66,6 +1534,22 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-08T22:23:20.489805+00:00"
+   },
+   {
+    "id": "bb3d53942d34235a",
+    "date": "2026-12-08",
+    "published": "2026-12-08T17:00:16+00:00",
+    "source": "Hacker News — Best",
+    "title": "State of AI, 2026",
+    "link": "https://openrouter.ai/state-of-ai/2026",
+    "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 423 # Comments: 147",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:26.225739+00:00"
    },
    {
     "id": "6beea8712156a3d5",
@@ -252,6 +1736,24 @@
     "first_seen": "2026-12-08T22:23:20.489813+00:00"
    },
    {
+    "id": "719fb748b2d4e567",
+    "date": "2026-12-08",
+    "published": "2026-12-08T11:43:29+00:00",
+    "source": "Hacker News — Best",
+    "title": "Local LLM development is here?",
+    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 334 # Comments: 319",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:26.225740+00:00"
+   },
+   {
     "id": "6b150e047106df52",
     "date": "2026-12-08",
     "published": "2026-12-08T11:00:00+00:00",
@@ -331,6 +1833,21 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-08T08:11:17.594611+00:00"
+   },
+   {
+    "id": "c53c5046f18385f3",
+    "date": "2026-12-08",
+    "published": "2026-12-08T03:34:43+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 0.65.7",
+    "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+    "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:25.496532+00:00"
    },
    {
     "id": "b8f4e731b21d464f",
@@ -512,873 +2029,43 @@
     ],
     "lang": "en",
     "first_seen": "2026-12-08T00:30:40.423059+00:00"
-   },
-   {
-    "id": "86eb71a1d8c1e5ce",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:37:36+00:00",
-    "source": "Hacker News — Best",
-    "title": "Ask HN: Is learning a waste of time?",
-    "link": "https://news.ycombinator.com/item?id=50797973",
-    "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the t",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:20.489825+00:00"
-   },
-   {
-    "id": "31c1d11634b678c5",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:00:54+00:00",
-    "source": "Hacker News — Best",
-    "title": "They are vibecoding in the field",
-    "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-    "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 387 # Comments: 245",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791405+00:00"
-   },
-   {
-    "id": "54e6ee77c4abefce",
-    "date": "2026-12-07",
-    "published": "2026-12-07T16:44:34+00:00",
-    "source": "Hacker News — Best",
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-    "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 440 # Comments: 257",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:20.489826+00:00"
-   },
-   {
-    "id": "d4327896f5ce6dfe",
-    "date": "2026-12-07",
-    "published": "2026-12-07T15:39:06+00:00",
-    "source": "Hacker News — Best",
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "link": "https://news.ycombinator.com/item?id=50796504",
-    "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the ",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:20.489828+00:00"
-   },
-   {
-    "id": "b8cf42f2cd084d35",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:32:15+00:00",
-    "source": "Hacker News — Best",
-    "title": "Materia-UI: A Final Fantasy VII UI component library",
-    "link": "https://www.materia-ui.com/",
-    "summary": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 690 # Comments: 139",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791406+00:00"
-   },
-   {
-    "id": "f7958679a1ae32c4",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:06:55+00:00",
-    "source": "Hacker News — Best",
-    "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-    "link": "https://news.ycombinator.com/item?id=50795410",
-    "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attention was this statement",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [
-     "notification"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791407+00:00"
-   },
-   {
-    "id": "77d9247d3f2c39ce",
-    "date": "2026-12-07",
-    "published": "2026-12-07T13:02:00+00:00",
-    "source": "Hacker News — Best",
-    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-    "link": "https://www.int08h.com/post/p-256-obituary/",
-    "summary": "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 324 # Comments: 120",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791409+00:00"
-   },
-   {
-    "id": "aeba406b47f224b6",
-    "date": "2026-12-07",
-    "published": "2026-12-07T12:12:10+00:00",
-    "source": "Hacker News — Best",
-    "title": "Tesla and SpaceX end talks over merger",
-    "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-    "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 294 # Comments: 471",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791410+00:00"
-   },
-   {
-    "id": "97e21cfd9562272a",
-    "date": "2026-12-07",
-    "published": "2026-12-07T11:35:17+00:00",
-    "source": "Hacker News — Best",
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 514 # Comments: 139",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:42.791411+00:00"
-   }
-  ],
-  "china": [
-   {
-    "id": "50cf172181d964c5",
-    "date": "2026-12-08",
-    "published": "2026-12-08T18:45:27+00:00",
-    "source": "InfoQ 中文",
-    "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
-    "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833257+00:00"
-   },
-   {
-    "id": "7956e7df8d2b392f",
-    "date": "2026-12-08",
-    "published": "2026-12-08T18:33:56+00:00",
-    "source": "InfoQ 中文",
-    "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
-    "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833271+00:00"
-   },
-   {
-    "id": "fcfb9768c211976c",
-    "date": "2026-12-08",
-    "published": "2026-12-08T18:24:43+00:00",
-    "source": "InfoQ 中文",
-    "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
-    "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833274+00:00"
-   },
-   {
-    "id": "c5cf33aa56418189",
-    "date": "2026-12-08",
-    "published": "2026-12-08T18:17:21+00:00",
-    "source": "InfoQ 中文",
-    "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
-    "link": "https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833276+00:00"
-   },
-   {
-    "id": "71811faab8fcb575",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:44:41+00:00",
-    "source": "InfoQ 中文",
-    "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
-    "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833278+00:00"
-   },
-   {
-    "id": "0828046657bd2bfc",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:23:48+00:00",
-    "source": "InfoQ 中文",
-    "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
-    "link": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833280+00:00"
-   },
-   {
-    "id": "cbe126cdf645b101",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:19:46+00:00",
-    "source": "InfoQ 中文",
-    "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
-    "link": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.833282+00:00"
-   },
-   {
-    "id": "85a7cbfb96a26e7b",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:02:43+00:00",
-    "source": "InfoQ 中文",
-    "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
-    "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591467+00:00"
-   },
-   {
-    "id": "409f0cd55d9b0642",
-    "date": "2026-12-08",
-    "published": "2026-12-08T15:42:49+00:00",
-    "source": "量子位",
-    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-    "link": "https://www.qbitai.com/2026/12/516051.html",
-    "summary": "把中国智算实战经验带向全球",
-    "topics": [
-     "china",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:24.946623+00:00"
-   },
-   {
-    "id": "20385c352f110704",
-    "date": "2026-12-08",
-    "published": "2026-12-08T15:37:47+00:00",
-    "source": "InfoQ 中文",
-    "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
-    "link": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591476+00:00"
-   },
-   {
-    "id": "137d5263da91226e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T15:31:18+00:00",
-    "source": "量子位",
-    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-    "link": "https://www.qbitai.com/2026/12/516032.html",
-    "summary": "站到人与AI第一次交换意图的入口",
-    "topics": [
-     "china",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:24.946630+00:00"
-   },
-   {
-    "id": "5aa64f93c09f968f",
-    "date": "2026-12-08",
-    "published": "2026-12-08T15:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
-    "link": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591478+00:00"
-   },
-   {
-    "id": "5b099763cf470493",
-    "date": "2026-12-08",
-    "published": "2026-12-08T15:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
-    "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591480+00:00"
-   },
-   {
-    "id": "72eab19c5312c18e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:52:41+00:00",
-    "source": "InfoQ 中文",
-    "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
-    "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591481+00:00"
-   },
-   {
-    "id": "6971b275905043d0",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:41:04+00:00",
-    "source": "InfoQ 中文",
-    "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
-    "link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591482+00:00"
-   },
-   {
-    "id": "e882c4281af77731",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:18:16+00:00",
-    "source": "InfoQ 中文",
-    "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
-    "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591484+00:00"
-   },
-   {
-    "id": "75aea17da6710854",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
-    "link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591485+00:00"
-   },
-   {
-    "id": "2ab898297d83ce92",
-    "date": "2026-12-08",
-    "published": "2026-12-08T13:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
-    "link": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591486+00:00"
-   },
-   {
-    "id": "29aba538d277bf12",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:59:11+00:00",
-    "source": "36氪",
-    "title": "保龄宝：控制权拟变更，华峰华锦投资将成控股股东",
-    "link": "https://36kr.com/newsflashes/4103581727278848?f=rss",
-    "summary": "36氪获悉，保龄宝公告，公司股东国投2号、中信CAL及中信CAL-人民币账户分别与华峰华锦投资签署《股份转让协议》，合计转让公司8.69%股份，转让对价合计约4.04亿元。同时，永裕投资、松径投资与华峰华锦投资签署《一致行动协议》，公司拟向华峰华锦投资定向发行不超过8800万股。交易完成后，华峰华锦投资将直接持有公司8.70%股份，可支配表决权比例达19.27%，公司控股股东变更为华峰华锦投资，实际控制人变更为方华玉。本次交易系华峰华锦投资基于对上市公司主营业务及内在价值的认可，看好上市公司所处行业及未来发展前景，拟通过本次交易取得上市公司的控制权。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801678+00:00"
-   },
-   {
-    "id": "d7b24be934a95c4f",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:55:38+00:00",
-    "source": "36氪",
-    "title": "热门中概股美股盘前涨跌不一，理想汽车跌超3%",
-    "link": "https://36kr.com/newsflashes/4103578238945033?f=rss",
-    "summary": "36氪获悉，热门中概股美股盘前涨跌不一，截至发稿，网易、哔哩哔哩涨超1%，阿里巴巴涨0.91%，京东涨0.62%，微博涨0.61%，爱奇艺涨超0.27%，理想汽车跌超3%，百度跌0.77%，蔚来跌0.5%，拼多多跌0.15%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801679+00:00"
-   },
-   {
-    "id": "95008aaae59cba1e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:52:34+00:00",
-    "source": "36氪",
-    "title": "瑞银探索业务调整方案，应对瑞士更严格的资本要求",
-    "link": "https://36kr.com/newsflashes/4103545841026816?f=rss",
-    "summary": "知情人士透露，瑞银高管正在考虑调整全球业务，以便即使新规要求其额外持有最多160亿美元资本，仍能继续将总部留在瑞士。一名知情人士表示，瑞银希望确保在新规实施后，仍能与同行保持竞争力，不至于受到新规束缚。瑞士议会下院将于下周对一项该行已抗争两年的法案进行决定性表决。（新浪财经）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801681+00:00"
-   },
-   {
-    "id": "cddafcc01f2efa74",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:49:01+00:00",
-    "source": "36氪",
-    "title": "美股大型科技股盘前涨多跌少，SK海力士涨超4%",
-    "link": "https://36kr.com/newsflashes/4103571731171078?f=rss",
-    "summary": "36氪获悉，美股大型科技股盘前涨多跌少，截至发稿，SK海力士涨超4%，Meta涨超2%，英伟达、谷歌涨超1%，亚马逊涨0.8%，微软涨0.64%，特斯拉跌超1%，苹果跌0.23%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801683+00:00"
-   },
-   {
-    "id": "26456f7051fd2a94",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:47:28+00:00",
-    "source": "36氪",
-    "title": "新亚电子：拟募资不超3亿元投入通信线缆及数据线材研发及生产项目",
-    "link": "https://36kr.com/newsflashes/4103497635989000?f=rss",
-    "summary": "36氪获悉，新亚电子公告，公司董事会审议通过2026年度以简易程序向特定对象发行股票方案，拟发行股票数量不超过发行前总股本的30%，募集资金总额不超过3亿元，扣除发行费用后拟全部投入通信线缆及数据线材研发及生产项目。发行对象为不超过35名特定投资者，发行价格不低于定价基准日前20个交易日公司股票交易均价的80%，认购股份自发行结束之日起6个月内不得转让。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth",
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801684+00:00"
-   },
-   {
-    "id": "8f625bcad1aeccb6",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:46:29+00:00",
-    "source": "36氪",
-    "title": "英国将对16岁以下人群实施社媒禁令",
-    "link": "https://36kr.com/newsflashes/4103569237657096?f=rss",
-    "summary": "英国政府宣布，将从2027年5月26日起禁止16岁以下儿童使用受监管范围内的社交媒体平台，YouTube、Instagram、Facebook、X等主流平台预计均将受到影响。（财联社）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801686+00:00"
-   },
-   {
-    "id": "25217bdb3a42f8e3",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:42:49+00:00",
-    "source": "36氪",
-    "title": "微软提出五点 AI 安全监管方案",
-    "link": "https://36kr.com/newsflashes/4103536271034117?f=rss",
-    "summary": "微软总裁史密斯在公告发布前接受采访时表示：“我们核心的观点是，风险正在显著上升。我们正在逼近事故发生概率持续走高的临界点，不能继续等待。”微软的五点诉求为：对风险最高的人工智能能力的研发与应用设置法律约束；要求政府评估前沿高级模型；要求云服务商核验那些申请前沿算力、或是申请高风险人工智能权限的客户；建立人工智能突发事件应急机制；开展国际协同。（新浪财经）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801688+00:00"
-   },
-   {
-    "id": "5d2a04d60ec25544",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:42:30+00:00",
-    "source": "36氪",
-    "title": "拼多多推出多项惠商服务，商家回款速度提升20%，店铺提现额度不设限",
-    "link": "https://36kr.com/newsflashes/4103565326534145?f=rss",
-    "summary": "36氪获悉，拼多多升级“自动收货提现”服务，将商家的自动收货时效由电商行业的10天缩短至8天，推动商家的回款周期提速20%，成为电商行业回款速度最快的平台。同时，拼多多还上调了商家店铺的单笔提现额度，将单笔最大提款100万元，提升至不限额，进一步盘活商家的现金流，提升整个供应链的资金利用效率，持续释放产业的创新活力。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801689+00:00"
-   },
-   {
-    "id": "c51222498630f28b",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:42:13+00:00",
-    "source": "36氪",
-    "title": "做「拼多多版的张雪峰」，这家公司融到了2000万",
-    "link": "https://36kr.com/p/4103361558464000?f=rss",
-    "summary": "AI应用融资2000万？！一群小镇青年想完成张雪峰的未尽之事。 文 | 李嘉星 编辑 | 张薇 封面来源 | Unsplash “未来人类实验室”独家获悉，途伴PathPal AI已完成2000万元天使轮融资，由金沙江联合资本领投，科大讯飞战略投资，盘古金服等参投。 说实话，在这个时间点，很少听到AI应用能融到2000万。 时不时会问活跃在一级市场的VC朋友：“你们最近都在看啥呀？”听到的关键词是重复的，硬件基础设施，AI infra，AI4S，如果有想象力点，也会有量子计算。 况且，接触的投资机构里，有些已经进入回收周期，从几个月前起，出手就少了。 为什么做AI应用的途伴PathPal AI",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "retention",
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801654+00:00"
-   },
-   {
-    "id": "2d83519d2b9ee299",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:36:20+00:00",
-    "source": "36氪",
-    "title": "中国宝安：贝特瑞销售公司拟3.12亿元受让四川瑞鞍49%股权",
-    "link": "https://36kr.com/newsflashes/4103495522731779?f=rss",
-    "summary": "36氪获悉，中国宝安公告，公司下属子公司贝特瑞拟通过全资子公司贝特瑞销售公司与福鞍股份、四川瑞鞍签署《股权转让协议》，贝特瑞销售公司拟以3.12亿元受让福鞍股份持有的四川瑞鞍49%股权。交易完成后，贝特瑞及其子公司将合计持有四川瑞鞍100%股权。本次交易定价以经审计的财务报表及评估报告为参考，由双方协商确定。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801691+00:00"
-   },
-   {
-    "id": "fe3820b71592a505",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:33:32+00:00",
-    "source": "36氪",
-    "title": "中国建筑：下属子企业联合体中标约470亿元高速公路项目",
-    "link": "https://36kr.com/newsflashes/4103526165415431?f=rss",
-    "summary": "36氪获悉，中国建筑公告，公司下属子企业中国建筑第八工程局作为参与方，与河北高速公路集团等单位组成联合体，中标G0424北京至武汉高速公路保定清苑至邯郸魏县(冀豫界)段项目特许经营者。项目全长314.051公里，采用BOT模式，合作期29年，估算总投资约470.07亿元，资本金比例为20%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801693+00:00"
-   },
-   {
-    "id": "6b76839c2b24a241",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:27:38+00:00",
-    "source": "36氪",
-    "title": "首药控股：拟定增募资不超10亿元用于新药研发等项目",
-    "link": "https://36kr.com/newsflashes/4103525306549769?f=rss",
-    "summary": "36氪获悉，首药控股公告，公司拟向特定对象发行A股股票募集资金总额不超过10亿元，扣除发行费用后用于新药研发项目及补充流动资金。其中，新药研发项目拟投入募集资金7.1亿元，补充流动资金2.9亿元。新药研发项目涵盖SY-5007、SY-5933、SY-9453、SY-12321等在研产品的临床试验推进及其他早期管线项目的临床前研究。公司表示，本次募集资金投向属于科技创新领域，有助于提高公司科技创新能力。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801695+00:00"
-   },
-   {
-    "id": "67df5b092e1e713e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:24:57+00:00",
-    "source": "爱范儿",
-    "title": "影石终于想明白了，自拍屏该怎么做",
-    "link": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
-    "summary": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:24.749104+00:00"
-   },
-   {
-    "id": "2123da3edec1ab59",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:23:18+00:00",
-    "source": "36氪",
-    "title": "中国中冶：拟出资4亿元参与设立科创基金",
-    "link": "https://36kr.com/newsflashes/4103494563087876?f=rss",
-    "summary": "36氪获悉，中国中冶公告，公司拟与控股股东中国五矿及其下属企业、其他投资方共同发起设立五矿科技创新创业投资基金(北京)合伙企业(有限合伙)，基金认缴出资总额30亿元，公司作为有限合伙人拟以现金认缴4亿元，占比13.3333%。本次交易构成关联交易，已获董事会审议通过，关联董事回避表决。基金主要投资金属非金属材料、新能源材料、高端装备等领域，存续期8+5+1年。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801696+00:00"
-   },
-   {
-    "id": "141c0cefbcd721cd",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:20:37+00:00",
-    "source": "36氪",
-    "title": "“稳市机制”首次纳入政治局会议年度部署，政策工具进一步常态化、制度化，增强政策连续性",
-    "link": "https://36kr.com/newsflashes/4103543802758917?f=rss",
-    "summary": "36氪获悉，据中国基金报消息，12月7日，中共中央政治局召开会议，分析研究2027年经济工作，会议强调，完善资本市场稳市机制，促进资本市场平稳健康发展。宏观政策方面，业内人士表示，政策保持稳定、改革举措协同推进，是稳定和夯实市场预期的重要锚点；扩大内需与产业升级并行，也有望为资本市场带来丰富的结构性机遇。一方面，会议强调“把实施扩大内需战略和就业优先战略摆在突出位置”，政策框架明确转向通过“就业—收入—消费”之间的循环来稳定经济。另一方面，“投资止跌回稳”在12月中央高层会议上被明确提出，释放出较为明确的稳投资、稳增长信号。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth",
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801698+00:00"
-   },
-   {
-    "id": "4be4593368b70f58",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:17:59+00:00",
-    "source": "36氪",
-    "title": "罗曼股份：签订2.2亿元算力服务合同并采购1.8亿元设备",
-    "link": "https://36kr.com/newsflashes/4103481428117251?f=rss",
-    "summary": "36氪获悉，罗曼股份公告，公司与客户A公司签署《算力技术服务合同》，合同总金额约2.2亿元(含税)，公司给A公司提供算力集群租赁服务，期限五年，分五年确认收入。为保障合同落地，公司与供应商中科信控签署采购合同，总金额约1.8亿元(含税)，采购服务器及配套设备和集成服务。公司提示，采购资金来源于自有及自筹资金，融资安排尚在推进中，存在不确定性；算力行业竞争激烈，毛利率可能被挤压；合同履行存在客户需求缩减等风险。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801700+00:00"
-   },
-   {
-    "id": "8fa614cf2e4efc50",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:07:02+00:00",
-    "source": "36氪",
-    "title": "微软呼吁对能够破解加密的私有AI加以限制",
-    "link": "https://36kr.com/newsflashes/4103530458449408?f=rss",
-    "summary": "微软呼吁对能够破解加密的私有AI加以限制。（财联社）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801701+00:00"
-   },
-   {
-    "id": "fbb913b3c6dbd784",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:04:54+00:00",
-    "source": "36氪",
-    "title": "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见",
-    "link": "https://36kr.com/newsflashes/4103528364901892?f=rss",
-    "summary": "36氪获悉，按照《中华人民共和国标准化法》和《强制性国家标准管理办法》，工业和信息化部装备工业一司组织全国汽车标准化技术委员会开展了《电动汽车碰撞后安全要求》等四项强制性国家标准的制修订，已形成征求意见稿，现公开征求社会各界意见。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801703+00:00"
-   },
-   {
-    "id": "2c3a294c087597a5",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:04:22+00:00",
-    "source": "36氪",
-    "title": "我国将出台超400项重点消费品国标",
-    "link": "https://36kr.com/newsflashes/4103521074005506?f=rss",
-    "summary": "市场监管总局（国家标准委）于近日印发《加快推进消费品国家标准升级工作方案（2026—2028年）》。工作方案明确，到2028年，制修订重点消费品国家标准400项以上。在提升消费品质、扩大消费范围方面，工作方案提出推进家具、纺织等传统消费品标准升级，加大适老、宜小、健康舒适等标准供给，并布局智能家居、可穿戴设备等标准，开展露营、冰雪装备、潮玩、智能宠物用品标准研制。在产品安全与服务质量方面，工作方案明确，加快学生用品、化妆品、锂电产品、电动轮椅等强制性标准制修订，完善有害物质限量与检测标准，同时健全产品安装、维保、售后标准，推动质量提升延伸至全流程服务。（新华社）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801705+00:00"
-   },
-   {
-    "id": "987598e183b0cda8",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:02:16+00:00",
-    "source": "36氪",
-    "title": "凯莱英：拟投资35亿元建设多肽及寡核苷酸药物产业化项目",
-    "link": "https://36kr.com/newsflashes/4103480661640711?f=rss",
-    "summary": "36氪获悉，凯莱英公告，公司与天津经开区管委会签署合作备忘录，拟投资35亿元在天津经开区核酸医药产业园建设多肽、寡核苷酸、偶联药物产业化项目及药物生产服务平台扩建项目。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-08T22:23:22.801706+00:00"
-   },
-   {
-    "id": "0c0f481a6f8dfb7b",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
-    "link": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591488+00:00"
-   },
-   {
-    "id": "39233398d277371a",
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
-    "link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-08T08:11:18.591489+00:00"
    }
   ],
   "dataviz": [
+   {
+    "id": "6e61317a2cbba95b",
+    "date": "2026-12-09",
+    "published": "2026-12-09T05:00:06+00:00",
+    "source": "FT Visual & Data Journalism",
+    "title": "Beijing’s bid to control the South China Sea",
+    "link": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+    "summary": "The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways",
+    "topics": [
+     "dataviz",
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:28.729935+00:00"
+   },
+   {
+    "id": "a7b41bbbae46ffbb",
+    "date": "2026-12-09",
+    "published": "2026-12-09T03:25:10+00:00",
+    "source": "Visual Capitalist",
+    "title": "What European Countries Look Like When Resized by GDP",
+    "link": "https://www.visualcapitalist.com/mapped-europe-resized-by-economic-size/",
+    "summary": "See how European countries change in size when mapped by GDP rather than land area, revealing the continent's largest and smallest economies.",
+    "topics": [
+     "dataviz",
+     "finance",
+     "macro"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:31.095327+00:00"
+   },
    {
     "id": "0a3aa90c4e380f22",
     "date": "2026-12-08",
@@ -2032,1351 +2719,26 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-04T11:32:06.084704+00:00"
-   },
-   {
-    "id": "051f125b3e041af9",
-    "date": "2026-12-04",
-    "published": "2026-12-04T07:06:02+00:00",
-    "source": "FlowingData",
-    "title": "Millionaire households are all around",
-    "link": "https://flowingdata.com/projects/2026/millionaire-household/",
-    "summary": "Data from the most recent Survey of Consumer Finances suggests that millionaire households are more common than ever. Tags: finance , millionaire",
-    "topics": [
-     "dataviz"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:43.593268+00:00"
-   },
-   {
-    "id": "419a37cc26ee2725",
-    "date": "2026-12-04",
-    "published": "2026-12-04T03:46:50+00:00",
-    "source": "Visual Capitalist",
-    "title": "Mapped: Average Full-Time Salaries Across Europe",
-    "link": "https://www.visualcapitalist.com/mapped-europes-average-full-time-salaries-by-country/",
-    "summary": "Switzerland led Europe with an average full-time salary of about €104,900. See how annual pay before tax compares across 38 countries.",
-    "topics": [
-     "dataviz",
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:08.651788+00:00"
-   }
-  ],
-  "product": [
-   {
-    "id": "472c88f986f31e7e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:36:36+00:00",
-    "source": "Y Combinator Blog",
-    "title": "2027 YC Application and Demo Day Dates",
-    "link": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
-    "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
-    "topics": [
-     "product",
-     "growth"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:32.579082+00:00"
-   },
-   {
-    "id": "669a4c7529f81a82",
-    "date": "2026-12-08",
-    "published": "2026-12-08T16:25:00+00:00",
-    "source": "Vercel News",
-    "title": "Vercel Toolbar now supports custom commands",
-    "link": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
-    "summary": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's mem",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:33.262543+00:00"
-   },
-   {
-    "id": "aaf665b8f75b4ca7",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:31:17+00:00",
-    "source": "Lenny's Newsletter",
-    "title": "The management training you never got",
-    "link": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-    "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
-    "topics": [
-     "product",
-     "growth",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:31.352162+00:00"
-   },
-   {
-    "id": "b5f970ed8da528a3",
-    "date": "2026-12-08",
-    "published": "2026-12-08T14:00:00+00:00",
-    "source": "Product Talk (Teresa Torres)",
-    "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
-    "link": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
-    "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she's back with the start of an answer — and it begins by admitting a popular belief might be wrong. Petra",
-    "topics": [
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:31.662337+00:00"
-   },
-   {
-    "id": "a461798baf540a15",
-    "date": "2026-12-08",
-    "published": "2026-12-08T11:00:00+00:00",
-    "source": "Stratechery",
-    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-    "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-    "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
-    "topics": [
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:32.216528+00:00"
-   },
-   {
-    "id": "4fe0ba172c93292e",
-    "date": "2026-12-08",
-    "published": "2026-12-08T06:16:33+00:00",
-    "source": "Product Hunt",
-    "title": "Chord",
-    "link": "https://www.producthunt.com/products/chord-26f2cf60-82ea-4d50-84eb-b9223cceef36",
-    "summary": "Use Codex, Claude & Antigravity from your phone, in one app Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631271+00:00"
-   },
-   {
-    "id": "5fc066d165ebcd42",
-    "date": "2026-12-08",
-    "published": "2026-12-08T04:56:14+00:00",
-    "source": "Product Hunt",
-    "title": "Exaflop by Luminal",
-    "link": "https://www.producthunt.com/products/exaflop-by-luminal",
-    "summary": "Launch a swarm of coding agents that check their work. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631248+00:00"
-   },
-   {
-    "id": "d1448f666e1a14ce",
-    "date": "2026-12-08",
-    "published": "2026-12-08T02:34:51+00:00",
-    "source": "Product Hunt",
-    "title": "Signal",
-    "link": "https://www.producthunt.com/products/vouch-4",
-    "summary": "Turn one customer interview into a full case study campaign Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631266+00:00"
-   },
-   {
-    "id": "02e6ff28be650680",
-    "date": "2026-12-08",
-    "published": "2026-12-08T01:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Workflow SDK adds durable rate limits",
-    "link": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-    "summary": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all fir",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:47.309824+00:00"
-   },
-   {
-    "id": "d9f250ccd3510d83",
-    "date": "2026-12-08",
-    "published": "2026-12-08T00:01:36+00:00",
-    "source": "Product Hunt",
-    "title": "Reflex Workflows",
-    "link": "https://www.producthunt.com/products/reflex-5",
-    "summary": "Build AI workflows into the software that runs your business Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631251+00:00"
-   },
-   {
-    "id": "2f7c9ee230a9efa2",
-    "date": "2026-12-08",
-    "published": "2026-12-08T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Gemini Nano Banana 3 now available on AI Gateway",
-    "link": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
-    "summary": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:33.262556+00:00"
-   },
-   {
-    "id": "ce40665c3058b8ff",
-    "date": "2026-12-08",
-    "published": "2026-12-08T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Muse Ember 1.1 now available on AI Gateway for free",
-    "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-    "summary": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents ru",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:33.262559+00:00"
-   },
-   {
-    "id": "99103f4966448ee8",
-    "date": "2026-12-07",
-    "published": "2026-12-07T23:58:05+00:00",
-    "source": "Product Growth (Aakash Gupta)",
-    "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
-    "link": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
-    "summary": "Atlassian PM Avinoam Zelenko turns every piece of customer feedback into a call, a recap and a weekly theme report, with three automation rules and two agents.",
-    "topics": [
-     "product",
-     "ai",
-     "growth"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:47.086158+00:00"
-   },
-   {
-    "id": "db23c0255c1162e5",
-    "date": "2026-12-07",
-    "published": "2026-12-07T23:51:14+00:00",
-    "source": "Product Hunt",
-    "title": "Loopback Inbox",
-    "link": "https://www.producthunt.com/products/loopback-inbox",
-    "summary": "One inbox for every agent you run Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631287+00:00"
-   },
-   {
-    "id": "426463d5d5d31a5f",
-    "date": "2026-12-07",
-    "published": "2026-12-07T23:39:50+00:00",
-    "source": "Product Hunt",
-    "title": "HuhbyteAI",
-    "link": "https://www.producthunt.com/products/huhbyteai",
-    "summary": "Free, open-source alternative to Buffer + Linktree Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631262+00:00"
-   },
-   {
-    "id": "ca2ba352a6d323a5",
-    "date": "2026-12-07",
-    "published": "2026-12-07T22:05:33+00:00",
-    "source": "Product Hunt",
-    "title": "Seekflo",
-    "link": "https://www.producthunt.com/products/seekflo",
-    "summary": "Parallel dialing for more conversations at a lower cost Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631259+00:00"
-   },
-   {
-    "id": "8925e3e676f86720",
-    "date": "2026-12-07",
-    "published": "2026-12-07T21:45:01+00:00",
-    "source": "Product Hunt",
-    "title": "Sparkle",
-    "link": "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42",
-    "summary": "Live call intelligence, for builders Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631264+00:00"
-   },
-   {
-    "id": "a0b928f73f7ca645",
-    "date": "2026-12-07",
-    "published": "2026-12-07T21:22:37+00:00",
-    "source": "Product Hunt",
-    "title": "MagicOS by Magic Patterns",
-    "link": "https://www.producthunt.com/products/magicpatterns",
-    "summary": "Claude Design alternative Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631250+00:00"
-   },
-   {
-    "id": "cebd37f016b3f08d",
-    "date": "2026-12-07",
-    "published": "2026-12-07T21:04:51+00:00",
-    "source": "Product Hunt",
-    "title": "Echoes",
-    "link": "https://www.producthunt.com/products/echoes-4",
-    "summary": "Call anyone, in any language, in a voice like yours Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631279+00:00"
-   },
-   {
-    "id": "d4c3569bac42e16c",
-    "date": "2026-12-07",
-    "published": "2026-12-07T20:25:43+00:00",
-    "source": "Product Hunt",
-    "title": "Callhome by Casco",
-    "link": "https://www.producthunt.com/products/callhome-by-casco",
-    "summary": "Test webhooks without leaving your coding agent Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631258+00:00"
-   },
-   {
-    "id": "30300f15ea8ad48c",
-    "date": "2026-12-07",
-    "published": "2026-12-07T20:19:13+00:00",
-    "source": "Product Hunt",
-    "title": "Kitsune",
-    "link": "https://www.producthunt.com/products/kitsune-2",
-    "summary": "A light, beautiful Linux GUI client for the Tailscale CLI Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631254+00:00"
-   },
-   {
-    "id": "14157dcb28204ac7",
-    "date": "2026-12-07",
-    "published": "2026-12-07T19:03:07+00:00",
-    "source": "Product Hunt",
-    "title": "Supermux Applets",
-    "link": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-    "summary": "Ask your agent for a little app. It's on all your devices. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product",
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631286+00:00"
-   },
-   {
-    "id": "d8199af4447e4f48",
-    "date": "2026-12-07",
-    "published": "2026-12-07T18:36:03+00:00",
-    "source": "Product Hunt",
-    "title": "HappyWan",
-    "link": "https://www.producthunt.com/products/happywan-4",
-    "summary": "Alibaba's next-generation video model Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631272+00:00"
-   },
-   {
-    "id": "c4798980780d621e",
-    "date": "2026-12-07",
-    "published": "2026-12-07T18:24:06+00:00",
-    "source": "Product Hunt",
-    "title": "Zo Cloud",
-    "link": "https://www.producthunt.com/products/zo-computer",
-    "summary": "Infrastructure for autonomous software Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631285+00:00"
-   },
-   {
-    "id": "001b6246b989bcb3",
-    "date": "2026-12-07",
-    "published": "2026-12-07T18:15:36+00:00",
-    "source": "Product Hunt",
-    "title": "Mito Health",
-    "link": "https://www.producthunt.com/products/mito-health",
-    "summary": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631257+00:00"
-   },
-   {
-    "id": "d2f7db42c0af9721",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:50:46+00:00",
-    "source": "Product Hunt",
-    "title": "Weave Code Max",
-    "link": "https://www.producthunt.com/products/weave",
-    "summary": "High-quality coding agent work without frontier prices Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631261+00:00"
-   },
-   {
-    "id": "b0cce8673cb26018",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:42:50+00:00",
-    "source": "Product Hunt",
-    "title": "Aux Browser",
-    "link": "https://www.producthunt.com/products/aux-browser",
-    "summary": "The browser built for you and your agents Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product",
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631268+00:00"
-   },
-   {
-    "id": "98c6791db59862e3",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:38:34+00:00",
-    "source": "Product Hunt",
-    "title": "Shotik",
-    "link": "https://www.producthunt.com/products/shotik",
-    "summary": "The AI growth engineer for your app Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:30.949015+00:00"
-   },
-   {
-    "id": "c6a6c519496e0b40",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:36:18+00:00",
-    "source": "Product Hunt",
-    "title": "Mo for pull requests",
-    "link": "https://www.producthunt.com/products/momentic-3",
-    "summary": "Catch bugs before you merge with automated PR testing Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631244+00:00"
-   },
-   {
-    "id": "4fbe520956cdc3bb",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:21:39+00:00",
-    "source": "Product Hunt",
-    "title": "Built to Orchestrate",
-    "link": "https://www.producthunt.com/products/built-to-orchestrate",
-    "summary": "Visual, interactive guide to Linux, Docker & Kubernetes Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631256+00:00"
-   },
-   {
-    "id": "482e5dce390c95aa",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:04:53+00:00",
-    "source": "Product Hunt",
-    "title": "Hestia",
-    "link": "https://www.producthunt.com/products/hestia",
-    "summary": "A calm, encrypted to-do list your AI agents can use too Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631245+00:00"
-   },
-   {
-    "id": "a061430ec49a6488",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:00:15+00:00",
-    "source": "Product Hunt",
-    "title": "Livery",
-    "link": "https://www.producthunt.com/products/livery-2",
-    "summary": "Open-source, white-label editor for transactional emails Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631275+00:00"
-   },
-   {
-    "id": "ab6b6809113ae3b7",
-    "date": "2026-12-07",
-    "published": "2026-12-07T16:56:55+00:00",
-    "source": "Product Hunt",
-    "title": "Suncly",
-    "link": "https://www.producthunt.com/products/suncly",
-    "summary": "Test user behavior on your MCP servers Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631270+00:00"
-   },
-   {
-    "id": "312a10508e7fb4d6",
-    "date": "2026-12-07",
-    "published": "2026-12-07T16:01:47+00:00",
-    "source": "Lenny's Newsletter",
-    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-    "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-    "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-    "topics": [
-     "product",
-     "growth",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:46.864808+00:00"
-   },
-   {
-    "id": "e083528041c8d5d4",
-    "date": "2026-12-07",
-    "published": "2026-12-07T15:18:42+00:00",
-    "source": "Product Hunt",
-    "title": "redu.cloud Sandboxes",
-    "link": "https://www.producthunt.com/products/redu-cloud",
-    "summary": "Open-source performance sandboxes Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:30.949019+00:00"
-   },
-   {
-    "id": "429377a0dbbeb7ac",
-    "date": "2026-12-07",
-    "published": "2026-12-07T15:08:51+00:00",
-    "source": "Product Hunt",
-    "title": "Zetdva",
-    "link": "https://www.producthunt.com/products/zetdva",
-    "summary": "Heart rate zones on the iPhone Lock Screen, no watch needed Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631255+00:00"
-   },
-   {
-    "id": "9c22a93002f370a6",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:50:55+00:00",
-    "source": "Product Hunt",
-    "title": "Postatron",
-    "link": "https://www.producthunt.com/products/postatron",
-    "summary": "Let your AI agent run your social media on 8 platforms Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631284+00:00"
-   },
-   {
-    "id": "f773003f5120c001",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:39:51+00:00",
-    "source": "Product Hunt",
-    "title": "DevsDream",
-    "link": "https://www.producthunt.com/products/devsdream",
-    "summary": "The dev control center you wished your Mac came with Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631276+00:00"
-   },
-   {
-    "id": "273a71f237e96247",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:37:02+00:00",
-    "source": "Product Hunt",
-    "title": "Cohere Transcribe 2",
-    "link": "https://www.producthunt.com/products/cohere-2",
-    "summary": "Top open-weight ASR with word timestamps and a 450M Nano Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:30.949022+00:00"
-   },
-   {
-    "id": "4fa467b12d6944ed",
-    "date": "2026-12-07",
-    "published": "2026-12-07T14:26:07+00:00",
-    "source": "Product Hunt",
-    "title": "Jolt",
-    "link": "https://www.producthunt.com/products/jolt-4",
-    "summary": "A Mac terminal with on-device AI that watches your agents Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.631269+00:00"
-   }
-  ],
-  "finance": [
-   {
-    "id": "9f47e2b915d78231",
-    "date": "2026-12-08",
-    "published": "2026-12-08T13:00:03+00:00",
-    "source": "FT Alphaville",
-    "title": "Oracle bonds are too big to flail",
-    "link": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
-    "summary": "Investors price this angel as fallen",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:27.667629+00:00"
-   },
-   {
-    "id": "f2535b9df4ec0bee",
-    "date": "2026-12-08",
-    "published": "2026-12-08T10:24:24+00:00",
-    "source": "FT Alphaville",
-    "title": "Alphaville LLC releases its 2027 Outlook",
-    "link": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
-    "summary": "Years for no fears",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T22:23:27.667647+00:00"
-   },
-   {
-    "id": "d0ebff6aaee9d16f",
-    "date": "2026-12-08",
-    "published": "2026-12-08T06:00:06+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/be4f4c78-1991-4c28-9b67-b8c09df1d9f1",
-    "summary": "Letterboxd; wealth transfers; social sciences; start-ups; War Thunder; Middle Earth; Magnetar; and The Ring",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:22.124373+00:00"
-   },
-   {
-    "id": "076b2f041fc911c6",
-    "date": "2026-12-07",
-    "published": "2026-12-07T17:38:42+00:00",
-    "source": "FT Alphaville",
-    "title": "And the FTAV charts quiz winner isn’t…",
-    "link": "https://www.ft.com/content/0837230a-8f8b-43de-ba6c-32244907fd2b",
-    "summary": "Hat’s off",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:45.388157+00:00"
-   },
-   {
-    "id": "7c4b7c7d71c6eea4",
-    "date": "2026-12-07",
-    "published": "2026-12-07T06:30:03+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/91fc810a-80fa-4e8d-af75-ccc07eadbf32",
-    "summary": "Buy-side x AI; Nvidia; trade; urine; uranium; Manchester City; leather jackets; Spain; and Bliss",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:45.388164+00:00"
-   },
-   {
-    "id": "aa785e18bb10243a",
-    "date": "2026-12-07",
-    "published": "2026-12-07T06:00:05+00:00",
-    "source": "FT Alphaville",
-    "title": "The limits to Strategy’s radical transparency",
-    "link": "https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61",
-    "summary": "Digital credit crunch",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T00:30:45.388166+00:00"
-   },
-   {
-    "id": "3918431403189138",
-    "date": "2026-12-05",
-    "published": "2026-12-05T06:15:06+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 12/04/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12042026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Friday, 12/04/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Earnings Season Timing Rules for Holding SPY [Quantpedia] Four times a year, corporate America opens its books, and the tape reprices in a hurr",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-05T19:15:04.642903+00:00"
-   },
-   {
-    "id": "a9f06d91a56ee8a6",
-    "date": "2026-12-04",
-    "published": "2026-12-04T19:16:50+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s Friday charts quiz",
-    "link": "https://www.ft.com/content/ec49c98f-7415-4a2e-a15f-4f13fad490b2",
-    "summary": "Plot Like Us",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-05T04:20:18.084452+00:00"
-   },
-   {
-    "id": "9e6f6335d2291da6",
-    "date": "2026-12-04",
-    "published": "2026-12-04T17:27:01+00:00",
-    "source": "FT Alphaville",
-    "title": "Trump Media’s hype men",
-    "link": "https://www.ft.com/content/4dc7554e-318e-4b56-b58b-5223bc43ecb4",
-    "summary": "Feeling the urge to merge?",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:42:59.266414+00:00"
-   },
-   {
-    "id": "92a20323a738a69d",
-    "date": "2026-12-04",
-    "published": "2026-12-04T11:24:39+00:00",
-    "source": "FT Alphaville",
-    "title": "The CEO twist to work-from-home",
-    "link": "https://www.ft.com/content/afbae471-a22b-4e18-b917-bf13db243f17",
-    "summary": "New paper shows that CEOs often relocate HQs for family, not business, reasons",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T19:42:59.266424+00:00"
-   },
-   {
-    "id": "2882b182f8a9581e",
-    "date": "2026-12-04",
-    "published": "2026-12-04T08:53:29+00:00",
-    "source": "FT Alphaville",
-    "title": "Inside Ineos’ Grenadier-based tax assets",
-    "link": "https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57",
-    "summary": "The weird world of Ineos’ deferred tax assets and Ratcliffe’s automotive ‘brainchild’",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:08.610834+00:00"
-   },
-   {
-    "id": "9b5945ff9f97c91b",
-    "date": "2026-12-04",
-    "published": "2026-12-04T06:15:07+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 12/03/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12032026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Thursday, 12/03/2026. To see our most recent links, visit the Quant Mashup. Read on readers! WTI Futures Expiration Effects on ETF Returns [Quantpedia] Futures contracts have a fixed expiration date. As this date approaches, traders m",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:08.393648+00:00"
-   },
-   {
-    "id": "0de094ee2edb7a59",
-    "date": "2026-12-04",
-    "published": "2026-12-04T06:00:03+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/5477cfa0-a925-47c0-8b84-f6a5504a19ce",
-    "summary": "The most dangerous man in Germany; gilt elasticity; LinkedIn AI slop; unnatural maths; death of the symphony",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-04T11:32:08.610849+00:00"
-   },
-   {
-    "id": "73e0786cb7d455ff",
-    "date": "2026-12-03",
-    "published": "2026-12-03T06:00:05+00:00",
-    "source": "FT Alphaville",
-    "title": "Compare international economic statistics at your peril",
-    "link": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
-    "summary": "A deep dive down the telecom productivity rabbit hole",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:08.393659+00:00"
-   },
-   {
-    "id": "d7dcb85b31d598e0",
-    "date": "2026-12-03",
-    "published": "2026-12-03T06:00:05+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/0ecb2702-85f4-4522-9087-1e49c9f94167",
-    "summary": "GTA VI; digital economy; dawn of life; Valveslop; amputated toe",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-03T13:21:08.393668+00:00"
-   },
-   {
-    "id": "d1d28aecbde54bbd",
-    "date": "2026-12-02",
-    "published": "2026-12-02T13:00:32+00:00",
-    "source": "FT Alphaville",
-    "title": "How did Warren Buffett stack up against the world’s mightiest hedge funds?",
-    "link": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
-    "summary": "RIP the Oracle of Omaha",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T18:13:12.201716+00:00"
-   },
-   {
-    "id": "1958e4a8b26ced90",
-    "date": "2026-12-02",
-    "published": "2026-12-02T06:30:01+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/a1c33fe1-7914-4b07-bd9e-4a0d90751ca7",
-    "summary": "Michael Caine; analogue>digital; cryptography; invention of supermarkets",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:03.811545+00:00"
-   },
-   {
-    "id": "30741e136be67952",
-    "date": "2026-12-02",
-    "published": "2026-12-02T06:15:06+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 12/01/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-12012026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 12/01/2026. To see our most recent links, visit the Quant Mashup. Read on readers! How to Automate Futures Rolls at Lower Cost [Handelsmeisterei] This article follows futures rolls through an automated trading system, from de",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:04.258070+00:00"
-   },
-   {
-    "id": "0a6733df0eb5d222",
-    "date": "2026-12-02",
-    "published": "2026-12-02T06:00:01+00:00",
-    "source": "FT Alphaville",
-    "title": "Find festive gifts for finance nerds at the FT Alphaville swag store",
-    "link": "https://www.ft.com/content/88a31ddf-e356-4b63-8408-f677d4b8cede",
-    "summary": "Give a shirt this Christmas",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-02T09:00:03.811554+00:00"
-   },
-   {
-    "id": "56f21f75d0e85d95",
-    "date": "2026-12-01",
-    "published": "2026-12-01T06:30:08+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
-    "summary": "AI wingman; bell hero; cyber security; curiosity; Manure",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-01T11:46:01.447259+00:00"
-   },
-   {
-    "id": "42decd3ecf2998bf",
-    "date": "2026-12-01",
-    "published": "2026-12-01T06:15:06+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 11/30/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11302026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Monday, 11/30/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Capital Market Assumptions: Estimating Bitcoin Forward 10-year Return [Portfolio Optimizer] Few analysts attempt to formulate a 10-year forecas",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "finance-product",
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T11:46:01.424842+00:00"
-   },
-   {
-    "id": "69c4b46b32e1ff9c",
-    "date": "2026-12-01",
-    "published": "2026-12-01T06:00:08+00:00",
-    "source": "FT Alphaville",
-    "title": "Wealth distribution trends are annoyingly messy",
-    "link": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
-    "summary": "K popped?",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-01T11:46:01.447268+00:00"
-   },
-   {
-    "id": "cc622d11c518f653",
-    "date": "2026-11-30",
-    "published": "2026-11-30T17:52:05+00:00",
-    "source": "FT Alphaville",
-    "title": "And the FTAV charts quiz winner is…",
-    "link": "https://www.ft.com/content/98c0d32d-3cc4-4f6f-ad52-879dcf8d048c",
-    "summary": "Cap’s locked",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:17.333252+00:00"
-   },
-   {
-    "id": "ef696931c21f4899",
-    "date": "2026-11-30",
-    "published": "2026-11-30T14:23:07+00:00",
-    "source": "FT Alphaville",
-    "title": "Who’s behind the hoax Scottish Mortgage liquidation order?",
-    "link": "https://www.ft.com/content/722ec9e1-8940-43f1-8899-6a5834db9927",
-    "summary": "Amateur hour at LSEG",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:17.333260+00:00"
-   },
-   {
-    "id": "0bf0e99fc32bad30",
-    "date": "2026-11-30",
-    "published": "2026-11-30T12:43:38+00:00",
-    "source": "FT Alphaville",
-    "title": "The Fed should kill calendar-based forecasting, not forward guidance",
-    "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
-    "summary": "Ending the central bank’s seasonal affective disorder",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "forecasting"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:17.333263+00:00"
-   },
-   {
-    "id": "cbe5e1469a2a66e2",
-    "date": "2026-11-30",
-    "published": "2026-11-30T06:30:06+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
-    "summary": "Forbes’ Dirty 30; a map of the US economy; AI mispricings; China’s Schrödinger surplus; Situational letter; and Calvin and Hobbes",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:17.333265+00:00"
-   },
-   {
-    "id": "9a3f5da9a6f90df2",
-    "date": "2026-11-30",
-    "published": "2026-11-30T06:00:08+00:00",
-    "source": "FT Alphaville",
-    "title": "Congratulations to Citi for winning ‘QIS house of the year’",
-    "link": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
-    "summary": "We’re not saying it’s an omen of the apocalypse, but . . .",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-01T00:04:17.333266+00:00"
-   },
-   {
-    "id": "8c893e0f5a692bc6",
-    "date": "2026-11-29",
-    "published": "2026-11-29T06:15:06+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 11/28/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11282026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Saturday, 11/28/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Introducing True Backtesting [Investment Idiocy] How should you backtest a new trading strategy idea? Yeah, yeah. I hear you say. I know how ",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-29T19:14:13.027286+00:00"
-   },
-   {
-    "id": "60eecf3a1e447a9a",
-    "date": "2026-11-27",
-    "published": "2026-11-27T09:38:36+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s Friday charts quiz",
-    "link": "https://www.ft.com/content/ac51c59c-7eb1-46ee-beec-cd0a1589fb46",
-    "summary": "Graphin’ To The Bank",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-27T19:57:07.002928+00:00"
-   },
-   {
-    "id": "0a00bfce3aa0bfe1",
-    "date": "2026-11-27",
-    "published": "2026-11-27T06:00:02+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/637cfd22-c5cc-477f-b351-5c533fcba26d",
-    "summary": "Jensen Huang; stonks; satellites; shipwrecks; OpenAI: artificial consciousness; extractions; and chefs",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-27T19:57:07.002940+00:00"
-   },
-   {
-    "id": "58b3d520e49d2448",
-    "date": "2026-11-27",
-    "published": "2026-11-27T06:00:02+00:00",
-    "source": "FT Alphaville",
-    "title": "Private credit’s ‘alpha’ problem",
-    "link": "https://www.ft.com/content/364fece7-4303-4ed9-afc9-47e953bd4e9f",
-    "summary": "Can direct lending really be replicated in public markets? Yes",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-27T19:57:07.002945+00:00"
-   },
-   {
-    "id": "f56b88db33a6b495",
-    "date": "2026-11-26",
-    "published": "2026-11-26T13:32:02+00:00",
-    "source": "FT Alphaville",
-    "title": "British and European banks have taken on a lot of France risk",
-    "link": "https://www.ft.com/content/022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9",
-    "summary": "Toulouse or not Toulouse",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-26T20:10:24.828365+00:00"
-   },
-   {
-    "id": "7d689b45c4b902ca",
-    "date": "2026-11-26",
-    "published": "2026-11-26T06:00:09+00:00",
-    "source": "FT Alphaville",
-    "title": "Demography may be destiny, but what if we buy stonks?",
-    "link": "https://www.ft.com/content/c4f00955-c593-48d6-9d7f-2d4e86bcb561",
-    "summary": "No easy way to dodge intergenerational transfers",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-26T20:10:24.828375+00:00"
-   },
-   {
-    "id": "328c7ccf72db5106",
-    "date": "2026-11-26",
-    "published": "2026-11-26T06:00:09+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/fa3bd26e-7fcf-4114-a473-35985b557224",
-    "summary": "TVs; synths; chips; Civ; maths; Lars Peter Hansen; writing; Intel; and flailing",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-26T20:10:24.828377+00:00"
-   },
-   {
-    "id": "821214691e561d4c",
-    "date": "2026-11-25",
-    "published": "2026-11-25T13:32:30+00:00",
-    "source": "FT Alphaville",
-    "title": "About that supposed $312mn Nvidia options insider trade…",
-    "link": "https://www.ft.com/content/1d5c7f01-c1e8-471c-8017-d0f064499456",
-    "summary": "We’ve time-travelled from the past to warn you that a tweet may be misleading",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-25T20:28:39.660213+00:00"
-   },
-   {
-    "id": "15b21cd3f7fda7ac",
-    "date": "2026-11-25",
-    "published": "2026-11-25T10:00:04+00:00",
-    "source": "FT Alphaville",
-    "title": "Under the hood of Global Auto Holdings",
-    "link": "https://www.ft.com/content/bdbeeeff-d7d9-4062-bf9f-b37f180485d5?syn-25a6b1a6=1",
-    "summary": "A low-profile founder, a multi-continent collection of car dealerships, a slew of unexplained related-party transactions, and an IPO in the pipeline",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-25T20:28:39.660227+00:00"
-   },
-   {
-    "id": "54fb378bfb294d7b",
-    "date": "2026-11-25",
-    "published": "2026-11-25T06:15:05+00:00",
-    "source": "Quantocracy",
-    "title": "Recent Quant Links from Quantocracy as of 11/24/2026",
-    "link": "https://quantocracy.com/recent-quant-links-from-quantocracy-as-of-11242026/",
-    "summary": "This is a summary of links recently featured on Quantocracy as of Tuesday, 11/24/2026. To see our most recent links, visit the Quant Mashup. Read on readers! Fitting blunt instrument weights [Investment Idiocy] This is … pauses to check… post #12 in my 2026 series on portfolio optimisation. And it w",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-25T20:28:39.556224+00:00"
-   },
-   {
-    "id": "d40dc4560123c963",
-    "date": "2026-11-25",
-    "published": "2026-11-25T06:00:02+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/394b3992-1ef5-453c-a975-b6d985c26cb4",
-    "summary": "Rivers; Perry Mehrling; European natty gas; Big Tech; loveable cities; the Smithsonian; buildings; and spray bottles",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-25T20:28:39.660231+00:00"
-   },
-   {
-    "id": "f466ee2a23c8614b",
-    "date": "2026-11-25",
-    "published": "2026-11-25T06:00:02+00:00",
-    "source": "FT Alphaville",
-    "title": "‘Anflopic’ bodes badly for OpenAI’s IPO prospects",
-    "link": "https://www.ft.com/content/1c62dcfe-826f-4638-a9ee-c3b3009bc45d",
-    "summary": "By pushing its listing to the limit, the Claude maker has made itself a hard act to follow",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "notification"
-    ],
-    "lang": "en",
-    "first_seen": "2026-11-25T20:28:39.660243+00:00"
-   },
-   {
-    "id": "9b7b5f20ac90da5b",
-    "date": "2026-11-24",
-    "published": "2026-11-24T16:05:29+00:00",
-    "source": "FT Alphaville",
-    "title": "Black Friday Sale Now On",
-    "link": "https://www.ft.com/content/d7a7b7e3-9fe0-45f1-ab12-479b28d509bd",
-    "summary": "It’s an Anthropic PBC blowout sale, and everything must go",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-24T21:10:30.794005+00:00"
    }
   ],
   "ux": [
+   {
+    "id": "cd8addfc92fa0113",
+    "date": "2026-12-08",
+    "published": "2026-12-08T23:28:03+00:00",
+    "source": "UX Collective (Medium)",
+    "title": "Care as a feature",
+    "link": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+    "summary": "What‘s at risk when care disappears. The outage no one logs It’s 6:15 p.m., and Chris is on the shoulder of the highway changing a flat tire. Daycare closes at 6:30 p.m. His spouse is sick, and he got difficult news at work this afternoon. With oily, shaking hands he opens the daycare’s app and type",
+    "topics": [
+     "ux",
+     "design",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:33.912186+00:00"
+   },
    {
     "id": "73607f75dad41dae",
     "date": "2026-12-08",
@@ -4073,24 +3435,654 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-11-30T04:12:35.833465+00:00"
+   }
+  ],
+  "product": [
+   {
+    "id": "e76b8544996635b0",
+    "date": "2026-12-08",
+    "published": "2026-12-08T21:34:00+00:00",
+    "source": "Vercel News",
+    "title": "Giving new grads tokens to build the future",
+    "link": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has ",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-09T07:40:33.858946+00:00"
    },
    {
-    "id": "c08a8fbd113cceae",
-    "date": "2026-11-29",
-    "published": "2026-11-29T15:00:00+00:00",
-    "source": "Interaction Design Foundation — UX Daily",
-    "title": "What is a Sitemap in UX Design?",
-    "link": "https://ixdf.org/literature/article/ux-sitemap",
-    "summary": "A UX sitemap is a visual tool that’s a handy aid for you as a user experience (UX) designer. It doesn’t just organize a website's content and structure—in how it displays how web pages connect and relate—but identifies gaps and prioritizes content, too. From that, it’s a great aid to nurture a good,",
+    "id": "472c88f986f31e7e",
+    "date": "2026-12-08",
+    "published": "2026-12-08T16:36:36+00:00",
+    "source": "Y Combinator Blog",
+    "title": "2027 YC Application and Demo Day Dates",
+    "link": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
+    "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
     "topics": [
-     "ux",
+     "product",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:32.579082+00:00"
+   },
+   {
+    "id": "669a4c7529f81a82",
+    "date": "2026-12-08",
+    "published": "2026-12-08T16:25:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel Toolbar now supports custom commands",
+    "link": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+    "summary": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's mem",
+    "topics": [
+     "product",
      "design"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:33.262543+00:00"
+   },
+   {
+    "id": "aaf665b8f75b4ca7",
+    "date": "2026-12-08",
+    "published": "2026-12-08T14:31:17+00:00",
+    "source": "Lenny's Newsletter",
+    "title": "The management training you never got",
+    "link": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+    "topics": [
+     "product",
+     "growth",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:31.352162+00:00"
+   },
+   {
+    "id": "b5f970ed8da528a3",
+    "date": "2026-12-08",
+    "published": "2026-12-08T14:00:00+00:00",
+    "source": "Product Talk (Teresa Torres)",
+    "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+    "link": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+    "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she's back with the start of an answer — and it begins by admitting a popular belief might be wrong. Petra",
+    "topics": [
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:31.662337+00:00"
+   },
+   {
+    "id": "a461798baf540a15",
+    "date": "2026-12-08",
+    "published": "2026-12-08T11:00:00+00:00",
+    "source": "Stratechery",
+    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+    "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+    "topics": [
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:32.216528+00:00"
+   },
+   {
+    "id": "4fe0ba172c93292e",
+    "date": "2026-12-08",
+    "published": "2026-12-08T06:16:33+00:00",
+    "source": "Product Hunt",
+    "title": "Chord",
+    "link": "https://www.producthunt.com/products/chord-26f2cf60-82ea-4d50-84eb-b9223cceef36",
+    "summary": "Use Codex, Claude & Antigravity from your phone, in one app Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631271+00:00"
+   },
+   {
+    "id": "5fc066d165ebcd42",
+    "date": "2026-12-08",
+    "published": "2026-12-08T04:56:14+00:00",
+    "source": "Product Hunt",
+    "title": "Exaflop by Luminal",
+    "link": "https://www.producthunt.com/products/exaflop-by-luminal",
+    "summary": "Launch a swarm of coding agents that check their work. Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631248+00:00"
+   },
+   {
+    "id": "d1448f666e1a14ce",
+    "date": "2026-12-08",
+    "published": "2026-12-08T02:34:51+00:00",
+    "source": "Product Hunt",
+    "title": "Signal",
+    "link": "https://www.producthunt.com/products/vouch-4",
+    "summary": "Turn one customer interview into a full case study campaign Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631266+00:00"
+   },
+   {
+    "id": "02e6ff28be650680",
+    "date": "2026-12-08",
+    "published": "2026-12-08T01:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Workflow SDK adds durable rate limits",
+    "link": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+    "summary": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all fir",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:47.309824+00:00"
+   },
+   {
+    "id": "d9f250ccd3510d83",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:01:36+00:00",
+    "source": "Product Hunt",
+    "title": "Reflex Workflows",
+    "link": "https://www.producthunt.com/products/reflex-5",
+    "summary": "Build AI workflows into the software that runs your business Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631251+00:00"
+   },
+   {
+    "id": "2f7c9ee230a9efa2",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "summary": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:33.262556+00:00"
+   },
+   {
+    "id": "ce40665c3058b8ff",
+    "date": "2026-12-08",
+    "published": "2026-12-08T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "summary": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents ru",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:33.262559+00:00"
+   },
+   {
+    "id": "99103f4966448ee8",
+    "date": "2026-12-07",
+    "published": "2026-12-07T23:58:05+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
+    "link": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
+    "summary": "Atlassian PM Avinoam Zelenko turns every piece of customer feedback into a call, a recap and a weekly theme report, with three automation rules and two agents.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:47.086158+00:00"
+   },
+   {
+    "id": "db23c0255c1162e5",
+    "date": "2026-12-07",
+    "published": "2026-12-07T23:51:14+00:00",
+    "source": "Product Hunt",
+    "title": "Loopback Inbox",
+    "link": "https://www.producthunt.com/products/loopback-inbox",
+    "summary": "One inbox for every agent you run Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631287+00:00"
+   },
+   {
+    "id": "426463d5d5d31a5f",
+    "date": "2026-12-07",
+    "published": "2026-12-07T23:39:50+00:00",
+    "source": "Product Hunt",
+    "title": "HuhbyteAI",
+    "link": "https://www.producthunt.com/products/huhbyteai",
+    "summary": "Free, open-source alternative to Buffer + Linktree Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631262+00:00"
+   },
+   {
+    "id": "ca2ba352a6d323a5",
+    "date": "2026-12-07",
+    "published": "2026-12-07T22:05:33+00:00",
+    "source": "Product Hunt",
+    "title": "Seekflo",
+    "link": "https://www.producthunt.com/products/seekflo",
+    "summary": "Parallel dialing for more conversations at a lower cost Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631259+00:00"
+   },
+   {
+    "id": "8925e3e676f86720",
+    "date": "2026-12-07",
+    "published": "2026-12-07T21:45:01+00:00",
+    "source": "Product Hunt",
+    "title": "Sparkle",
+    "link": "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42",
+    "summary": "Live call intelligence, for builders Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631264+00:00"
+   },
+   {
+    "id": "a0b928f73f7ca645",
+    "date": "2026-12-07",
+    "published": "2026-12-07T21:22:37+00:00",
+    "source": "Product Hunt",
+    "title": "MagicOS by Magic Patterns",
+    "link": "https://www.producthunt.com/products/magicpatterns",
+    "summary": "Claude Design alternative Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631250+00:00"
+   },
+   {
+    "id": "cebd37f016b3f08d",
+    "date": "2026-12-07",
+    "published": "2026-12-07T21:04:51+00:00",
+    "source": "Product Hunt",
+    "title": "Echoes",
+    "link": "https://www.producthunt.com/products/echoes-4",
+    "summary": "Call anyone, in any language, in a voice like yours Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631279+00:00"
+   },
+   {
+    "id": "d4c3569bac42e16c",
+    "date": "2026-12-07",
+    "published": "2026-12-07T20:25:43+00:00",
+    "source": "Product Hunt",
+    "title": "Callhome by Casco",
+    "link": "https://www.producthunt.com/products/callhome-by-casco",
+    "summary": "Test webhooks without leaving your coding agent Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631258+00:00"
+   },
+   {
+    "id": "30300f15ea8ad48c",
+    "date": "2026-12-07",
+    "published": "2026-12-07T20:19:13+00:00",
+    "source": "Product Hunt",
+    "title": "Kitsune",
+    "link": "https://www.producthunt.com/products/kitsune-2",
+    "summary": "A light, beautiful Linux GUI client for the Tailscale CLI Discussion | Link",
+    "topics": [
+     "product"
     ],
     "tags": [
      "ux"
     ],
     "lang": "en",
-    "first_seen": "2026-11-30T04:12:35.833471+00:00"
+    "first_seen": "2026-12-08T08:11:23.631254+00:00"
+   },
+   {
+    "id": "14157dcb28204ac7",
+    "date": "2026-12-07",
+    "published": "2026-12-07T19:03:07+00:00",
+    "source": "Product Hunt",
+    "title": "Supermux Applets",
+    "link": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
+    "summary": "Ask your agent for a little app. It's on all your devices. Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product",
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631286+00:00"
+   },
+   {
+    "id": "d8199af4447e4f48",
+    "date": "2026-12-07",
+    "published": "2026-12-07T18:36:03+00:00",
+    "source": "Product Hunt",
+    "title": "HappyWan",
+    "link": "https://www.producthunt.com/products/happywan-4",
+    "summary": "Alibaba's next-generation video model Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631272+00:00"
+   },
+   {
+    "id": "c4798980780d621e",
+    "date": "2026-12-07",
+    "published": "2026-12-07T18:24:06+00:00",
+    "source": "Product Hunt",
+    "title": "Zo Cloud",
+    "link": "https://www.producthunt.com/products/zo-computer",
+    "summary": "Infrastructure for autonomous software Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631285+00:00"
+   },
+   {
+    "id": "001b6246b989bcb3",
+    "date": "2026-12-07",
+    "published": "2026-12-07T18:15:36+00:00",
+    "source": "Product Hunt",
+    "title": "Mito Health",
+    "link": "https://www.producthunt.com/products/mito-health",
+    "summary": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631257+00:00"
+   },
+   {
+    "id": "d2f7db42c0af9721",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:50:46+00:00",
+    "source": "Product Hunt",
+    "title": "Weave Code Max",
+    "link": "https://www.producthunt.com/products/weave",
+    "summary": "High-quality coding agent work without frontier prices Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631261+00:00"
+   },
+   {
+    "id": "b0cce8673cb26018",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:42:50+00:00",
+    "source": "Product Hunt",
+    "title": "Aux Browser",
+    "link": "https://www.producthunt.com/products/aux-browser",
+    "summary": "The browser built for you and your agents Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product",
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631268+00:00"
+   },
+   {
+    "id": "98c6791db59862e3",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:38:34+00:00",
+    "source": "Product Hunt",
+    "title": "Shotik",
+    "link": "https://www.producthunt.com/products/shotik",
+    "summary": "The AI growth engineer for your app Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:30.949015+00:00"
+   },
+   {
+    "id": "c6a6c519496e0b40",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:36:18+00:00",
+    "source": "Product Hunt",
+    "title": "Mo for pull requests",
+    "link": "https://www.producthunt.com/products/momentic-3",
+    "summary": "Catch bugs before you merge with automated PR testing Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631244+00:00"
+   },
+   {
+    "id": "4fbe520956cdc3bb",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:21:39+00:00",
+    "source": "Product Hunt",
+    "title": "Built to Orchestrate",
+    "link": "https://www.producthunt.com/products/built-to-orchestrate",
+    "summary": "Visual, interactive guide to Linux, Docker & Kubernetes Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631256+00:00"
+   },
+   {
+    "id": "482e5dce390c95aa",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:04:53+00:00",
+    "source": "Product Hunt",
+    "title": "Hestia",
+    "link": "https://www.producthunt.com/products/hestia",
+    "summary": "A calm, encrypted to-do list your AI agents can use too Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631245+00:00"
+   },
+   {
+    "id": "a061430ec49a6488",
+    "date": "2026-12-07",
+    "published": "2026-12-07T17:00:15+00:00",
+    "source": "Product Hunt",
+    "title": "Livery",
+    "link": "https://www.producthunt.com/products/livery-2",
+    "summary": "Open-source, white-label editor for transactional emails Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631275+00:00"
+   },
+   {
+    "id": "ab6b6809113ae3b7",
+    "date": "2026-12-07",
+    "published": "2026-12-07T16:56:55+00:00",
+    "source": "Product Hunt",
+    "title": "Suncly",
+    "link": "https://www.producthunt.com/products/suncly",
+    "summary": "Test user behavior on your MCP servers Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631270+00:00"
+   },
+   {
+    "id": "312a10508e7fb4d6",
+    "date": "2026-12-07",
+    "published": "2026-12-07T16:01:47+00:00",
+    "source": "Lenny's Newsletter",
+    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+    "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+    "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "topics": [
+     "product",
+     "growth",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T00:30:46.864808+00:00"
+   },
+   {
+    "id": "e083528041c8d5d4",
+    "date": "2026-12-07",
+    "published": "2026-12-07T15:18:42+00:00",
+    "source": "Product Hunt",
+    "title": "redu.cloud Sandboxes",
+    "link": "https://www.producthunt.com/products/redu-cloud",
+    "summary": "Open-source performance sandboxes Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:30.949019+00:00"
+   },
+   {
+    "id": "429377a0dbbeb7ac",
+    "date": "2026-12-07",
+    "published": "2026-12-07T15:08:51+00:00",
+    "source": "Product Hunt",
+    "title": "Zetdva",
+    "link": "https://www.producthunt.com/products/zetdva",
+    "summary": "Heart rate zones on the iPhone Lock Screen, no watch needed Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631255+00:00"
+   },
+   {
+    "id": "9c22a93002f370a6",
+    "date": "2026-12-07",
+    "published": "2026-12-07T14:50:55+00:00",
+    "source": "Product Hunt",
+    "title": "Postatron",
+    "link": "https://www.producthunt.com/products/postatron",
+    "summary": "Let your AI agent run your social media on 8 platforms Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631284+00:00"
+   },
+   {
+    "id": "f773003f5120c001",
+    "date": "2026-12-07",
+    "published": "2026-12-07T14:39:51+00:00",
+    "source": "Product Hunt",
+    "title": "DevsDream",
+    "link": "https://www.producthunt.com/products/devsdream",
+    "summary": "The dev control center you wished your Mac came with Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T08:11:23.631276+00:00"
+   },
+   {
+    "id": "273a71f237e96247",
+    "date": "2026-12-07",
+    "published": "2026-12-07T14:37:02+00:00",
+    "source": "Product Hunt",
+    "title": "Cohere Transcribe 2",
+    "link": "https://www.producthunt.com/products/cohere-2",
+    "summary": "Top open-weight ASR with word timestamps and a 450M Nano Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-08T22:23:30.949022+00:00"
    }
   ],
   "design": [
@@ -4477,71 +4469,6 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-08T08:11:23.496176+00:00"
-   },
-   {
-    "id": "f1ad888c7572e6e7",
-    "date": "2026-11-24",
-    "published": "2026-11-24T17:20:33+00:00",
-    "source": "CalculatedRisk Newsletter",
-    "title": "FHFA Announces Baseline Conforming Loan Limit Will Increase to $855,400 in 2027",
-    "link": "https://calculatedrisk.substack.com/p/fhfa-announces-baseline-conforming-a4c",
-    "summary": "After the release of the FHFA house price index for September this morning, the FHFA released the conforming loan limits for 2027.",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.496177+00:00"
-   },
-   {
-    "id": "1f6d8e5de342e0d7",
-    "date": "2026-11-24",
-    "published": "2026-11-24T14:26:02+00:00",
-    "source": "CalculatedRisk Newsletter",
-    "title": "Case-Shiller: National House Price Index Up 2.1% year-over-year in September",
-    "link": "https://calculatedrisk.substack.com/p/case-shiller-national-house-price-3e2",
-    "summary": "FHFA House Prices Up 2.5% Year-over-year in Q3",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:23.496178+00:00"
-   },
-   {
-    "id": "35a3f463a96ce73d",
-    "date": "2026-11-24",
-    "published": "2026-11-24T14:00:00+00:00",
-    "source": "Liberty Street Economics (NY Fed)",
-    "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
-    "link": "https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/",
-    "summary": "The size of global corporate bond markets has increased dramatically over the past three decades. As of the end of 2024, nonfinancial corporate bonds issued by U.S. firms accounted for 29 percent of U.S. GDP. In other advanced economies, though bond markets remain smaller than in the U.S., corporate",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-24T21:10:33.323172+00:00"
-   },
-   {
-    "id": "4da053194923e78e",
-    "date": "2026-11-24",
-    "published": "2026-11-24T00:00:00+00:00",
-    "source": "BIS Working Papers",
-    "title": "When the unthinkable happens: perceptions of monetary policy in tail events",
-    "link": "https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events",
-    "summary": "Focus Public perceptions of monetary policy play a central role in determining the effectiveness of policy actions. Despite central banks’ efforts to improve communication, the public has an incomplete understanding of how policymakers respond to economic shocks. This challenge becomes particularly ",
-    "topics": [
-     "macro",
-     "crypto",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-11-24T21:10:31.982069+00:00"
    }
   ],
   "crypto": [
@@ -4687,23 +4614,6 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-08T08:11:19.171360+00:00"
-   },
-   {
-    "id": "08cba02f90362e40",
-    "date": "2026-11-24",
-    "published": "2026-11-24T14:01:22+00:00",
-    "source": "Coin Metrics – State of the Network",
-    "title": "After the Countdown: How Pre-IPO Perps Priced Anthropic’s Debut",
-    "link": "https://coinmetrics.substack.com/p/after-the-countdown-how-pre-ipo-perps",
-    "summary": "Get the best data-driven crypto insights and analysis every week:",
-    "topics": [
-     "crypto",
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-08T08:11:20.260675+00:00"
    }
   ],
   "forecasting": [
@@ -4762,18 +4672,18 @@
   ]
  },
  "tag_counts": {
-  "ai-product": 427,
-  "ux": 178,
-  "growth": 149,
-  "finance-product": 145,
-  "data": 58,
-  "notification": 44,
-  "dashboard": 40,
-  "retention": 31,
-  "forecasting": 22,
-  "onboarding": 12
+  "ai-product": 411,
+  "ux": 173,
+  "growth": 148,
+  "finance-product": 141,
+  "data": 59,
+  "notification": 42,
+  "dashboard": 34,
+  "retention": 29,
+  "forecasting": 20,
+  "onboarding": 11
  },
- "sources_ok": 56,
+ "sources_ok": 57,
  "sources_total": 65,
  "failed_sources": [
   "Andrew Chen (Substack)",
@@ -4782,7 +4692,6 @@
   "Ecoinometrics",
   "Forecasting Research Institute",
   "Glassnode Research",
-  "Quantocracy",
   "The Beautiful Mess (John Cutler)",
   "The Macro Compass"
  ]
