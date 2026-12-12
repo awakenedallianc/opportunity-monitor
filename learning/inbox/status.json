@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-12T04:11:30.496351+00:00",
+ "generated_at": "2026-12-12T12:19:45.701253+00:00",
  "sources": 65,
  "ok": 64,
- "new_items": 105,
- "duration_s": 17.9,
+ "new_items": 60,
+ "duration_s": 24.6,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 22,
+   "new": 20,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -55,7 +55,7 @@
    "feed_url": "https://www.bis.org/doclist/wppubls.rss",
    "ok": true,
    "items": 25,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -73,7 +73,7 @@
    "feed_url": "https://www.bensbites.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -100,7 +100,7 @@
    "feed_url": "https://calculatedrisk.substack.com/feed",
    "ok": true,
    "items": 20,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-09",
    "error": null
   },
@@ -109,7 +109,7 @@
    "feed_url": "https://tim-hilde.github.io/anthropic-rss/rss.xml",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-10",
    "error": null
   },
@@ -118,7 +118,7 @@
    "feed_url": "https://coinmetrics.substack.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-10",
    "error": null
   },
@@ -145,7 +145,7 @@
    "feed_url": "https://ecoinometrics.substack.com/feed",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -163,7 +163,7 @@
    "feed_url": "https://fredblog.stlouisfed.org/feed/",
    "ok": true,
    "items": 50,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-14",
    "error": null
   },
@@ -172,7 +172,7 @@
    "feed_url": "https://www.ft.com/rss/alphaville",
    "ok": true,
    "items": 25,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -190,7 +190,7 @@
    "feed_url": "https://flowingdata.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -199,7 +199,7 @@
    "feed_url": "https://forecastingresearch.substack.com/feed",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-09",
    "error": null
   },
@@ -235,7 +235,7 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 12,
+   "new": 4,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -244,7 +244,7 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 4,
+   "new": 1,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -271,7 +271,7 @@
    "feed_url": "https://www.lennysnewsletter.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -280,7 +280,7 @@
    "feed_url": "https://libertystreeteconomics.newyorkfed.org/feed/",
    "ok": true,
    "items": 100,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -289,7 +289,7 @@
    "feed_url": "https://www.nngroup.com/feed/rss/",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -316,7 +316,7 @@
    "feed_url": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 1459,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -334,8 +334,8 @@
    "feed_url": "https://www.news.aakashg.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-10",
+   "new": 1,
+   "last_item": "2026-12-12",
    "error": null
   },
   {
@@ -343,8 +343,8 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 0,
-   "last_item": "2026-12-11",
+   "new": 21,
+   "last_item": "2026-12-12",
    "error": null
   },
   {
@@ -379,7 +379,7 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -388,7 +388,7 @@
    "feed_url": "https://www.smashingmagazine.com/feed/",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -406,7 +406,7 @@
    "feed_url": "https://stratechery.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -415,7 +415,7 @@
    "feed_url": "https://cutlefish.substack.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -451,7 +451,7 @@
    "feed_url": "https://news.polymarket.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -496,8 +496,8 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 0,
-   "last_item": "2026-12-11",
+   "new": 1,
+   "last_item": "2026-12-12",
    "error": null
   },
   {
@@ -505,7 +505,7 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -514,7 +514,7 @@
    "feed_url": "https://vercel.com/atom",
    "ok": true,
    "items": 100,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
@@ -523,7 +523,7 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 5,
+   "new": 2,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -541,7 +541,7 @@
    "feed_url": "https://www.woshipm.com/feed",
    "ok": true,
    "items": 15,
-   "new": 14,
+   "new": 7,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -550,8 +550,8 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-11",
+   "new": 2,
+   "last_item": "2026-12-12",
    "error": null
   },
   {
@@ -559,7 +559,7 @@
    "feed_url": "https://www.geekpark.net/rss",
    "ok": true,
    "items": 30,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -568,7 +568,7 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-12",
    "error": null
   },
@@ -577,7 +577,7 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 10,
+   "new": 0,
    "last_item": "2026-12-11",
    "error": null
   },
