@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-15T16:46:27.473715+00:00",
+ "generated_at": "2026-12-16T05:01:53.657182+00:00",
  "sources": 65,
- "ok": 64,
- "new_items": 90,
- "duration_s": 8.8,
+ "ok": 57,
+ "new_items": 110,
+ "duration_s": 16.5,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 30,
-   "last_item": "2026-12-15",
+   "new": 26,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -33,15 +33,6 @@
    "error": null
   },
   {
-   "name": "Andrew Chen (Substack)",
-   "feed_url": "https://andrewchen.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 0,
-   "last_item": "2026-10-27",
-   "error": null
-  },
-  {
    "name": "Anthropic News (unofficial mirror)",
    "feed_url": "https://raw.githubusercontent.com/taobojlen/anthropic-rss-feed/main/anthropic_news_rss.xml",
    "ok": true,
@@ -55,7 +46,7 @@
    "feed_url": "https://www.bis.org/doclist/wppubls.rss",
    "ok": true,
    "items": 25,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -73,7 +64,7 @@
    "feed_url": "https://www.bensbites.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -96,30 +87,12 @@
    "error": null
   },
   {
-   "name": "CalculatedRisk Newsletter",
-   "feed_url": "https://calculatedrisk.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 3,
-   "last_item": "2026-12-15",
-   "error": null
-  },
-  {
    "name": "Claude Blog (unofficial RSS)",
    "feed_url": "https://tim-hilde.github.io/anthropic-rss/rss.xml",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-11",
-   "error": null
-  },
-  {
-   "name": "Coin Metrics – State of the Network",
-   "feed_url": "https://coinmetrics.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 1,
-   "last_item": "2026-12-15",
+   "new": 4,
+   "last_item": "2026-12-14",
    "error": null
   },
   {
@@ -127,7 +100,7 @@
    "feed_url": "https://blog.datawrapper.de/feed/",
    "ok": true,
    "items": 1102,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -141,21 +114,12 @@
    "error": null
   },
   {
-   "name": "Ecoinometrics",
-   "feed_url": "https://ecoinometrics.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 1,
-   "last_item": "2026-12-14",
-   "error": null
-  },
-  {
    "name": "Elena's Growth Scoop (Elena Verna)",
    "feed_url": "https://www.elenaverna.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-03",
+   "new": 1,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -172,7 +136,7 @@
    "feed_url": "https://www.ft.com/rss/alphaville",
    "ok": true,
    "items": 25,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -190,17 +154,8 @@
    "feed_url": "https://flowingdata.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
-   "last_item": "2026-12-15",
-   "error": null
-  },
-  {
-   "name": "Forecasting Research Institute",
-   "feed_url": "https://forecastingresearch.substack.com/feed",
-   "ok": true,
-   "items": 20,
    "new": 0,
-   "last_item": "2026-12-09",
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -208,7 +163,7 @@
    "feed_url": "https://research.glassnode.com/rss/",
    "ok": true,
    "items": 15,
-   "new": 12,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -244,8 +199,8 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 6,
-   "last_item": "2026-12-15",
+   "new": 10,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -253,8 +208,8 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 9,
-   "last_item": "2026-12-15",
+   "new": 11,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -271,7 +226,7 @@
    "feed_url": "https://www.latent.space/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
+   "new": 1,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -289,7 +244,7 @@
    "feed_url": "https://libertystreeteconomics.newyorkfed.org/feed/",
    "ok": true,
    "items": 100,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -324,8 +279,8 @@
    "name": "OpenAI News",
    "feed_url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 1467,
-   "new": 1,
+   "items": 1470,
+   "new": 3,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -343,8 +298,8 @@
    "feed_url": "https://www.news.aakashg.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-12",
+   "new": 1,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -361,7 +316,7 @@
    "feed_url": "https://www.producttalk.org/feed/",
    "ok": true,
    "items": 15,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -388,8 +343,8 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 0,
-   "last_item": "2026-12-14",
+   "new": 5,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -397,7 +352,7 @@
    "feed_url": "https://www.smashingmagazine.com/feed/",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -406,7 +361,7 @@
    "feed_url": "https://www.storytellingwithdata.com/blog?format=rss",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -415,17 +370,8 @@
    "feed_url": "https://stratechery.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
-   "error": null
-  },
-  {
-   "name": "The Beautiful Mess (John Cutler)",
-   "feed_url": "https://cutlefish.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 1,
-   "last_item": "2026-12-13",
    "error": null
   },
   {
@@ -433,7 +379,7 @@
    "feed_url": "https://www.economist.com/graphic-detail/rss.xml",
    "ok": true,
    "items": 300,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -444,15 +390,6 @@
    "items": 20,
    "new": 0,
    "last_item": "2026-10-07",
-   "error": null
-  },
-  {
-   "name": "The Macro Compass",
-   "feed_url": "https://themacrocompass.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "new": 0,
-   "last_item": "2026-07-13",
    "error": null
   },
   {
@@ -469,8 +406,8 @@
    "feed_url": "https://newsletter.pragmaticengineer.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-10",
+   "new": 1,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -505,7 +442,7 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -514,8 +451,8 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-14",
+   "new": 3,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -523,8 +460,8 @@
    "feed_url": "https://vercel.com/atom",
    "ok": true,
    "items": 100,
-   "new": 0,
-   "last_item": "2026-12-14",
+   "new": 9,
+   "last_item": "2026-12-15",
    "error": null
   },
   {
@@ -532,7 +469,7 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 4,
+   "new": 3,
    "last_item": "2026-12-15",
    "error": null
   },
@@ -550,8 +487,8 @@
    "feed_url": "https://www.woshipm.com/feed",
    "ok": true,
    "items": 15,
-   "new": 3,
-   "last_item": "2026-12-15",
+   "new": 15,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -559,8 +496,8 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
-   "last_item": "2026-12-15",
+   "new": 2,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -568,8 +505,8 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 2,
-   "last_item": "2026-12-15",
+   "new": 1,
+   "last_item": "2026-12-16",
    "error": null
   },
   {
@@ -577,9 +514,72 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-14",
+   "new": 10,
+   "last_item": "2026-12-15",
    "error": null
+  },
+  {
+   "name": "Andrew Chen (Substack)",
+   "feed_url": "https://andrewchen.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://andrewchen.substack.com/feed"
+  },
+  {
+   "name": "CalculatedRisk Newsletter",
+   "feed_url": "https://calculatedrisk.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://calculatedrisk.substack.com/feed"
+  },
+  {
+   "name": "Coin Metrics – State of the Network",
+   "feed_url": "https://coinmetrics.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://coinmetrics.substack.com/feed"
+  },
+  {
+   "name": "Ecoinometrics",
+   "feed_url": "https://ecoinometrics.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://ecoinometrics.substack.com/feed"
+  },
+  {
+   "name": "Forecasting Research Institute",
+   "feed_url": "https://forecastingresearch.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://forecastingresearch.substack.com/feed"
+  },
+  {
+   "name": "The Beautiful Mess (John Cutler)",
+   "feed_url": "https://cutlefish.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://cutlefish.substack.com/feed"
+  },
+  {
+   "name": "The Macro Compass",
+   "feed_url": "https://themacrocompass.substack.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "403 Client Error: Forbidden for url: https://themacrocompass.substack.com/feed"
   },
   {
    "name": "极客公园",
