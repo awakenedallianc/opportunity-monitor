@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-18T16:46:31.923579+00:00",
+ "generated_at": "2026-12-19T02:08:56.814469+00:00",
  "sources": 65,
- "ok": 57,
- "new_items": 143,
- "duration_s": 9.6,
+ "ok": 56,
+ "new_items": 58,
+ "duration_s": 153.7,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 27,
-   "last_item": "2026-12-18",
+   "new": 13,
+   "last_item": "2026-12-19",
    "error": null
   },
   {
@@ -55,7 +55,7 @@
    "feed_url": "https://bankunderground.co.uk/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -91,7 +91,7 @@
    "feed_url": "https://tim-hilde.github.io/anthropic-rss/rss.xml",
    "ok": true,
    "items": 20,
-   "new": 5,
+   "new": 0,
    "last_item": "2026-12-17",
    "error": null
   },
@@ -136,7 +136,7 @@
    "feed_url": "https://www.ft.com/rss/alphaville",
    "ok": true,
    "items": 25,
-   "new": 4,
+   "new": 1,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -154,7 +154,7 @@
    "feed_url": "https://flowingdata.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 3,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -181,8 +181,8 @@
    "feed_url": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-17",
+   "new": 1,
+   "last_item": "2026-12-18",
    "error": null
   },
   {
@@ -190,8 +190,8 @@
    "feed_url": "https://grafana.com/blog/index.xml",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-16",
+   "new": 1,
+   "last_item": "2026-12-18",
    "error": null
   },
   {
@@ -199,7 +199,7 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 7,
+   "new": 16,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -208,7 +208,7 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 6,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -226,7 +226,7 @@
    "feed_url": "https://www.latent.space/feed",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 1,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -244,7 +244,7 @@
    "feed_url": "https://libertystreeteconomics.newyorkfed.org/feed/",
    "ok": true,
    "items": 100,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -253,8 +253,8 @@
    "feed_url": "https://www.nngroup.com/feed/rss/",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-11",
+   "new": 1,
+   "last_item": "2026-12-18",
    "error": null
   },
   {
@@ -279,8 +279,8 @@
    "name": "OpenAI News",
    "feed_url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 1475,
-   "new": 1,
+   "items": 1481,
+   "new": 6,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -289,7 +289,7 @@
    "feed_url": "https://ourworldindata.org/atom.xml",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -307,7 +307,7 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 45,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -325,7 +325,7 @@
    "feed_url": "http://feeds.feedburner.com/Quantocracy",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -343,7 +343,7 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 2,
+   "new": 5,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -361,7 +361,7 @@
    "feed_url": "https://www.storytellingwithdata.com/blog?format=rss",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -397,7 +397,7 @@
    "feed_url": "https://news.polymarket.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -442,7 +442,7 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -451,8 +451,8 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-17",
+   "new": 1,
+   "last_item": "2026-12-18",
    "error": null
   },
   {
@@ -460,7 +460,7 @@
    "feed_url": "https://vercel.com/atom",
    "ok": true,
    "items": 100,
-   "new": 2,
+   "new": 7,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -469,7 +469,7 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 4,
+   "new": 1,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -487,8 +487,8 @@
    "feed_url": "https://www.woshipm.com/feed",
    "ok": true,
    "items": 15,
-   "new": 15,
-   "last_item": "2026-12-18",
+   "new": 1,
+   "last_item": "2026-12-19",
    "error": null
   },
   {
@@ -496,7 +496,7 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 4,
+   "new": 0,
    "last_item": "2026-12-18",
    "error": null
   },
@@ -505,17 +505,8 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 8,
-   "last_item": "2026-12-18",
-   "error": null
-  },
-  {
-   "name": "量子位",
-   "feed_url": "https://www.qbitai.com/feed",
-   "ok": true,
-   "items": 10,
-   "new": 0,
-   "last_item": "2026-12-17",
+   "new": 2,
+   "last_item": "2026-12-19",
    "error": null
   },
   {
@@ -588,7 +579,16 @@
    "items": 0,
    "new": 0,
    "last_item": null,
-   "error": "403 Client Error: Forbidden for url: https://www.geekpark.net/rss"
+   "error": "HTTPSConnectionPool(host='www.geekpark.net', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.geekpark.n"
+  },
+  {
+   "name": "量子位",
+   "feed_url": "https://www.qbitai.com/feed",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com'"
   }
  ]
 }
