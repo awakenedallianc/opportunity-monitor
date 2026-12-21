@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-20T16:08:39.865596+00:00",
+ "generated_at": "2026-12-21T02:00:54.218701+00:00",
  "sources": 65,
- "ok": 57,
- "new_items": 61,
- "duration_s": 7.0,
+ "ok": 56,
+ "new_items": 60,
+ "duration_s": 9.5,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 16,
-   "last_item": "2026-12-20",
+   "new": 26,
+   "last_item": "2026-12-21",
    "error": null
   },
   {
@@ -145,7 +145,7 @@
    "feed_url": "https://www.ft.com/visual-and-data-journalism?format=rss",
    "ok": true,
    "items": 25,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-20",
    "error": null
   },
@@ -195,21 +195,12 @@
    "error": null
   },
   {
-   "name": "Hacker News — Best",
-   "feed_url": "https://hnrss.org/best",
-   "ok": true,
-   "items": 30,
-   "new": 8,
-   "last_item": "2026-12-20",
-   "error": null
-  },
-  {
    "name": "InfoQ 中文",
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 3,
-   "last_item": "2026-12-20",
+   "new": 2,
+   "last_item": "2026-12-21",
    "error": null
   },
   {
@@ -217,8 +208,8 @@
    "feed_url": "https://ixdf.org/rss/site_news.xml",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-17",
+   "new": 8,
+   "last_item": "2026-12-18",
    "error": null
   },
   {
@@ -307,7 +298,7 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 15,
+   "new": 0,
    "last_item": "2026-12-20",
    "error": null
   },
@@ -343,8 +334,8 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 0,
-   "last_item": "2026-12-19",
+   "new": 1,
+   "last_item": "2026-12-20",
    "error": null
   },
   {
@@ -442,8 +433,8 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 0,
-   "last_item": "2026-12-19",
+   "new": 1,
+   "last_item": "2026-12-20",
    "error": null
   },
   {
@@ -451,7 +442,7 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-20",
    "error": null
   },
@@ -487,8 +478,8 @@
    "feed_url": "https://www.woshipm.com/feed",
    "ok": true,
    "items": 15,
-   "new": 13,
-   "last_item": "2026-12-20",
+   "new": 7,
+   "last_item": "2026-12-21",
    "error": null
   },
   {
@@ -496,8 +487,8 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-19",
+   "new": 1,
+   "last_item": "2026-12-20",
    "error": null
   },
   {
@@ -505,8 +496,8 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
-   "last_item": "2026-12-20",
+   "new": 2,
+   "last_item": "2026-12-21",
    "error": null
   },
   {
@@ -514,8 +505,8 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-19",
+   "new": 9,
+   "last_item": "2026-12-20",
    "error": null
   },
   {
@@ -562,6 +553,15 @@
    "new": 0,
    "last_item": null,
    "error": "403 Client Error: Forbidden for url: https://forecastingresearch.substack.com/feed"
+  },
+  {
+   "name": "Hacker News — Best",
+   "feed_url": "https://hnrss.org/best",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "last_item": null,
+   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
    "name": "The Beautiful Mess (John Cutler)",
