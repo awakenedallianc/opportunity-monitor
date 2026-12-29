@@ -1,8 +1,2025 @@
 {
- "generated_at": "2026-12-28T21:29:53.221241+00:00",
+ "generated_at": "2026-12-29T04:38:54.376716+00:00",
  "window_days": 14,
- "total": 2498,
+ "total": 2348,
  "groups": {
+  "china": [
+   {
+    "id": "01018e449c130fed",
+    "date": "2026-12-29",
+    "published": "2026-12-29T12:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+    "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145704+00:00"
+   },
+   {
+    "id": "43b723ba4b152894",
+    "date": "2026-12-29",
+    "published": "2026-12-29T11:57:44+00:00",
+    "source": "InfoQ 中文",
+    "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+    "link": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145711+00:00"
+   },
+   {
+    "id": "6256690b4f2ca583",
+    "date": "2026-12-29",
+    "published": "2026-12-29T11:47:47+00:00",
+    "source": "InfoQ 中文",
+    "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+    "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145713+00:00"
+   },
+   {
+    "id": "668b1f85257709d5",
+    "date": "2026-12-29",
+    "published": "2026-12-29T11:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力",
+    "link": "https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145715+00:00"
+   },
+   {
+    "id": "e6ecef04558c8a7d",
+    "date": "2026-12-29",
+    "published": "2026-12-29T10:17:20+00:00",
+    "source": "InfoQ 中文",
+    "title": "3位工程师如何驾驭Agent军团？",
+    "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145717+00:00"
+   },
+   {
+    "id": "ce6cb8b2eaea5e94",
+    "date": "2026-12-29",
+    "published": "2026-12-29T10:00:00+00:00",
+    "source": "InfoQ 中文",
+    "title": "Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动",
+    "link": "https://www.infoq.cn/article/2J6aqdlKGzGYBi9C2kmf?utm_source=rss&utm_medium=article",
+    "summary": "点击查看原文>",
+    "topics": [
+     "china",
+     "ai",
+     "finance"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.145718+00:00"
+   },
+   {
+    "id": "ede52f9f75e5278b",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:31:33+00:00",
+    "source": "36氪",
+    "title": "碧桂园地产旗下多地股权被冻结",
+    "link": "https://36kr.com/newsflashes/4132792203994630?f=rss",
+    "summary": "36氪获悉，天眼查法律诉讼信息显示，近日，碧桂园地产集团有限公司新增多则股权冻结信息，被执行人为该公司，股权所在企业为柳州市碧桂园房地产开发有限公司、广西桂北碧桂园房地产开发有限公司、甘肃碧盈房地产开发有限公司、荆门碧桂园房地产开发有限公司、兰州碧桂园房地产开发有限公司、广西碧享碧桂园房地产开发有限公司，冻结股权数额合计16.3亿余元人民币，冻结期限均为三年，执行法院为济南市中级人民法院。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022573+00:00"
+   },
+   {
+    "id": "93c42f5a24ea0bb5",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:22:39+00:00",
+    "source": "36氪",
+    "title": "今年贸促会共审批出国展览计划1781项",
+    "link": "https://36kr.com/newsflashes/4132783470634753?f=rss",
+    "summary": "从今天中国贸促会月度发布会上了解到，2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项，同比增长7.8%，计划展出面积97.8万平方米，覆盖69个国家。截至11月底，实际执行1262项，其中，赴欧洲、南美、非洲等地区项目数量均实现约10%的增长。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "growth"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022575+00:00"
+   },
+   {
+    "id": "7ec52d05e6ff87ba",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:17:49+00:00",
+    "source": "36氪",
+    "title": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
+    "link": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+    "summary": "12月29日，摩尔线程在MDC 2026上推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理AI发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”。发布会现场，搭载MTT E300 AI模组的人形机器人登台互动，依托“云端S5000训练+端侧E300部署”，展示了全身运动控制模型Anchor 1的端侧落地能力。（证券时报）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022577+00:00"
+   },
+   {
+    "id": "abf5888bcd60c58e",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:17:33+00:00",
+    "source": "36氪",
+    "title": "蔚蓝恒星创始人许润来入选2026福布斯中国30 Under 30榜单",
+    "link": "https://36kr.com/newsflashes/4132796056905222?f=rss",
+    "summary": "12月28日，福布斯中国正式发布2026年30 Under 30榜单，蔚蓝恒星创始人兼首席执行官（CEO）许润来成功入选，成为本年度榜单中唯一一位来自可控核聚变领域的上榜者。福布斯中国30 Under 30是国内具有广泛影响力的青年人才评选项目。自2012年首次推出以来，已记录超过2000位青年创业者的成长历程，其中走出了近70位独角兽企业创始人。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022579+00:00"
+   },
+   {
+    "id": "cb408c3379acc69b",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:15:09+00:00",
+    "source": "36氪",
+    "title": "汾酒集团获批入股山西银行，持股比例为8.25%",
+    "link": "https://36kr.com/newsflashes/4132781964666371?f=rss",
+    "summary": "36氪获悉，山西金融监管局信息显示，该局已批复同意山西杏花村汾酒集团的山西银行股东资格。汾酒集团此次入股山西银行后，持有该行约24.92亿股股份，持股比例为8.25%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022580+00:00"
+   },
+   {
+    "id": "bc66952247b5db25",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:05:45+00:00",
+    "source": "36氪",
+    "title": "天津积分落户新规发布 2027年1月1日起施行",
+    "link": "https://36kr.com/newsflashes/4132784463046403?f=rss",
+    "summary": "近日，天津市人民政府印发《天津市积分落户管理办法》，明确积分落户申请条件、办理流程等事项。办法自2027年1月1日起施行，有效期5年。根据办法，持有有效天津市居住证，男性未满55周岁、女性未满50周岁，且符合相关养老保险缴费条件的来津公民，可申请积分落户。其中，单位职工需在天津依法连续正常缴纳职工基本养老保险费满1年，或者自2014年1月1日天津实施居住证管理制度以来累计正常缴费满3年。补缴年限、个人缴费年限和异地转入的外省市缴费年限不予计算。此次办法将新就业形态人员纳入申请范围。在国家和天津市职业伤害保障试点范围内的平台企业注册并接单，从事出行、即时配送、同城货运等工作的人员，满足相应养老保",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022582+00:00"
+   },
+   {
+    "id": "98f552c76998140e",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:02:24+00:00",
+    "source": "36氪",
+    "title": "恒指午间休盘涨0.98%，恒生科技指数涨1.57%",
+    "link": "https://36kr.com/newsflashes/4132781170763524?f=rss",
+    "summary": "36氪获悉，恒指午间休盘涨0.98%，恒生科技指数涨1.57%；CPO、英伟达产业链领涨，东山精密、联想集团涨超8%，中际旭创涨超7%，剑桥科技涨超6%；医疗设备、石油石化板块跌幅居前，亮晴控股、元亨燃气跌超15%；南向资金净流出24.75亿港元",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022584+00:00"
+   },
+   {
+    "id": "ce8e40abb6cb23b1",
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:00:51+00:00",
+    "source": "爱范儿",
+    "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+    "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+    "summary": "全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:45.143334+00:00"
+   },
+   {
+    "id": "bc274f8a1c164a29",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:54:53+00:00",
+    "source": "人人都是产品经理",
+    "title": "有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图",
+    "link": "https://www.woshipm.com/ai/6518849.html",
+    "summary": "开源项目 Livebook 把人教版教材做成浏览器里可动手操作的 3D 活页，覆盖 5 大学科、33 册、300+ 互动内容，还能走进清明上河图，也支持导入本地 PDF 对照学习。 为什么课本需要“活”起来 中学课本里总有些难懂的知识点。 那些难懂的抽象瞬间 物理： 分子热运动看不见、摸不着 天文： 天体空间关系很难凭空构建 数学： 几何辅助线落在纸面上常常让人发懵 很多时候学生学得吃力，卡点在静态纸张受限于二维载体，难以呈现真实世界的 动态规律 。 最近开源社区出现了一个让人眼前一亮的项目： Livebook（活页课本） ，把教材里的抽象知识点做成了浏览器里能直接动手操作的“活页”。 GIT",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561114+00:00"
+   },
+   {
+    "id": "2ae9e6d4245d2ecd",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:53:27+00:00",
+    "source": "36氪",
+    "title": "半日主力资金加仓计算机板块，抛售电力设备板块",
+    "link": "https://36kr.com/newsflashes/4132762606888710?f=rss",
+    "summary": "主力资金早间净流入计算机、电子等板块，净流出电力设备、有色金属等板块。具体到个股来看，中际旭创、中国长城、天融信获净流入8.64亿元、8.3亿元、7.98亿元。净流出方面，蔚蓝锂芯、宁德时代、东方海洋遭抛售5.05亿元、4.65亿元、3.15亿元。 （第一财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022585+00:00"
+   },
+   {
+    "id": "88a8bf4e7f55b029",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:52:37+00:00",
+    "source": "人人都是产品经理",
+    "title": "我把团队 API 全迁进了「大模型交易所」",
+    "link": "https://www.woshipm.com/ai/6518851.html",
+    "summary": "百度发布「词元所」，把 Token 做成可验真、能挂牌砍价的交易市场。作者把团队 API 全迁过去，拆解需求市场里 100 亿 Token 挂牌砍到 2.8 折的案例，以及算力透明化之后竞争靠什么。 上个月我去了趟北京百度大会，专程提早去占了个位，听李彦宏的分享。 讲真，百度的战略眼光一直都很牛逼。 听到一半，他在现场直接发布了「词元所」。 我当时坐在台下第一反应就是：卧槽，还能这么玩？ 但转念一想又觉得特合理——金融市场有上交所、深交所，现在全面进入词元（Token）经济了，搞个专门交易 Token 的交易所，也不是不行。 而且听完我才反应过来，这玩意儿跟外面的普通 API 中转站不是一回事",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product",
+     "data"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561121+00:00"
+   },
+   {
+    "id": "63b1bf890a4fdbb0",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:43:43+00:00",
+    "source": "36氪",
+    "title": "韩国散户今年亏超28万亿韩元",
+    "link": "https://36kr.com/newsflashes/4132748125890057?f=rss",
+    "summary": "据韩国财经媒体《每日经济》12月29日报道，有分析指出，在今年反复大幅涨跌的韩国股市中，外资与韩国国内个人投资者的盈亏差距预计达77万亿韩元。上述报道援引Leader's Index企业分析研究所29日的分析称，今年1月2日至12月21日期间，在韩国有价证券市场，外资的估算收益达48.31万亿韩元（约合人民币2420亿元）。相比之下，韩国国内个人投资者和机构预计分别亏损28.69万亿韩元（约合人民币1437亿元）和7.61万亿韩元。（中新经纬）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022587+00:00"
+   },
+   {
+    "id": "5f7d86008c956ef8",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:36:31+00:00",
+    "source": "36氪",
+    "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升",
+    "link": "https://36kr.com/newsflashes/4132746993001987?f=rss",
+    "summary": "今天上午，中国贸促会举办月度发布会，对外发布最新一期全球经贸摩擦指数。数据显示，10月份全球经贸摩擦指数较上月小幅回升。从综合指数看，2026年10月份全球经贸摩擦指数为103，维持高位，较上月小幅回升。从行业指数看，在监测范围内的13个主要行业中，经贸摩擦措施主要集中在电子、机械设备、化工和运输设备等行业，其中电子行业经贸摩擦指数继续居首，连续70个月处于高位。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022589+00:00"
+   },
+   {
+    "id": "7cb8e3ae4e27d6c3",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:35:55+00:00",
+    "source": "人人都是产品经理",
+    "title": "打造成功品牌的7个步骤",
+    "link": "https://www.woshipm.com/share/6518403.html",
+    "summary": "同样的产品，售价却能相差10倍，差距就在品牌。品牌不是logo，而是用户心中的确定感。本文拆解品牌建设的7个步骤：从定义使命、聚焦受众，到战略一致性、形象设计、触点打通、保持一致性，最终构建忠诚社群。每一步都配有Patagonia、lululemon、沃尔沃等经典案例，告诉你如何让品牌成为用户「我为什么要选你」的答案。 两款一模一样的产品，同样的价格，同样的质量，但其中一款的售价可以是另一款的 10 倍。 为什么呢？因为卖得贵的那一款做了一个强势的品牌。因此它可以获得更好的信赖、更高的溢价、更多的复购，和更好的赞誉。 持续一致的品牌建设，可以把营收提升10%到30%。这是品牌最直接的回报。 品",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "retention",
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561124+00:00"
+   },
+   {
+    "id": "3013b2d67e9c7561",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:34:41+00:00",
+    "source": "人人都是产品经理",
+    "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
+    "link": "https://www.woshipm.com/ai/6518847.html",
+    "summary": "GPT-6.3 Astra 的 Persistent Mode 让 Codex 能在同一次运行中持续推进多步骤任务：用 /plan 问清目标，等待时不消耗 Token，过程中还能继续引导，代价是长跑更烧额度。 过去使用编程 Agent，常见的节奏是“完成一步，输入下一条指令”。任务一长，开发者就得不断确认进度、补充上下文，再把模型拉回原来的目标。GPT-6.3 Astra 的 Persistent Mode 改变了这一点：只要目标足够清楚，Codex 可以在同一次运行中持续推进，发现还有改进空间时继续迭代。 它更像一个持续工作的项目成员，而不是只响应单轮指令的代码补全器。代价也很直接，长时间运",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "onboarding",
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561126+00:00"
+   },
+   {
+    "id": "34adb0a8a79b9463",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:33:50+00:00",
+    "source": "人人都是产品经理",
+    "title": "Anthropic 出 1 亿美金做湿实验验证，AI 制药到底卡在哪",
+    "link": "https://www.woshipm.com/ai/6518841.html",
+    "summary": "进入临床的候选药物约 90% 会失败，首批 AI 设计的 Rentosertib、GB-0895 已到三期却仍未获批。作者梳理 Decagon AI 研究者的复盘，指出 AI 制药真正的瓶颈是湿实验反馈闭环。 进入临床试验的候选药物，大约 90% 最终会失败。首批由 AI 设计的候选药，包括英矽智能针对特发性肺纤维化的 Rentosertib，以及 Generate:Biomedicines 针对重度哮喘的长效抗体 GB-0895，如今已经推进到临床三期，但至今还没有一款拿到上市批准。 从机器学习的视角看，生物医药很容易显得像一个单纯的 scaling 问题，好像模型够大、算力够多，研发就能自",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561128+00:00"
+   },
+   {
+    "id": "01533e9ada5f9209",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:33:06+00:00",
+    "source": "36氪",
+    "title": "A股三大指数午间休盘集体上涨，网络安全概念爆发",
+    "link": "https://36kr.com/newsflashes/4132752364660488?f=rss",
+    "summary": "36氪获悉，A股三大指数午间休盘集体上涨，沪指涨0.24%，深成指涨0.69%，创业板指涨1.02%；网络安全概念爆发，奇安信、中新赛克、启明星辰、中国长城等多股涨停；半导体、算力股走强，摩尔线程、同有科技涨超10%，中际旭创。天孚通信涨超4%；锂电、地产跌幅居前，新城控股跌超8%，海科新源跌近6%，当升科技跌超3%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022595+00:00"
+   },
+   {
+    "id": "68bc34e124ea8fa8",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:33:04+00:00",
+    "source": "人人都是产品经理",
+    "title": "毫无保留地分享一下，我们折腾了一整年的AI+短视频制作的全套工作流。",
+    "link": "https://www.woshipm.com/ai/6518837.html",
+    "summary": "从脚本设计、粗剪、AI 视频素材到代码动效，作者把折腾一年的 AI+短视频工作流完整拆开：以前一分半视频要一天，现在四五分钟也能一天做完，大部分动效交给 Codex 写代码。 最近，有很多小伙伴在我们短视频下面问，我们的视频到底是怎么做出来的。 讲道理…我知道我的短视频一直做的不是很好，但每次视频下面没有多少人关注主题，然后都一堆人问怎么制作的我实在有点绷不住= = 不过还是秉持着有求必应的原则，这一次，还是决定毫无保留的给大家全面分享一下，我们也差不多折腾了一年的AI辅助短视频制作的全流程吧… 都是我们自己的一些小经验，跟真正的视频大佬们肯定没法比，但如果能对一些普通玩家们有一些帮助，那就实",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561129+00:00"
+   },
+   {
+    "id": "ec225579e835d4de",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:32:03+00:00",
+    "source": "人人都是产品经理",
+    "title": "用AI复盘一年的微信聊天记录！我把工具开源了（附教程）",
+    "link": "https://www.woshipm.com/ai/6518834.html",
+    "summary": "把近半年 8,994 条微信聊天记录交给 AI，跑出一份带真实日期和原话证据的年度复盘报告。作者把整套流程打包成开源 Skill，电脑上三步跑通，手机上也能直接抄提示词。 一到年底，很多人都想写份年终总结，可翻半天相册和备忘录，憋出来的还是“收获很大、继续加油”这类车轱辘话。 其实最真实记录你这一年思想转变和个人成长的地方，就在每天打开的微信里。 先看我今天早上拿自己近半年 8,994 条真实聊天记录，用这套工具实跑出来的复盘报告（群名和账号昵称做了打码）。 反正我看完之后，我第一时间在想：“卧槽，这也太懂我了…” 不只是微信群里的发言，你和伴侣的日常对话、家人群里的来来回回、和同事上下级的工",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561131+00:00"
+   },
+   {
+    "id": "47fc497577625911",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:26:33+00:00",
+    "source": "36氪",
+    "title": "恒生科技指数涨幅扩大至2%",
+    "link": "https://36kr.com/newsflashes/4132745927042569?f=rss",
+    "summary": "36氪获悉，恒生科技指数涨幅扩大至2%，联想集团涨超8%，华虹宏力涨超6%。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022598+00:00"
+   },
+   {
+    "id": "75271442a183577b",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:22:46+00:00",
+    "source": "人人都是产品经理",
+    "title": "2027 年全球在线教育产品拆解之Brilliant：让抽象知识变成可以操作的学习体验（2）",
+    "link": "https://www.woshipm.com/share/6515805.html",
+    "summary": "当AI能秒解数学题，教育产品为何还要设计练习与交互？Brilliant用可视化模型、动手操作和数字导师Koji，将抽象知识变成可探索的对象。本文从学习起点、课程路径、互动教学等八个维度，拆解它如何连接学习过程与产品设计，为在线教育产品提供全新视角。 今天研究的 Brilliant 是一款互动式学习产品，内容涵盖数学、编程、科学和数据分析等领域，面向学生以及希望提升相关能力的成人学习者。与以视频讲解为主的在线课程相比，Brilliant 更强调通过可视化模型、动手操作和练习理解知识，并引入数字导师 Koji 辅助学习。 此前廖尔摩斯分享过的多邻国和 Vocabulary，都在尝试让需要长期投入的",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "dashboard",
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561132+00:00"
+   },
+   {
+    "id": "3391d5d1a91a4378",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:20:18+00:00",
+    "source": "36氪",
+    "title": "韩国科斯达克今年新上市65家，创12年新低",
+    "link": "https://36kr.com/newsflashes/4132735146305033?f=rss",
+    "summary": "韩国交易所12月29日发布的《2026年科斯达克市场新上市现状及主要特征》显示，今年科斯达克市场新上市企业（不含SPAC）为65家，较去年的84家减少，创2014年（43家）以来12年新低，且自2023年（95家）起连续三年下降。原计划今年在科斯达克上市的16家企业因公募市场低迷和市场波动扩大等原因推迟上市。（新浪财经）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022601+00:00"
+   },
+   {
+    "id": "b33bacf9b4588b80",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:14:43+00:00",
+    "source": "36氪",
+    "title": "万科所持2.9亿股权被冻结",
+    "link": "https://36kr.com/newsflashes/4132726402279168?f=rss",
+    "summary": "36氪获悉，天眼查法律诉讼信息显示，近日，上海万科企业有限公司新增一则股权冻结信息，被执行人为该公司，股权所在企业为上海国丰文化发展有限公司，冻结股权数额2.9亿人民币，冻结期限为三年，执行法院为上海市嘉定区人民法院。上海万科企业有限公司成立于1996年12月，法定代表人为梅焱雄，注册资本100亿人民币，经营范围包括房地产开发经营、商品房销售、物业管理等。股东信息显示，该公司由上海万科投资管理有限公司全资持股。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022605+00:00"
+   },
+   {
+    "id": "1f936015ee43b295",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:09:54+00:00",
+    "source": "人人都是产品经理",
+    "title": "企业并不需要 Agent，这不可思议，但现实如此",
+    "link": "https://www.woshipm.com/ai/6518787.html",
+    "summary": "除了AI编程，作者在今年持续线上训练营、线下深度陪跑与各公司交流后得出一个反常识结论：Agent 在真实企业里几乎没进生产环境。企业真正需要的，是能稳定交付结果的 AI 与工作流。 按理说，我们对 Agent 应该很熟悉，然后很重视，但在今年持续与各公司深度 AI 交流后，我这边乃至我们团队小伙伴这边得出了一个奇怪的结论： Agent 这东西嘛，对于企业可能是没用的… 为什么我们会有这种结论呢，原因是： 我们其他三个模块在企业场景已经取得了很不错的应用，拿到了实际的结果，但 Agent 这块几乎没看到企业用到生产环境 ，进一步来说就是： 跑在生产环境的全部是 Workflow、不会有 Agen",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561134+00:00"
+   },
+   {
+    "id": "85d9ecb2c0580fb4",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:09:00+00:00",
+    "source": "人人都是产品经理",
+    "title": "从剪映到 Flova，郭列盯上了视频后期的生意",
+    "link": "https://www.woshipm.com/ai/6518784.html",
+    "summary": "12月28日，Flova 面向全球推出桌面视频剪辑智能体 Koda，支持苹果芯片 Mac 与六十四位 Windows。创始人郭列曾打造脸萌、FaceU，这次把目标对准持续做视频的职业创作者与副业人群。 镜头拍完，创作才走到一半。 一段十九秒多的采访，受访者几次停顿，还说出了口头禅，中途重新开始了一句话。Flova 在新品演示中，把这些多余的部分从原素材里剔除，保留十秒多的有效表达，再补上辅助画面、字幕和配乐。 过去，生成式视频产品最容易展示的是以前没有的一段画面。这次 Flova 展示的却是一段原本已经拍好的视频：哪些内容该留下来，哪些画面可以使用，怎样才能把剪好的材料变为一条成片。 12月2",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561135+00:00"
+   },
+   {
+    "id": "51b683ef209649c9",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:03:57+00:00",
+    "source": "36氪",
+    "title": "灵光事务托管量突破1000万",
+    "link": "https://36kr.com/newsflashes/4132723719055112?f=rss",
+    "summary": "36氪获悉，12月29日，蚂蚁集团个人AI助理灵光披露新进展：灵光2.0上线60天，事务托管量突破1000万项。依托长周期任务调度与连接器生态，灵光可实现主动式事务托管、跨生态服务联动。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022608+00:00"
+   },
+   {
+    "id": "f36876758c3e1b95",
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:01:48+00:00",
+    "source": "人人都是产品经理",
+    "title": "QQ音乐也开干互动影游？6块钱解锁一个虚拟男友，这赛道真是火起来了",
+    "link": "https://www.woshipm.com/share/6518691.html",
+    "summary": "QQ音乐首页上线女性向恋爱互动影游《嘘！我的男友是顶流》，虚拟男团D4YONE首张EP同步登陆。一边做影游，一边推虚拟人、音乐、贴纸和小卡，QQ音乐用轻资产方式试水互动内容，这门生意到底怎么算？ 就在前两日，QQ音乐首页突然出现了一款 女性向恋爱互动影游作品——《嘘！我的男友是顶流》 ，同时，我们注意到游戏中的虚拟男团D4YONE首张概念EP——《FEELS LIKE D4YONE》也同步登录了QQ音乐。 （QQ音乐在首页同时上线了游戏入口和专辑入口丨图源：QQ音乐） 不止影游、虚拟人、音乐三手抓，在此基础上，QQ音乐甚至还推出了对应的贴纸、小卡以及粉丝社群，可谓是将整个虚拟明星服务链路做到了",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561137+00:00"
+   },
+   {
+    "id": "b2b4e3030e937d8d",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:59:23+00:00",
+    "source": "36氪",
+    "title": "创业板指涨超1%",
+    "link": "https://36kr.com/newsflashes/4132719224039172?f=rss",
+    "summary": "36氪获悉，创业板指、科创50均涨超1%，沪指涨0.13%，深成指涨0.69%，网络安全、量子科技、算力硬件、半导体芯片等方向领涨，沪深京三市上涨个股近3500只。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022612+00:00"
+   },
+   {
+    "id": "a3d7129b043b3051",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:55:47+00:00",
+    "source": "人人都是产品经理",
+    "title": "2027年的十个营销趋势",
+    "link": "https://www.woshipm.com/marketing/6518704.html",
+    "summary": "从品牌争夺AI心智、种草营销进入深水区，到短剧成为主流媒介、创作者营销转向生态建设，文章梳理2027年的十个营销方向。当机器越来越像人，品牌真正要争夺的，或许是那些只有人才能给出的真实体验。 2026年快结束的时候，中国选出了两个挺有意思的年度汉字。 12月21日，汉语盘点2026揭晓，年度国内字是智，国际字是人。把这两个字放在一起，恰好是我们这个物种的名字，智人。 一个月前，英国《剑桥词典》也选出了自己的年度词，human。看了下词典的解释，除了人所具有的品质和情感，里面还特意提到了人的缺点。 过去这一年，全世界最聪明的一批人，花了那么多钱，想让机器越来越像人。到了年底，大家倒需要翻翻词典，",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561138+00:00"
+   },
+   {
+    "id": "483d47d6f9b9aa2d",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:54:11+00:00",
+    "source": "人人都是产品经理",
+    "title": "如何用WorkBuddy快速算出拼多多店铺的盈亏数据",
+    "link": "https://www.woshipm.com/share/6518583.html",
+    "summary": "拼多多店铺算账难，算法和格式各家不同。作者用WorkBuddy演示如何把4张原始表交给AI，在2分钟内算清店铺盈亏数据，误差几乎为零，并拆解计算方式与3个容易踩坑的注意事项。 咱们做拼多多最难的是什么？一是起量难，二是拉利润难，三就是本文要讲的算账难。各位做拼多多的大佬，有几个能把拼多多店铺的盈亏数据算明白的？ 像我之前也在几家专门做拼多多的电商公司待过，真的是 每家公司有每家公司的算法，算账的格式、思路，完全不一样 ，至于盈亏数据与实际有没有误差，真的不好说。尤其是做拼多多的中小商家，没有专门财务的，试问有谁会算拼多多店铺的数据，应该没几个会的吧。 OK，槽点吐槽完了，接下来讲点有用的。我是",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561140+00:00"
+   },
+   {
+    "id": "2a73b788af52c144",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:47:22+00:00",
+    "source": "人人都是产品经理",
+    "title": "如何用KANO模型做消费者洞察？",
+    "link": "https://www.woshipm.com/user-research/6518683.html",
+    "summary": "做好了不加分、做不好就减分，这是KANO模型里的必备型需求；做得越好越加分，则是期望型需求。文章用具体案例拆解如何用KANO做消费者洞察，从定人群、找需求到发问卷、算Better与Worse，再落到产品策略。 产品策略的核心是取舍，取舍的前提是判断消费者需求的优先级。 KANO（卡诺）模型的本质，是根据不同需求对消费者满意度的影响程度，将需求分为五大类，来指引产品决策。 做好了不加分，做不好就减分 （ 必备型需求 ）。 做得越好越加分，做得越差越减分 （ 期望型需求 ）。 不做不减分，做了却能大幅度加分 （ 魅力型需求 ）。 做与不做都不影响得分 （ 无差异需求 ）。 做了反而减分 （ 反向型",
+    "topics": [
+     "china",
+     "product"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:44.561141+00:00"
+   },
+   {
+    "id": "7e4fe546884deca6",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:45:54+00:00",
+    "source": "36氪",
+    "title": "聚焦业务平台、数据管理，两项物流数字化国家标准发布",
+    "link": "https://36kr.com/newsflashes/4132705960109574?f=rss",
+    "summary": "今天了解到，市场监管总局近日批准发布《物流企业数字化 第2部分：业务平台要求》《物流企业数字化 第3部分：数据管理要求》两项国家标准，将自2027年6月1日起正式实施。当前，物流企业在数字化建设中仍面临业务平台架构各异、系统接口互不兼容、数据割裂、共享不畅等问题，缺少成套标准指引。此次发布的两项国家标准是《物流企业数字化》系列国家标准的重要组成部分，两项标准分别聚焦业务平台和数据管理，相互衔接、双向联动，为物流企业数字化建设提供系统化、规范化的标准支撑。（央视新闻）",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022616+00:00"
+   },
+   {
+    "id": "942bbcd107d444d9",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:42:19+00:00",
+    "source": "36氪",
+    "title": "天使轮项目瑶芯微上市，中科创星迎来全年第六家IPO企业",
+    "link": "https://36kr.com/newsflashes/4132690778646020?f=rss",
+    "summary": "36氪获悉，12月29日，中科创星天使轮投资企业瑶芯微（上海）电子科技股份有限公司登陆港交所。从1月8日智谱上市到今天瑶芯微敲钟，中科创星在2026年收获六个IPO。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [
+     "finance-product"
+    ],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022620+00:00"
+   },
+   {
+    "id": "61578259b4dcae04",
+    "date": "2026-12-29",
+    "published": "2026-12-29T02:42:07+00:00",
+    "source": "36氪",
+    "title": "中公教育所持317万股权被冻结",
+    "link": "https://36kr.com/newsflashes/4132686298785537?f=rss",
+    "summary": "36氪获悉，天眼查法律诉讼信息显示，近日，中公教育科技股份有限公司新增一则股权冻结信息，被执行人为该公司，股权所在企业为上海最会保网络科技有限公司，冻结股权数额317.25万人民币，冻结期限为三年，执行法院为杭州市钱塘区人民法院。中公教育科技股份有限公司成立于1999年8月，法定代表人为李永新，注册资本约61.7亿人民币，经营范围包括教育科技领域内的技术开发、技术服务、技术推广、技术转让、技术咨询等。股东信息显示，该公司由李永新、王振东、香港中央结算有限公司等共同持股。",
+    "topics": [
+     "china",
+     "product",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "zh",
+    "first_seen": "2026-12-29T04:38:43.022623+00:00"
+   }
+  ],
+  "product": [
+   {
+    "id": "0eff6305aae4c84e",
+    "date": "2026-12-28",
+    "published": "2026-12-28T23:45:21+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "You should be AI prototyping live in meetings.",
+    "link": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+    "summary": "I timed Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns on one real feature. Get a clickable prototype in under a minute, live in the meeting.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:52.313998+00:00"
+   },
+   {
+    "id": "bf206f71dd592dd9",
+    "date": "2026-12-28",
+    "published": "2026-12-28T23:30:00+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify",
+    "link": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
+    "summary": "He builds a prototype while the stakeholder is still talking.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:52.314005+00:00"
+   },
+   {
+    "id": "c5486f481031469e",
+    "date": "2026-12-28",
+    "published": "2026-12-28T23:15:00+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "The Ultimate Guide to Managing a Team of Agents, with Rachel Dowling",
+    "link": "https://www.news.aakashg.com/p/rachel-dowling-podcast",
+    "summary": "She runs her business on a team of Grok Bots, and builds a new one live.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:52.314008+00:00"
+   },
+   {
+    "id": "dde94cbe14ebebea",
+    "date": "2026-12-28",
+    "published": "2026-12-28T23:00:00+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "How to Excel at AI Usage in 2027, with Ryan Glasgow, CEO of Sprig",
+    "link": "https://www.news.aakashg.com/p/ryan-glasgow-podcast",
+    "summary": "The five rungs of AI usage, and the four questions he screens every PM with.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:52.314010+00:00"
+   },
+   {
+    "id": "0f6381c962e34b74",
+    "date": "2026-12-28",
+    "published": "2026-12-28T16:01:03+00:00",
+    "source": "Lenny's Newsletter",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "topics": [
+     "product",
+     "growth",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:50.506865+00:00"
+   },
+   {
+    "id": "47c0defb2d50353b",
+    "date": "2026-12-28",
+    "published": "2026-12-28T13:02:52+00:00",
+    "source": "Lenny's Newsletter",
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+    "topics": [
+     "product",
+     "growth",
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:50.506878+00:00"
+   },
+   {
+    "id": "bae0dc4be242725b",
+    "date": "2026-12-28",
+    "published": "2026-12-28T06:19:57+00:00",
+    "source": "Product Hunt",
+    "title": "ZigZag",
+    "link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+    "summary": "Modern tools for machine embroidery Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:50.096171+00:00"
+   },
+   {
+    "id": "18a54fcbaffc1677",
+    "date": "2026-12-27",
+    "published": "2026-12-27T22:42:07+00:00",
+    "source": "Product Hunt",
+    "title": "Grind",
+    "link": "https://www.producthunt.com/products/grind-4",
+    "summary": "A macOS app for managing your beats and loops Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:50.096168+00:00"
+   },
+   {
+    "id": "ea17f8447dd42ce3",
+    "date": "2026-12-27",
+    "published": "2026-12-27T12:51:26+00:00",
+    "source": "Product Hunt",
+    "title": "visiongrep",
+    "link": "https://www.producthunt.com/products/visiongrep",
+    "summary": "grep for images, built for AI agents Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:50.096173+00:00"
+   },
+   {
+    "id": "a12ac58a2a37cc9f",
+    "date": "2026-12-27",
+    "published": "2026-12-27T05:57:05+00:00",
+    "source": "Product Hunt",
+    "title": "Tower of HN",
+    "link": "https://www.producthunt.com/products/tower-of-hn",
+    "summary": "Walk into Hacker News and hear the comments out loud Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790974+00:00"
+   },
+   {
+    "id": "c9e850bdcaa7fdeb",
+    "date": "2026-12-27",
+    "published": "2026-12-27T04:13:34+00:00",
+    "source": "Product Hunt",
+    "title": "Blood Browser",
+    "link": "https://www.producthunt.com/products/blood-browser",
+    "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790981+00:00"
+   },
+   {
+    "id": "7452ec7450737bab",
+    "date": "2026-12-26",
+    "published": "2026-12-26T23:44:00+00:00",
+    "source": "Vercel News",
+    "title": "Auto Routing is now available on AI Gateway",
+    "link": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. Y",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T02:33:17.673717+00:00"
+   },
+   {
+    "id": "18b73d79cb82c7bb",
+    "date": "2026-12-26",
+    "published": "2026-12-26T18:48:05+00:00",
+    "source": "SVPG (Marty Cagan)",
+    "title": "2027 – The Year of the Product Model",
+    "link": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+    "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that.",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T02:33:17.540208+00:00"
+   },
+   {
+    "id": "65db0159a29e117c",
+    "date": "2026-12-26",
+    "published": "2026-12-26T18:48:05+00:00",
+    "source": "SVPG (Marty Cagan)",
+    "title": "2027 – The Year of the Product Model",
+    "link": "https://www.svpg.com/year-of-the-product-model/",
+    "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that.",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:25.596335+00:00"
+   },
+   {
+    "id": "69777405d55f7ebd",
+    "date": "2026-12-26",
+    "published": "2026-12-26T18:28:51+00:00",
+    "source": "Product Hunt",
+    "title": "Learning Loop Lab",
+    "link": "https://www.producthunt.com/products/learning-loop-lab",
+    "summary": "AI with moving diagrams Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790980+00:00"
+   },
+   {
+    "id": "a9654f339640b02a",
+    "date": "2026-12-26",
+    "published": "2026-12-26T16:46:28+00:00",
+    "source": "Product Hunt",
+    "title": "whatthefuck.in",
+    "link": "https://www.producthunt.com/products/whatthefuck-in",
+    "summary": "Everyday things, cut in half. A new chart every day. Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790963+00:00"
+   },
+   {
+    "id": "92bcb7cfccfc858b",
+    "date": "2026-12-26",
+    "published": "2026-12-26T16:39:03+00:00",
+    "source": "Product Hunt",
+    "title": "Traversal: Remote Desktop",
+    "link": "https://www.producthunt.com/products/traversal-remote-desktop",
+    "summary": "Remote Desktop for Mac on iPhone Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790970+00:00"
+   },
+   {
+    "id": "64071f99477a8748",
+    "date": "2026-12-26",
+    "published": "2026-12-26T08:41:59+00:00",
+    "source": "Product Hunt",
+    "title": "Reverse API Engineer",
+    "link": "https://www.producthunt.com/products/reverse-api-engineer",
+    "summary": "Turn websites into typed API clients Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790975+00:00"
+   },
+   {
+    "id": "278b46be597019ac",
+    "date": "2026-12-26",
+    "published": "2026-12-26T08:41:55+00:00",
+    "source": "Product Hunt",
+    "title": "T3 Code v0.1.18",
+    "link": "https://www.producthunt.com/products/t3-code",
+    "summary": "Run all your coding agents from one open source app Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790978+00:00"
+   },
+   {
+    "id": "5a57d4c1fa06bb70",
+    "date": "2026-12-26",
+    "published": "2026-12-26T08:33:41+00:00",
+    "source": "Product Hunt",
+    "title": "KineForge Walker",
+    "link": "https://www.producthunt.com/products/kineforge-walker",
+    "summary": "Watch a small robot learn to walk, live in your browser Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790977+00:00"
+   },
+   {
+    "id": "36d32a9286bb2200",
+    "date": "2026-12-26",
+    "published": "2026-12-26T08:17:42+00:00",
+    "source": "Product Hunt",
+    "title": "ElevenLabs Voice Design v4",
+    "link": "https://www.producthunt.com/products/elevenlabs-academy",
+    "summary": "Create realistic AI voices from a simple text description Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:23:02.790972+00:00"
+   },
+   {
+    "id": "9eeab51075caeb85",
+    "date": "2026-12-25",
+    "published": "2026-12-25T19:48:52+00:00",
+    "source": "Product Hunt",
+    "title": "Google Stitch Skills",
+    "link": "https://www.producthunt.com/products/stitch-by-google",
+    "summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-26T16:52:05.437791+00:00"
+   },
+   {
+    "id": "bafa0df746f36d12",
+    "date": "2026-12-25",
+    "published": "2026-12-25T12:39:59+00:00",
+    "source": "Product Hunt",
+    "title": "Google Flow Agent",
+    "link": "https://www.producthunt.com/products/google-flow",
+    "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-26T16:52:05.437776+00:00"
+   },
+   {
+    "id": "e5615f90579a03ed",
+    "date": "2026-12-25",
+    "published": "2026-12-25T04:18:39+00:00",
+    "source": "Product Hunt",
+    "title": "SolidCraft",
+    "link": "https://www.producthunt.com/products/solidcraft",
+    "summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-26T16:52:05.437787+00:00"
+   },
+   {
+    "id": "1cf72133ba84345a",
+    "date": "2026-12-25",
+    "published": "2026-12-25T03:25:06+00:00",
+    "source": "Product Hunt",
+    "title": "Neutrino-2",
+    "link": "https://www.producthunt.com/products/neutrino-2",
+    "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773043+00:00"
+   },
+   {
+    "id": "564926b7cd41e303",
+    "date": "2026-12-25",
+    "published": "2026-12-25T00:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Kimi K3.2 Flash now available on AI Gateway",
+    "link": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic task",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-26T02:58:05.941540+00:00"
+   },
+   {
+    "id": "2d725f06b741e5f1",
+    "date": "2026-12-24",
+    "published": "2026-12-24T21:16:34+00:00",
+    "source": "Product Hunt",
+    "title": "Hey Mint",
+    "link": "https://www.producthunt.com/products/hey-mint",
+    "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773037+00:00"
+   },
+   {
+    "id": "3aefe50d305baad0",
+    "date": "2026-12-24",
+    "published": "2026-12-24T20:38:35+00:00",
+    "source": "Product Growth (Aakash Gupta)",
+    "title": "The Ultimate Guide to Managing a Team of Agents",
+    "link": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+    "summary": "Which AI agents a PM should set up first, three learning loops that improve them every week, and Claude Code vs Grok Bot vs Hermes.",
+    "topics": [
+     "product",
+     "ai",
+     "growth"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-25T03:03:44.582478+00:00"
+   },
+   {
+    "id": "3be47f65739a647b",
+    "date": "2026-12-24",
+    "published": "2026-12-24T19:00:00+00:00",
+    "source": "Vercel News",
+    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+    "link": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+    "summary": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It s",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product",
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-25T03:03:44.488832+00:00"
+   },
+   {
+    "id": "e7c195b2292efbb2",
+    "date": "2026-12-24",
+    "published": "2026-12-24T16:59:58+00:00",
+    "source": "Product Hunt",
+    "title": "Bun 1.5",
+    "link": "https://www.producthunt.com/products/bun-4",
+    "summary": "Compile TypeScript and JavaScript to native executables Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773041+00:00"
+   },
+   {
+    "id": "a8f70a3441ee6465",
+    "date": "2026-12-24",
+    "published": "2026-12-24T16:55:54+00:00",
+    "source": "Product Hunt",
+    "title": "Comilla",
+    "link": "https://www.producthunt.com/products/comilla",
+    "summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773029+00:00"
+   },
+   {
+    "id": "bf1258f62bedd9af",
+    "date": "2026-12-24",
+    "published": "2026-12-24T16:22:47+00:00",
+    "source": "Product Hunt",
+    "title": "Vercel Drives",
+    "link": "https://www.producthunt.com/products/vercel",
+    "summary": "Persistent file storage for AI agents without a sandbox Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773033+00:00"
+   },
+   {
+    "id": "586b9164d5212297",
+    "date": "2026-12-24",
+    "published": "2026-12-24T13:52:45+00:00",
+    "source": "Product Hunt",
+    "title": "Apps in ElevenCreative",
+    "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+    "summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-25T17:44:13.773026+00:00"
+   },
+   {
+    "id": "fe61e45470026526",
+    "date": "2026-12-24",
+    "published": "2026-12-24T07:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Nitro v3 on Vercel",
+    "link": "https://vercel.com/blog/nitro-v3-on-vercel",
+    "summary": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its ent",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product",
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-25T03:03:44.488842+00:00"
+   },
+   {
+    "id": "63011f7c0b016dc7",
+    "date": "2026-12-24",
+    "published": "2026-12-24T07:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Building vgpu, a WebGPU library designed by and for agents",
+    "link": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+    "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team had",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-25T03:03:44.488844+00:00"
+   },
+   {
+    "id": "3e57cbc7361c31b1",
+    "date": "2026-12-24",
+    "published": "2026-12-24T05:00:00+00:00",
+    "source": "Vercel News",
+    "title": "Monitor delivery health for Vercel Drains",
+    "link": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+    "summary": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain stat",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-24T17:43:21.550641+00:00"
+   },
+   {
+    "id": "c48e56b57fab5bed",
+    "date": "2026-12-24",
+    "published": "2026-12-24T03:10:34+00:00",
+    "source": "Product Hunt",
+    "title": "Skylight",
+    "link": "https://www.producthunt.com/products/skylight-5",
+    "summary": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-24T17:43:20.047890+00:00"
+   },
+   {
+    "id": "fb93d2a84feb387e",
+    "date": "2026-12-24",
+    "published": "2026-12-24T01:44:01+00:00",
+    "source": "Product Hunt",
+    "title": "PlainReq",
+    "link": "https://www.producthunt.com/products/plainreq",
+    "summary": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-24T17:43:20.047899+00:00"
+   },
+   {
+    "id": "c1e453e57e1d1517",
+    "date": "2026-12-23",
+    "published": "2026-12-23T20:52:00+00:00",
+    "source": "Vercel News",
+    "title": "Vercel Drives are now accessible without a Sandbox",
+    "link": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+    "summary": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directori",
+    "topics": [
+     "product",
+     "design"
+    ],
+    "tags": [
+     "ai-product",
+     "data"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-24T03:14:22.468036+00:00"
+   },
+   {
+    "id": "4314e036ac00a49d",
+    "date": "2026-12-23",
+    "published": "2026-12-23T20:16:52+00:00",
+    "source": "Product Hunt",
+    "title": "Fastdive",
+    "link": "https://www.producthunt.com/products/fastdive",
+    "summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
+    "topics": [
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-24T17:43:20.047879+00:00"
+   }
+  ],
+  "ai": [
+   {
+    "id": "92c771ae9b48a732",
+    "date": "2026-12-28",
+    "published": "2026-12-28T20:39:57+00:00",
+    "source": "Hacker News — Best",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "link": "https://edison-land.github.io/fraude/?lang=en",
+    "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 442 # Comments: 93",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633587+00:00"
+   },
+   {
+    "id": "6d30b833ec75d5da",
+    "date": "2026-12-28",
+    "published": "2026-12-28T20:36:56+00:00",
+    "source": "Hacker News — Best",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 765 # Comments: 270",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633597+00:00"
+   },
+   {
+    "id": "4534ed39f70b8563",
+    "date": "2026-12-28",
+    "published": "2026-12-28T20:36:07+00:00",
+    "source": "Hacker News — Best",
+    "title": "Time to DeClaude",
+    "link": "https://de-claude.net/",
+    "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1369 # Comments: 299",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633602+00:00"
+   },
+   {
+    "id": "b558230ee69f0fbb",
+    "date": "2026-12-28",
+    "published": "2026-12-28T20:16:25+00:00",
+    "source": "Hacker News — Best",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 671 # Comments: 328",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633605+00:00"
+   },
+   {
+    "id": "e2333778a8808a27",
+    "date": "2026-12-28",
+    "published": "2026-12-28T19:51:59+00:00",
+    "source": "Hacker News — Best",
+    "title": "The Mind of a DeepSeek Engineer",
+    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 341 # Comments: 194",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633608+00:00"
+   },
+   {
+    "id": "4c5082050828f38b",
+    "date": "2026-12-28",
+    "published": "2026-12-28T19:39:32+00:00",
+    "source": "Hacker News — Best",
+    "title": "What will enter the public domain in 2027?",
+    "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 336 # Comments: 107",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-29T04:38:40.633611+00:00"
+   },
+   {
+    "id": "919cf138cf122381",
+    "date": "2026-12-28",
+    "published": "2026-12-28T17:00:54+00:00",
+    "source": "Hacker News — Best",
+    "title": "Major breach of Ansible's official registry",
+    "link": "https://lava.security/blog/ansible-galaxy-compromise",
+    "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 300 # Comments: 69",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260787+00:00"
+   },
+   {
+    "id": "3fc564507c07048e",
+    "date": "2026-12-28",
+    "published": "2026-12-28T16:52:49+00:00",
+    "source": "Hacker News — Best",
+    "title": "Claymation with Three.js",
+    "link": "https://github.com/fournarin/claymation",
+    "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 436 # Comments: 81",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260799+00:00"
+   },
+   {
+    "id": "4489be778a72fadf",
+    "date": "2026-12-28",
+    "published": "2026-12-28T16:00:00+00:00",
+    "source": "Google — The Keyword (AI)",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.929386+00:00"
+   },
+   {
+    "id": "10d1112b02bc0e6b",
+    "date": "2026-12-28",
+    "published": "2026-12-28T15:43:25+00:00",
+    "source": "Hacker News — Best",
+    "title": "Magic the Gathering and D&D staff have unionized",
+    "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+    "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 259 # Comments: 104",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260802+00:00"
+   },
+   {
+    "id": "a0ae909045158d93",
+    "date": "2026-12-28",
+    "published": "2026-12-28T15:00:00+00:00",
+    "source": "Latent Space (AINews)",
+    "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "link": "https://latent.space/p/ai-media-2026/",
+    "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "dashboard"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:43.560711+00:00"
+   },
+   {
+    "id": "b3a5f02cf741d6d1",
+    "date": "2026-12-28",
+    "published": "2026-12-28T13:41:43+00:00",
+    "source": "Hacker News — Best",
+    "title": "OpenSSH 10.7",
+    "link": "https://www.openssh.org/releasenotes.html",
+    "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 445 # Comments: 114",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260805+00:00"
+   },
+   {
+    "id": "fc4b1a397af4aafa",
+    "date": "2026-12-28",
+    "published": "2026-12-28T12:39:41+00:00",
+    "source": "Hacker News — Best",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "link": "https://somebodygpt.com/",
+    "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 359 # Comments: 166",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260808+00:00"
+   },
+   {
+    "id": "b5ded3646b579c03",
+    "date": "2026-12-28",
+    "published": "2026-12-28T12:36:17+00:00",
+    "source": "Hacker News — Best",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1528 # Comments: 472",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260810+00:00"
+   },
+   {
+    "id": "92a15eaca05aa0cc",
+    "date": "2026-12-28",
+    "published": "2026-12-28T11:09:37+00:00",
+    "source": "Hacker News — Best",
+    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 361 # Comments: 112",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260812+00:00"
+   },
+   {
+    "id": "8a0745947c602665",
+    "date": "2026-12-28",
+    "published": "2026-12-28T11:00:00+00:00",
+    "source": "The a16z Show (podcast)",
+    "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+    "link": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+    "summary": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the markets at the time. The conversation also turns to Star Wars, with Mello",
+    "topics": [
+     "ai",
+     "growth"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:52.019312+00:00"
+   },
+   {
+    "id": "8c631c8e7bd1b6e4",
+    "date": "2026-12-28",
+    "published": "2026-12-28T10:49:57+00:00",
+    "source": "Hacker News — Best",
+    "title": "I Give Up on Games",
+    "link": "https://ivysly.com/blog/i-give-up-on-games",
+    "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 434 # Comments: 413",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260815+00:00"
+   },
+   {
+    "id": "00b3e1b238e36753",
+    "date": "2026-12-28",
+    "published": "2026-12-28T09:09:05+00:00",
+    "source": "Hacker News — Best",
+    "title": "U.S. has launched military strike on Cuba",
+    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 883 # Comments: 37",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260817+00:00"
+   },
+   {
+    "id": "174b930821be25d1",
+    "date": "2026-12-28",
+    "published": "2026-12-28T07:39:31+00:00",
+    "source": "Hacker News — Best",
+    "title": "US launches airstrikes on Cuba",
+    "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 679 # Comments: 1681",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260820+00:00"
+   },
+   {
+    "id": "d026d5f2b16fe363",
+    "date": "2026-12-28",
+    "published": "2026-12-28T07:38:47+00:00",
+    "source": "Hacker News — Best",
+    "title": "I'm Exhausted",
+    "link": "https://news.ycombinator.com/item?id=51083345",
+    "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "retention"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260822+00:00"
+   },
+   {
+    "id": "5a36439b636153a4",
+    "date": "2026-12-28",
+    "published": "2026-12-28T02:59:06+00:00",
+    "source": "Hacker News — Best",
+    "title": "Writing Leads to Thinking",
+    "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 777 # Comments: 185",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260825+00:00"
+   },
+   {
+    "id": "522784e822cb5075",
+    "date": "2026-12-28",
+    "published": "2026-12-28T02:37:09+00:00",
+    "source": "Hacker News — Best",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "link": "https://news.ycombinator.com/item?id=51080871",
+    "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 331 ",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260827+00:00"
+   },
+   {
+    "id": "5837efec41d73713",
+    "date": "2026-12-28",
+    "published": "2026-12-28T02:32:15+00:00",
+    "source": "Hacker News — Best",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2621 # Comments: 707",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260831+00:00"
+   },
+   {
+    "id": "612274d9094c240e",
+    "date": "2026-12-28",
+    "published": "2026-12-28T00:56:44+00:00",
+    "source": "Hacker News — Best",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "link": "https://axxzywastaken.github.io/aurora-feed/",
+    "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 733 # Comments: 357",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260832+00:00"
+   },
+   {
+    "id": "594b78570a58d7f8",
+    "date": "2026-12-27",
+    "published": "2026-12-27T23:05:55+00:00",
+    "source": "Hacker News — Best",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 574 # Comments: 413",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T21:29:41.260834+00:00"
+   },
+   {
+    "id": "c17a49148f65acef",
+    "date": "2026-12-27",
+    "published": "2026-12-27T18:46:34+00:00",
+    "source": "Hacker News — Best",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 294 # Comments: 105",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481949+00:00"
+   },
+   {
+    "id": "fe36ca785f5ba5a0",
+    "date": "2026-12-27",
+    "published": "2026-12-27T16:51:00+00:00",
+    "source": "Hacker News — Best",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "link": "http://chunkofcoal.com/posts/gpu-json/",
+    "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 470 # Comments: 89",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481961+00:00"
+   },
+   {
+    "id": "9715a9f88bb04589",
+    "date": "2026-12-27",
+    "published": "2026-12-27T15:05:27+00:00",
+    "source": "Hacker News — Best",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 224 # Comments: 106",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481963+00:00"
+   },
+   {
+    "id": "df8609354b3315e7",
+    "date": "2026-12-27",
+    "published": "2026-12-27T15:02:38+00:00",
+    "source": "Hacker News — Best",
+    "title": "Pulling up the ladder, locking down the future",
+    "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1093 # Comments: 496",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481965+00:00"
+   },
+   {
+    "id": "3c93c85dd4f9a1ff",
+    "date": "2026-12-27",
+    "published": "2026-12-27T13:45:12+00:00",
+    "source": "Hacker News — Best",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "link": "https://tinyapps.org/",
+    "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 338 # Comments: 67",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481966+00:00"
+   },
+   {
+    "id": "2439b5d51133b302",
+    "date": "2026-12-27",
+    "published": "2026-12-27T13:29:24+00:00",
+    "source": "Hacker News — Best",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 356 # Comments: 287",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481967+00:00"
+   },
+   {
+    "id": "9d0eca2e244b6cab",
+    "date": "2026-12-27",
+    "published": "2026-12-27T12:48:39+00:00",
+    "source": "Hacker News — Best",
+    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "link": "https://news.ycombinator.com/item?id=51073273",
+    "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an e",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481968+00:00"
+   },
+   {
+    "id": "f3df2abbd9888490",
+    "date": "2026-12-27",
+    "published": "2026-12-27T12:25:25+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Publishing Git repos with a static site generator",
+    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. ",
+    "topics": [
+     "ai"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:54.947379+00:00"
+   },
+   {
+    "id": "c131aa7ec72dd660",
+    "date": "2026-12-27",
+    "published": "2026-12-27T11:54:04+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Endings and Beginnings",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:54.947386+00:00"
+   },
+   {
+    "id": "9544241178bea17a",
+    "date": "2026-12-27",
+    "published": "2026-12-27T11:10:56+00:00",
+    "source": "Hacker News — Best",
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "link": "https://eprint.iacr.org/2026/3595",
+    "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 356 # Comments: 120",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:55.983460+00:00"
+   },
+   {
+    "id": "eb0e15b1f0669031",
+    "date": "2026-12-27",
+    "published": "2026-12-27T10:48:46+00:00",
+    "source": "Hacker News — Best",
+    "title": "He was one of the world’s most wanted men, so he bought a west African country",
+    "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 310 # Comments: 164",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-28T02:51:21.481969+00:00"
+   },
+   {
+    "id": "dce70eec8a1d44d5",
+    "date": "2026-12-27",
+    "published": "2026-12-27T10:13:54+00:00",
+    "source": "Hacker News — Best",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 284 # Comments: 122",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [
+     "ux"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:55.983466+00:00"
+   },
+   {
+    "id": "1f42131e05e11d36",
+    "date": "2026-12-27",
+    "published": "2026-12-27T10:05:56+00:00",
+    "source": "Simon Willison's Weblog",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: th",
+    "topics": [
+     "ai"
+    ],
+    "tags": [
+     "ai-product"
+    ],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:54.947389+00:00"
+   },
+   {
+    "id": "d796101a652659e8",
+    "date": "2026-12-27",
+    "published": "2026-12-27T09:16:39+00:00",
+    "source": "Hacker News — Best",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 344 # Comments: 203",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:55.983469+00:00"
+   },
+   {
+    "id": "60c25ed879a48b9f",
+    "date": "2026-12-27",
+    "published": "2026-12-27T06:48:48+00:00",
+    "source": "Hacker News — Best",
+    "title": "Dav1d 1.6.0 Concorde",
+    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 223 # Comments: 45",
+    "topics": [
+     "ai",
+     "product"
+    ],
+    "tags": [],
+    "lang": "en",
+    "first_seen": "2026-12-27T17:22:55.983470+00:00"
+   }
+  ],
   "dataviz": [
    {
     "id": "46dcd29fae3dad88",
@@ -686,1379 +2703,6 @@
     "first_seen": "2026-12-22T17:58:21.123582+00:00"
    }
   ],
-  "china": [
-   {
-    "id": "253417a7e7d7eb77",
-    "date": "2026-12-28",
-    "published": "2026-12-28T18:36:52+00:00",
-    "source": "InfoQ 中文",
-    "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
-    "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444592+00:00"
-   },
-   {
-    "id": "f3a0a74b05c04c7b",
-    "date": "2026-12-28",
-    "published": "2026-12-28T17:26:04+00:00",
-    "source": "InfoQ 中文",
-    "title": "2026企业级Agent实战案例精选",
-    "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444605+00:00"
-   },
-   {
-    "id": "ab6e5e2a81fdf670",
-    "date": "2026-12-28",
-    "published": "2026-12-28T15:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
-    "link": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444607+00:00"
-   },
-   {
-    "id": "27556a778211ff58",
-    "date": "2026-12-28",
-    "published": "2026-12-28T14:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "AI 时代技术团队独有的人类优势",
-    "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444609+00:00"
-   },
-   {
-    "id": "3efccbddf45996e8",
-    "date": "2026-12-28",
-    "published": "2026-12-28T13:18:56+00:00",
-    "source": "36氪",
-    "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
-    "link": "https://36kr.com/p/4131904196486665?f=rss",
-    "summary": "作者｜黄楠 编辑｜袁斯来 近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。 多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。 库卡中国工业自动化总经理高云对此解释，汽车等标准化赛道自动化成熟度高，但多品种小批量场景完全不同，“每个工件都要人拿着示教器编程，效率低，自动化投入的经济效益算不过来。”",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954341+00:00"
-   },
-   {
-    "id": "32cfc7e43b664b1c",
-    "date": "2026-12-28",
-    "published": "2026-12-28T13:03:42+00:00",
-    "source": "36氪",
-    "title": "海辰储能助力千安时级长时储能构网型储能项目成功并网",
-    "link": "https://36kr.com/newsflashes/4131897711355395?f=rss",
-    "summary": "36氪获悉，近日，由海辰储能提供储能系统一体化解决方案的阿日善300MW/1200MWh独立储能电站顺利实现全面并网。项目重点搭配了搭载海辰储能∞Cell 1175Ah的∞Power 6.25MWh 4小时长时储能系统，全站采用100%构网型设计。作为全球首款量产的千安时级长时储能大电芯，1175Ah是海辰储能面向4小时长时储能场景专用设计的创新产品，此次项目并网进一步拓展了其在GWh级大型构网型储能场景中的规模化应用。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954357+00:00"
-   },
-   {
-    "id": "e79b0419d31f5652",
-    "date": "2026-12-28",
-    "published": "2026-12-28T13:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
-    "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444611+00:00"
-   },
-   {
-    "id": "ce7b5268f6e990cf",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:57:06+00:00",
-    "source": "36氪",
-    "title": "热门中概股美股盘前集体走弱，哔哩哔哩跌超6%",
-    "link": "https://36kr.com/newsflashes/4131891228976644?f=rss",
-    "summary": "36氪获悉，热门中概股美股盘前集体走弱，截至发稿，哔哩哔哩跌超6%，小鹏集团、蔚来跌超4%，百度、理想汽车跌超3%，阿里巴巴跌超2%，拼多多、网易跌超1%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954358+00:00"
-   },
-   {
-    "id": "0b6b33d3239ff124",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:51:56+00:00",
-    "source": "36氪",
-    "title": "美股大型科技股盘前普跌，闪迪跌超4%",
-    "link": "https://36kr.com/newsflashes/4131886146397697?f=rss",
-    "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，闪迪、SK海力士跌超4%，美光科技跌超3%，英伟达跌超2%，Meta、谷歌、特斯拉跌超1%，亚马逊跌0.92%，微软跌0.79%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954360+00:00"
-   },
-   {
-    "id": "8e3bebe4bc97b936",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:51:40+00:00",
-    "source": "36氪",
-    "title": "科氪 | 同档最耐摔的手机，OPPO 正式发布新一代耐用传奇 A7 Ultra",
-    "link": "https://36kr.com/p/4131885737567744?f=rss",
-    "summary": "2026 年 12 月 24 日，中国 · 深圳 —— OPPO A 系列再添一员，全新一代「耐用传奇」OPPO A7 Ultra 正式发布。作为A系列史上最强一代，A7 Ultra 升级为全新超抗摔天穹架构，搭配超抗摔晶钻玻璃、超抗摔晶纤背板，实现正反都抗摔，并在万米高空投落挑战中创造新的吉尼斯世界纪录™。续航方面，搭载 OPPO 史上最大的 12000mAh 七年长寿大电池，以 95% 以上得电率把标称容量变成真正用得上的电量；设计方面通过 3D 浮光工艺，呈现出 Ultra 级精致设计的 3D 雪花纹样；配合 OPPO 最潮影像玩法，为用户带来耐用、好用更好看的新一代耐用传奇。 官方图片",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954349+00:00"
-   },
-   {
-    "id": "c8e3455006c0bc06",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:49:20+00:00",
-    "source": "36氪",
-    "title": "华统股份：控股股东拟增持9000万元至1.8亿元",
-    "link": "https://36kr.com/newsflashes/4131883587577352?f=rss",
-    "summary": "36氪获悉，华统股份公告，公司控股股东华统集团计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于9000万元且不超过1.8亿元。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954361+00:00"
-   },
-   {
-    "id": "7cdb71120caa640b",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:47:47+00:00",
-    "source": "36氪",
-    "title": "直真科技：公司算力服务重点面向大模型厂商、互联网厂商及电信运营商等客户进行拓展",
-    "link": "https://36kr.com/newsflashes/4131870626670339?f=rss",
-    "summary": "36氪获悉，直真科技发布投资者关系活动记录表，在客户结构方面，公司算力服务重点面向大模型厂商、互联网厂商及电信运营商等客户进行拓展，并围绕上述客户群体持续深化服务。在发展路径方面，公司目前坚持以内生式发展为主，聚焦自身具备优势的业务方向，暂无并购计划。如未来涉及并购重组等重大事项，公司将按照相关规定及时履行信息披露义务。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ai-product",
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954362+00:00"
-   },
-   {
-    "id": "a2a922b06850551f",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:39:03+00:00",
-    "source": "36氪",
-    "title": "光线传媒：董事兼高管侯俊因个人原因离任",
-    "link": "https://36kr.com/newsflashes/4131864751842818?f=rss",
-    "summary": "36氪获悉，光线传媒公告，公司近日收到侯俊提交的书面辞职报告，其因个人原因辞去公司董事、董事会秘书、投资总经理职务，辞职后不再担任公司及控股子公司任何职务，辞职自送达公司及董事会之日起生效。侯俊原定任期至第六届董事会任期届满之日止，其辞职不会导致公司董事会人数低于法定最低人数，不会影响公司董事会正常运作。在未正式聘任新的董事会秘书期间，暂由公司董事长兼总经理王长田代行董事会秘书职责，公司将尽快完成相关补选事宜。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954363+00:00"
-   },
-   {
-    "id": "08356100f3b7a65e",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:35:07+00:00",
-    "source": "36氪",
-    "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
-    "link": "https://36kr.com/newsflashes/4131863767934721?f=rss",
-    "summary": "36氪获悉，秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。公司的机床产品及零部件产品在机器人领域的应用场景与已披露的《2026年半年度报告》相比，未发生重大变化。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954365+00:00"
-   },
-   {
-    "id": "ffbdd64dba959903",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:32:42+00:00",
-    "source": "36氪",
-    "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-    "link": "https://36kr.com/newsflashes/4131858481096201?f=rss",
-    "summary": "36氪获悉，*ST英飞公告，公司为执行重整计划转增的13.19亿股股票已全部转增完毕，总股本由11.99亿股增至25.17亿股。鉴于股权登记日（12月28日）股票停牌，收盘价按前一交易日（12月25日）4.94元/股计算，高于转增平均价2.87元/股，12月29日开盘参考价调整为3.85元/股。公司股票将于12月29日开市起复牌。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954366+00:00"
-   },
-   {
-    "id": "b514b562054b5443",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:28:50+00:00",
-    "source": "36氪",
-    "title": "ST如意澄清：截至目前，如意科技破产事项尚未确定重整投资人",
-    "link": "https://36kr.com/newsflashes/4131856485836294?f=rss",
-    "summary": "36氪获悉，ST如意公告，公司关注到网络平台出现关于控股股东及实际控制人变更、国资接盘等传闻。近期，债权人伊藤忠商以如意科技经人民法院强制执行无法清偿到期债务且明显缺乏清偿能力为由，向济宁高新区法院申请对如意科技进行破产清算；债权人济宁高新区开发建设投资有限责任公司以如意科技无法清偿到期债务，向济宁高新区法院申请对如意科技进行重整。截至本公告披露日，如意科技尚未收到法院破产清算及重整的相关裁定文件，本次申请尚在审查阶段，法院最终裁决如何均存在不确定性。目前，国有企业济宁高新区开发建设投资有限责任公司仅以债权人身份向法院申请如意科技重整。截至目前，如意科技破产事项尚未确定重整投资人。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954367+00:00"
-   },
-   {
-    "id": "8a5affd46d0a2a42",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:23:02+00:00",
-    "source": "36氪",
-    "title": "绿地控股：第三大股东上海城投12月24日～12月28日耗资2388万元增持2800万股，增持计划实施完毕",
-    "link": "https://36kr.com/newsflashes/4131857727678213?f=rss",
-    "summary": "36氪获悉，绿地控股公告，公司第三大股东上海城投（集团）有限公司增持计划已实施完毕。2026年12月24日～2026年12月28日，上海城投通过集中竞价交易方式累计增持公司股份2800万股，占公司总股本的0.20%，累计增持金额2387.5万元，已超增持计划下限。本次增持完成后，上海城投持股比例由20.55%增至20.75%。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954369+00:00"
-   },
-   {
-    "id": "df44ca4d30861f28",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:21:19+00:00",
-    "source": "人人都是产品经理",
-    "title": "HDD·上海站HarmonyOS创新论坛｜从AI Coding到AI辅助故障定位，助力应用高效上架与质量提升",
-    "link": "https://www.woshipm.com/share/6518579.html",
-    "summary": "2026 年 12 月 26 日，人人都是产品经理主办的 HDD·上海站 HarmonyOS 创新论坛（AI 开发工具专场）在上海举行。三场主题分享从 HarmonyOS AI Coding、AI 辅助故障定位，讲到扫描全能王的多端协同实践，把开发提效落到应用高效上架与质量提升的具体做法上。 HDD·上海站 HarmonyOS 创新论坛（AI 开发工具专场）现场，参会者聆听主题分享 从郁林烽（林特）老师分享的 AI 编码工具链，到毕鸣一老师分享的故障定位与上架质量，再到林铭鸿老师用一份五页合同串起的多端验收场景，三场分享逐步从开发提效走向用户真实体验；大屏幕上的代码、测试报告和应用界面，也让工",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851680+00:00"
-   },
-   {
-    "id": "cc137b6318e66808",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:18:46+00:00",
-    "source": "36氪",
-    "title": "金价暴跌重创印度黄金贷市场",
-    "link": "https://36kr.com/newsflashes/4131838888126213?f=rss",
-    "summary": "今年以来，金价剧烈波动，迫使数百万借款人不得不追加保证金，重创了印度规模达1000亿美元的黄金抵押贷款市场。英国《金融时报》28日报道称，这引发了一些贷款机构对印度消费者债务负担日益加重的担忧。金价较今年1月的历史高位下跌逾三分之一，抵押品价值随之缩水，迫使借款人追加资金或偿还部分贷款。 上述报道提到，以黄金为抵押的贷款已成为印度信贷增长的最大引擎。印度储备银行数据显示，10月银行发放的黄金抵押贷款同比增长73%，达到5.85万亿卢比（约合人民币4186.14亿元）；非银行放贷机构发放的此类贷款增长59.5%，达到3.85万亿卢比（约合人民币2754.83亿元）。（中新经纬）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954370+00:00"
-   },
-   {
-    "id": "7f85c45fb1fbbb67",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:17:10+00:00",
-    "source": "36氪",
-    "title": "《汽车行业“十五五”技术标准体系建设方案》发布",
-    "link": "https://36kr.com/newsflashes/4131851965621762?f=rss",
-    "summary": "近日，工信部组织全国汽车标准化技术委员会编制印发《汽车行业“十五五”技术标准体系建设方案》（以下简称《建设方案》），系统部署“十五五”时期汽车标准化重点任务，为未来一段时期内汽车标准化工作开展提供总体参考与行动指南。《建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系，“十五五”期间计划制修订标准项目超1000项，完成不少于100项强制性国家标准制修订，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上；构建涵盖通用基础、产品与应用、管理、技术与服务四大板",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954371+00:00"
-   },
-   {
-    "id": "ba2f53afdde03446",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:13:12+00:00",
-    "source": "36氪",
-    "title": "2025年中国版权产业增加值占GDP的7.48%",
-    "link": "https://36kr.com/newsflashes/4131837477447175?f=rss",
-    "summary": "从国家版权局获悉，2025年，中国版权产业的行业增加值为10.49万亿元人民币，同比增长4.22%；占GDP的比重为7.48%，比上年提高0.02个百分点。其中，核心版权产业的行业增加值为6.65万亿元人民币，同比增长4.53%，占GDP的比重为4.75%。版权产业在国民经济中的地位稳步提升。（新华社）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954373+00:00"
-   },
-   {
-    "id": "764606e9c92746b7",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:09:43+00:00",
-    "source": "36氪",
-    "title": "ST华谊：股价再低于1元，存在终止上市风险",
-    "link": "https://36kr.com/newsflashes/4131835874878982?f=rss",
-    "summary": "36氪获悉，ST华谊公告，2026年12月28日公司股票收盘价为0.97元/股，再次出现收盘价低于1元的情形，若连续二十个交易日收盘价均低于1元，公司股票将被终止上市。此外，公司及全资子公司华谊电影目前处于预重整阶段，后续是否进入重整程序存在重大不确定性；若重整失败，公司存在被宣告破产及股票终止上市的风险，华谊电影若重整失败，公司可能失去对其控制权。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954374+00:00"
-   },
-   {
-    "id": "5ed5fafe3cbc7e42",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:05:32+00:00",
-    "source": "36氪",
-    "title": "行云科技：拟2亿元-3亿元回购公司股份",
-    "link": "https://36kr.com/newsflashes/4131834731898374?f=rss",
-    "summary": "36氪获悉，行云科技公告，公司拟以集中竞价交易方式回购公司A股股份，回购资金总额不低于2亿元且不超过3亿元，回购价格不超过31.89元/股，预计可回购约627.16万股至940.73万股，约占公司当前总股本的0.68%至1.01%。回购股份用于维护公司价值及股东权益，回购期限为自董事会审议通过之日起三个月内，资金来源为自有资金及/或自筹资金。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954375+00:00"
-   },
-   {
-    "id": "e84d4a313990121d",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:00:00+00:00",
-    "source": "InfoQ 中文",
-    "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-    "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444612+00:00"
-   },
-   {
-    "id": "3073c9c22a6f5669",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:59:16+00:00",
-    "source": "36氪",
-    "title": "*ST柳化：拟现金收购东城燃气51%股权",
-    "link": "https://36kr.com/newsflashes/4131822651778565?f=rss",
-    "summary": "36氪获悉，*ST柳化公告，公司拟以支付现金方式向柳州产投元成实业投资集团有限公司购买其持有的柳州东城燃气发展有限公司51%股权。本次交易构成关联交易，不构成重组上市。本次交易以支付现金的方式支付全部交易对价，资金来源为自有资金或自筹资金。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954377+00:00"
-   },
-   {
-    "id": "2dc47f7b6144aa15",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:55:35+00:00",
-    "source": "36氪",
-    "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
-    "link": "https://36kr.com/newsflashes/4131830754764544?f=rss",
-    "summary": "36氪获悉，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模化实践。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954378+00:00"
-   },
-   {
-    "id": "c23786b951d6619e",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:55:27+00:00",
-    "source": "36氪",
-    "title": "亨通光电：调整定增募集资金总额上限调减至60.52亿元",
-    "link": "https://36kr.com/newsflashes/4131820878276353?f=rss",
-    "summary": "36氪获悉，亨通光电公告，公司对2026年向特定对象发行A股股票方案进行调整。因回购注销部分限制性股票致总股本减少，发行股票数量上限由不超过739,917,677股调减至不超过739,893,287股。同时，公司将“亨通智能制造产业基地项目”调出本次发行方案，相应调减原拟使用募集资金3.85亿元；结合财务性投资3,500万元扣除，补充流动资金金额由19.9亿元调减至17.91亿元。本次发行募集资金总额上限由66.36亿元调减至60.52亿元，调减5.84亿元。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954379+00:00"
-   },
-   {
-    "id": "ac0e0bfefa31d8aa",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:50:33+00:00",
-    "source": "爱范儿",
-    "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-    "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-    "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:45.209500+00:00"
-   },
-   {
-    "id": "b230a9d99f51e287",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:50:23+00:00",
-    "source": "36氪",
-    "title": "缝纫机成交额暴增2500%",
-    "link": "https://36kr.com/newsflashes/4131815884875272?f=rss",
-    "summary": "最近，“缝纫”这门老手艺火了。在上海，越来越多的缝纫体验店把手作、教学、零售等功能融合在一起，人们在这里学做衣服、动手缝制，解压放松的同时，也带火了体验消费。记者在一家主打制作娃衣的缝纫体验店看到，娃娃所穿的裙子和外套都是学员亲手缝制的。有数据显示，2026年中国情绪经济市场规模预计将超过3.1万亿元，同比增长16.5%。在某购物平台，2026年上半年，带有“手搓”标签的商品成交额同比增长超100%。其中，缝纫机的成交额同比增长超25倍。 （央视财经）",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ux",
-     "growth"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954381+00:00"
-   },
-   {
-    "id": "fe3c4eeec697b412",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:45:46+00:00",
-    "source": "36氪",
-    "title": "欧菲光：全资子公司欧菲光学拟增资扩股引入外部投资者，公司放弃优先认缴出资权",
-    "link": "https://36kr.com/newsflashes/4131815321789953?f=rss",
-    "summary": "36氪获悉，欧菲光公告，公司第六届董事会第二十九次（临时）会议审议通过《关于全资子公司增资扩股暨公司放弃优先认缴出资权的议案》。全资子公司江西欧菲光学有限公司拟通过增资扩股方式引入外部投资者，深圳市旻川科技有限公司以现金方式增资2亿元认购新增注册资本1.11亿元，占增资完成后欧菲光学股权比例的10%，增资价款剩余部分计入资本公积。公司及深圳欧菲创新科技有限公司放弃本次增资的优先认缴出资权。本议案无需提交股东会审议。",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "finance-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954382+00:00"
-   },
-   {
-    "id": "3b3217863f57443c",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:15:36+00:00",
-    "source": "InfoQ 中文",
-    "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-    "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444614+00:00"
-   },
-   {
-    "id": "20dcd46340a26a80",
-    "date": "2026-12-28",
-    "published": "2026-12-28T10:55:58+00:00",
-    "source": "人人都是产品经理",
-    "title": "AI 编程时代的降熵方法与工程实践",
-    "link": "https://www.woshipm.com/ai/6518557.html",
-    "summary": "人类既审不动 AI 写的海量代码，也管不住 AI 维护的庞大文档。 随 着 AI 编码工具进入日常研发，软件工程的瓶颈正在发生转移。 代码生成速度大幅 提升之后，团队普遍面临一个新的结构性问题：人类既审不动 AI 写的海量代码，也管不住 AI 维护的庞大文档。 本文从《人月神话》的复杂度理论与信息论的「降熵」视角出发，分析为什么「全量人工审码」与「文档驱动开发（SDD）」在长期演进的项目中都会失效，并提出一套替代方案——架构驱动开发（ADD，Architecture-Driven Development）；接着探讨 AI 研发中「人与 AI 对齐、AI 与 AI 对齐」的核心难题以及为什么共同",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851689+00:00"
-   },
-   {
-    "id": "79d671ae62469eed",
-    "date": "2026-12-28",
-    "published": "2026-12-28T10:50:43+00:00",
-    "source": "InfoQ 中文",
-    "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
-    "link": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.444616+00:00"
-   },
-   {
-    "id": "735feedf391caa40",
-    "date": "2026-12-28",
-    "published": "2026-12-28T10:45:38+00:00",
-    "source": "InfoQ 中文",
-    "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
-    "link": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article",
-    "summary": "点击查看原文>",
-    "topics": [
-     "china",
-     "ai",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T02:51:21.112917+00:00"
-   },
-   {
-    "id": "beb87a2105895f35",
-    "date": "2026-12-28",
-    "published": "2026-12-28T10:03:12+00:00",
-    "source": "少数派",
-    "title": "派评 | 近期值得关注的 App",
-    "link": "https://sspai.com/post/121804",
-    "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.017668+00:00"
-   },
-   {
-    "id": "f77b65e345804140",
-    "date": "2026-12-28",
-    "published": "2026-12-28T09:02:36+00:00",
-    "source": "人人都是产品经理",
-    "title": "营销没有新故事",
-    "link": "https://www.woshipm.com/share/6518412.html",
-    "summary": "2026年12月24日，拉面说清空了天猫旗舰店，店内已无商品可买。又一个新消费网红品牌折戟，让人想起《安娜·卡列尼娜》那句开头：幸福的家庭都是相似的。回看这些品牌，成功和失败的配方几乎一模一样。 2026年12月24日，也就是4天前，拉面说清空了天猫旗舰店，店内已无商品可买。又一个曾经盛极一时最终走向折戟沉沙的新消费网红品牌。不由得让人想起2026年5月破产的自嗨锅，2026年2月破产的肉班长。 列夫·托尔斯泰在《安娜·卡列尼娜》开篇写过一句经典开头：幸福的家庭都是相似的，不幸的家庭各有各的不幸。而回看上述品牌走过的路，你会发现他们成功和失败的配方都一模一样。 过去十年，业内有个热门概念叫做“",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851691+00:00"
-   },
-   {
-    "id": "b2dbf6f17f045d67",
-    "date": "2026-12-28",
-    "published": "2026-12-28T08:56:51+00:00",
-    "source": "人人都是产品经理",
-    "title": "AI逆向万物？有人从零复刻了微信客户端！而且真能连上腾讯服务器",
-    "link": "https://www.woshipm.com/ai/6518426.html",
-    "summary": "在不到11个月的时间里，开发者Nick Yu以几乎单人加AI辅助的方式，用纯Rust从零复刻了微信的完整原生协议栈，完成约75万行代码。他的GitHub账号注册至今已有11年，是开源社区的老手。 2026年12月底，GitHub上一个名为agent-wechat的开源项目迅速冲上Trending榜单。 一名叫Nick Yu的开发者在不到11个月的时间里，以几乎单人加AI辅助的方式，用纯Rust语言从零复刻了微信的完整原生协议栈，完成了约75万行代码的开发。 要知道，这可不是界面模仿，也不是只能离线的单机，而是一个能直连微信服务器、真实收发消息、支持音视频通话的独立客户端，目前已经有Window",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851693+00:00"
-   },
-   {
-    "id": "0a6aabce23fdc520",
-    "date": "2026-12-28",
-    "published": "2026-12-28T08:56:08+00:00",
-    "source": "人人都是产品经理",
-    "title": "逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。",
-    "link": "https://www.woshipm.com/ai/6518424.html",
-    "summary": "起手就是开发速度提升100倍，不破坏任何功能的前提下删除一半代码库……看懂xQc和土豆姐后，作者把「许愿式编程」升到2.0：在任何形容词后面加个*100，然后让模型自由发挥。 我本来自认为我已经精通GrokBot的大佬土豆姐的许愿式编程了， 起手就是开发速度提升100倍，不破坏任何功能前提下删除一半代码库等等，最简单的方式就是在任何形容词后面加一个*100的这个固定短语，然后就让模型自由发挥想象力吧。 但是，提示语岂是如此不便之物？ 许愿式编程的集大成者xQc让我大彻大悟，决定开源一个名为狮子大开口的提示语，把许愿式编程用到每一次跟Agent的对话里，同时还能减少许愿式编程带来的二次返工！ 先",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851695+00:00"
-   },
-   {
-    "id": "84e03105d13db775",
-    "date": "2026-12-28",
-    "published": "2026-12-28T08:53:29+00:00",
-    "source": "36氪",
-    "title": "字节番茄系版图再扩大，海内外短剧业务完成整合",
-    "link": "https://36kr.com/p/4131651264226823?f=rss",
-    "summary": "作者 | 兰杰 编辑 | 乔芊 36氪获悉，近日TikTok旗下短剧业务已经整合进“番茄系”（包含番茄小说、红果短剧等在内的业务），与红果短剧等并列，原TikTok短剧业务负责人陈是向张超汇报。被整合的产品主要是短剧App PineDrama、站内小程序TikTok Mini Dramas等。 据接近红果人士称，TikTok的短剧业务团队已经在和他们一起开周会，调整还在进行中，没有完全落地。 此次整合的主要目的是“集中力量吃掉海外（短剧）市场”。据另一位知情人士称，“高层对（海外）短剧这个赛道预期是非常高的”，预计这一业务可以实现与TikTok量级相当的DAU（日活跃用户数）。 12月8日，字",
-    "topics": [
-     "china",
-     "product",
-     "ai"
-    ],
-    "tags": [
-     "retention"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:43.954351+00:00"
-   },
-   {
-    "id": "0b69ef759b992669",
-    "date": "2026-12-28",
-    "published": "2026-12-28T08:52:23+00:00",
-    "source": "人人都是产品经理",
-    "title": "外行不懂专业术语怎么指挥AI？我写了个行话清单Skill。",
-    "link": "https://www.woshipm.com/ai/6518471.html",
-    "summary": "与 AI 沟通时，你是否常因说不出专业术语而反复烧 token？jargon-map 这个 Skill 能快速生成领域行话清单，包含动态图解和可直接复制的用法句，让你临时抱佛脚也能精准表达。本文详解其功能、安装与使用场景，助你跨越专业门槛。 前两天整理了土豆姐（Lauren Tan，@poteto）使用 AI Agent 的六条核心原则。她给 xQc 传授经验的时候有一点我觉得很有道理，那就是她说， “你只能要到你说得出的东西。” 我们平常用 AI 做不熟悉领域的项目，大概会很能体会到这一点。 很多东西我们脑子里面有画面，知道想要什么，但是嘴上却形容不出来。 因为我们对一些领域的行话、专业术语",
-    "topics": [
-     "china",
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "zh",
-    "first_seen": "2026-12-28T21:29:44.851696+00:00"
-   }
-  ],
-  "ai": [
-   {
-    "id": "919cf138cf122381",
-    "date": "2026-12-28",
-    "published": "2026-12-28T17:00:54+00:00",
-    "source": "Hacker News — Best",
-    "title": "Major breach of Ansible's official registry",
-    "link": "https://lava.security/blog/ansible-galaxy-compromise",
-    "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 300 # Comments: 69",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260787+00:00"
-   },
-   {
-    "id": "3fc564507c07048e",
-    "date": "2026-12-28",
-    "published": "2026-12-28T16:52:49+00:00",
-    "source": "Hacker News — Best",
-    "title": "Claymation with Three.js",
-    "link": "https://github.com/fournarin/claymation",
-    "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 436 # Comments: 81",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260799+00:00"
-   },
-   {
-    "id": "4489be778a72fadf",
-    "date": "2026-12-28",
-    "published": "2026-12-28T16:00:00+00:00",
-    "source": "Google — The Keyword (AI)",
-    "title": "6 ways to stick to your 2027 resolutions with Search",
-    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.929386+00:00"
-   },
-   {
-    "id": "10d1112b02bc0e6b",
-    "date": "2026-12-28",
-    "published": "2026-12-28T15:43:25+00:00",
-    "source": "Hacker News — Best",
-    "title": "Magic the Gathering and D&D staff have unionized",
-    "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-    "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 259 # Comments: 104",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260802+00:00"
-   },
-   {
-    "id": "a0ae909045158d93",
-    "date": "2026-12-28",
-    "published": "2026-12-28T15:00:00+00:00",
-    "source": "Latent Space (AINews)",
-    "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-    "link": "https://latent.space/p/ai-media-2026/",
-    "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-    "topics": [
-     "ai"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:43.560711+00:00"
-   },
-   {
-    "id": "b3a5f02cf741d6d1",
-    "date": "2026-12-28",
-    "published": "2026-12-28T13:41:43+00:00",
-    "source": "Hacker News — Best",
-    "title": "OpenSSH 10.7",
-    "link": "https://www.openssh.org/releasenotes.html",
-    "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 445 # Comments: 114",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260805+00:00"
-   },
-   {
-    "id": "fc4b1a397af4aafa",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:39:41+00:00",
-    "source": "Hacker News — Best",
-    "title": "SomebodyGPT – Humans Replace AI",
-    "link": "https://somebodygpt.com/",
-    "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 359 # Comments: 166",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260808+00:00"
-   },
-   {
-    "id": "b5ded3646b579c03",
-    "date": "2026-12-28",
-    "published": "2026-12-28T12:36:17+00:00",
-    "source": "Hacker News — Best",
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1528 # Comments: 472",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260810+00:00"
-   },
-   {
-    "id": "92a15eaca05aa0cc",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:09:37+00:00",
-    "source": "Hacker News — Best",
-    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-    "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 361 # Comments: 112",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260812+00:00"
-   },
-   {
-    "id": "8a0745947c602665",
-    "date": "2026-12-28",
-    "published": "2026-12-28T11:00:00+00:00",
-    "source": "The a16z Show (podcast)",
-    "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
-    "link": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
-    "summary": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the markets at the time. The conversation also turns to Star Wars, with Mello",
-    "topics": [
-     "ai",
-     "growth"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:52.019312+00:00"
-   },
-   {
-    "id": "8c631c8e7bd1b6e4",
-    "date": "2026-12-28",
-    "published": "2026-12-28T10:49:57+00:00",
-    "source": "Hacker News — Best",
-    "title": "I Give Up on Games",
-    "link": "https://ivysly.com/blog/i-give-up-on-games",
-    "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 434 # Comments: 413",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260815+00:00"
-   },
-   {
-    "id": "00b3e1b238e36753",
-    "date": "2026-12-28",
-    "published": "2026-12-28T09:09:05+00:00",
-    "source": "Hacker News — Best",
-    "title": "U.S. has launched military strike on Cuba",
-    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 883 # Comments: 37",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260817+00:00"
-   },
-   {
-    "id": "174b930821be25d1",
-    "date": "2026-12-28",
-    "published": "2026-12-28T07:39:31+00:00",
-    "source": "Hacker News — Best",
-    "title": "US launches airstrikes on Cuba",
-    "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-    "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 679 # Comments: 1681",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260820+00:00"
-   },
-   {
-    "id": "d026d5f2b16fe363",
-    "date": "2026-12-28",
-    "published": "2026-12-28T07:38:47+00:00",
-    "source": "Hacker News — Best",
-    "title": "I'm Exhausted",
-    "link": "https://news.ycombinator.com/item?id=51083345",
-    "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [
-     "retention"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260822+00:00"
-   },
-   {
-    "id": "5a36439b636153a4",
-    "date": "2026-12-28",
-    "published": "2026-12-28T02:59:06+00:00",
-    "source": "Hacker News — Best",
-    "title": "Writing Leads to Thinking",
-    "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-    "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 777 # Comments: 185",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260825+00:00"
-   },
-   {
-    "id": "522784e822cb5075",
-    "date": "2026-12-28",
-    "published": "2026-12-28T02:37:09+00:00",
-    "source": "Hacker News — Best",
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "link": "https://news.ycombinator.com/item?id=51080871",
-    "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 331 ",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260827+00:00"
-   },
-   {
-    "id": "5837efec41d73713",
-    "date": "2026-12-28",
-    "published": "2026-12-28T02:32:15+00:00",
-    "source": "Hacker News — Best",
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2621 # Comments: 707",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260831+00:00"
-   },
-   {
-    "id": "612274d9094c240e",
-    "date": "2026-12-28",
-    "published": "2026-12-28T00:56:44+00:00",
-    "source": "Hacker News — Best",
-    "title": "M4 Max on Linux: up to 2.8× the battery life",
-    "link": "https://axxzywastaken.github.io/aurora-feed/",
-    "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 733 # Comments: 357",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260832+00:00"
-   },
-   {
-    "id": "594b78570a58d7f8",
-    "date": "2026-12-27",
-    "published": "2026-12-27T23:05:55+00:00",
-    "source": "Hacker News — Best",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 574 # Comments: 413",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:41.260834+00:00"
-   },
-   {
-    "id": "c17a49148f65acef",
-    "date": "2026-12-27",
-    "published": "2026-12-27T18:46:34+00:00",
-    "source": "Hacker News — Best",
-    "title": "New stool test detects 90% of colorectal cancer cases",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 294 # Comments: 105",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481949+00:00"
-   },
-   {
-    "id": "fe36ca785f5ba5a0",
-    "date": "2026-12-27",
-    "published": "2026-12-27T16:51:00+00:00",
-    "source": "Hacker News — Best",
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "link": "http://chunkofcoal.com/posts/gpu-json/",
-    "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 470 # Comments: 89",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481961+00:00"
-   },
-   {
-    "id": "9715a9f88bb04589",
-    "date": "2026-12-27",
-    "published": "2026-12-27T15:05:27+00:00",
-    "source": "Hacker News — Best",
-    "title": "Model_Citizens: 40th Chaos Communication Congress",
-    "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 224 # Comments: 106",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481963+00:00"
-   },
-   {
-    "id": "df8609354b3315e7",
-    "date": "2026-12-27",
-    "published": "2026-12-27T15:02:38+00:00",
-    "source": "Hacker News — Best",
-    "title": "Pulling up the ladder, locking down the future",
-    "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1093 # Comments: 496",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481965+00:00"
-   },
-   {
-    "id": "3c93c85dd4f9a1ff",
-    "date": "2026-12-27",
-    "published": "2026-12-27T13:45:12+00:00",
-    "source": "Hacker News — Best",
-    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "link": "https://tinyapps.org/",
-    "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 338 # Comments: 67",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481966+00:00"
-   },
-   {
-    "id": "2439b5d51133b302",
-    "date": "2026-12-27",
-    "published": "2026-12-27T13:29:24+00:00",
-    "source": "Hacker News — Best",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 356 # Comments: 287",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481967+00:00"
-   },
-   {
-    "id": "9d0eca2e244b6cab",
-    "date": "2026-12-27",
-    "published": "2026-12-27T12:48:39+00:00",
-    "source": "Hacker News — Best",
-    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-    "link": "https://news.ycombinator.com/item?id=51073273",
-    "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an e",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481968+00:00"
-   },
-   {
-    "id": "f3df2abbd9888490",
-    "date": "2026-12-27",
-    "published": "2026-12-27T12:25:25+00:00",
-    "source": "Simon Willison's Weblog",
-    "title": "Publishing Git repos with a static site generator",
-    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-    "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. ",
-    "topics": [
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:54.947379+00:00"
-   },
-   {
-    "id": "c131aa7ec72dd660",
-    "date": "2026-12-27",
-    "published": "2026-12-27T11:54:04+00:00",
-    "source": "Simon Willison's Weblog",
-    "title": "Endings and Beginnings",
-    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
-    "topics": [
-     "ai"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:54.947386+00:00"
-   },
-   {
-    "id": "9544241178bea17a",
-    "date": "2026-12-27",
-    "published": "2026-12-27T11:10:56+00:00",
-    "source": "Hacker News — Best",
-    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-    "link": "https://eprint.iacr.org/2026/3595",
-    "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 356 # Comments: 120",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983460+00:00"
-   },
-   {
-    "id": "eb0e15b1f0669031",
-    "date": "2026-12-27",
-    "published": "2026-12-27T10:48:46+00:00",
-    "source": "Hacker News — Best",
-    "title": "He was one of the world’s most wanted men, so he bought a west African country",
-    "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-    "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 310 # Comments: 164",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481969+00:00"
-   },
-   {
-    "id": "dce70eec8a1d44d5",
-    "date": "2026-12-27",
-    "published": "2026-12-27T10:13:54+00:00",
-    "source": "Hacker News — Best",
-    "title": "Asahi Linux Progress Linux 7.4",
-    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 284 # Comments: 122",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983466+00:00"
-   },
-   {
-    "id": "1f42131e05e11d36",
-    "date": "2026-12-27",
-    "published": "2026-12-27T10:05:56+00:00",
-    "source": "Simon Willison's Weblog",
-    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: th",
-    "topics": [
-     "ai"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:54.947389+00:00"
-   },
-   {
-    "id": "d796101a652659e8",
-    "date": "2026-12-27",
-    "published": "2026-12-27T09:16:39+00:00",
-    "source": "Hacker News — Best",
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "link": "https://www.nippon.com/en/articles/-/58275",
-    "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 344 # Comments: 203",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983469+00:00"
-   },
-   {
-    "id": "60c25ed879a48b9f",
-    "date": "2026-12-27",
-    "published": "2026-12-27T06:48:48+00:00",
-    "source": "Hacker News — Best",
-    "title": "Dav1d 1.6.0 Concorde",
-    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 223 # Comments: 45",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983470+00:00"
-   },
-   {
-    "id": "6e499354eb9df428",
-    "date": "2026-12-27",
-    "published": "2026-12-27T03:47:52+00:00",
-    "source": "Hacker News — Best",
-    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-    "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-    "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 227 # Comments: 455",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481970+00:00"
-   },
-   {
-    "id": "dface7d065af9b54",
-    "date": "2026-12-26",
-    "published": "2026-12-26T23:44:20+00:00",
-    "source": "Latent Space (AINews)",
-    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-    "link": "https://latent.space/p/goodfire-2/",
-    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-    "topics": [
-     "ai"
-    ],
-    "tags": [
-     "dashboard",
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T02:33:10.663978+00:00"
-   },
-   {
-    "id": "707265e7cd694e32",
-    "date": "2026-12-26",
-    "published": "2026-12-26T21:54:54+00:00",
-    "source": "Hacker News — Best",
-    "title": "State of Obsidian 2026",
-    "link": "https://obsidian.md/2026/",
-    "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 221 # Comments: 136",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983472+00:00"
-   },
-   {
-    "id": "a4eac8afee67149f",
-    "date": "2026-12-26",
-    "published": "2026-12-26T20:44:20+00:00",
-    "source": "Hacker News — Best",
-    "title": "UK Pirate Radio – Archive of British pirate radio stations",
-    "link": "https://ukpirateradio.co.uk/",
-    "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 223 # Comments: 78",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983473+00:00"
-   },
-   {
-    "id": "a6001367cfe0bbfe",
-    "date": "2026-12-26",
-    "published": "2026-12-26T20:23:20+00:00",
-    "source": "Hacker News — Best",
-    "title": "C/C++: Faster Than Light Compiler",
-    "link": "https://rysana.com/ftlc",
-    "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 216 # Comments: 175",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:21.481971+00:00"
-   },
-   {
-    "id": "dc29c70000d534f3",
-    "date": "2026-12-26",
-    "published": "2026-12-26T20:01:22+00:00",
-    "source": "Hacker News — Best",
-    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 484 # Comments: 38",
-    "topics": [
-     "ai",
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:22:55.983474+00:00"
-   }
-  ],
   "crypto": [
    {
     "id": "590e9357b0bd7d43",
@@ -2218,698 +2862,6 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-15T16:46:22.325045+00:00"
-   },
-   {
-    "id": "c7c26a4f0da7c6ff",
-    "date": "2026-12-14",
-    "published": "2026-12-14T14:26:23+00:00",
-    "source": "Glassnode Research",
-    "title": "BTC Market Pulse: Week 51",
-    "link": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
-    "summary": "Bitcoin trades near $47k on Monday as the market steadies after the crash. ETF inflows return, but leverage stays thin, capital keeps leaving the network and most supply still sits at a loss.",
-    "topics": [
-     "crypto",
-     "finance"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-15T16:46:22.325075+00:00"
-   },
-   {
-    "id": "dba212d8d452a54b",
-    "date": "2026-12-14",
-    "published": "2026-12-14T13:31:28+00:00",
-    "source": "Ecoinometrics",
-    "title": "Is Bitcoin Cheap Enough to Buy Again?",
-    "link": "https://ecoinometrics.substack.com/p/is-bitcoin-cheap-enough-to-buy-again",
-    "summary": "ETF selling pressure is easing, but the balance of risks still favours patience.",
-    "topics": [
-     "crypto",
-     "macro",
-     "dataviz",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T16:46:21.969917+00:00"
-   }
-  ],
-  "product": [
-   {
-    "id": "0f6381c962e34b74",
-    "date": "2026-12-28",
-    "published": "2026-12-28T16:01:03+00:00",
-    "source": "Lenny's Newsletter",
-    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-    "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-    "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-    "topics": [
-     "product",
-     "growth",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:50.506865+00:00"
-   },
-   {
-    "id": "47c0defb2d50353b",
-    "date": "2026-12-28",
-    "published": "2026-12-28T13:02:52+00:00",
-    "source": "Lenny's Newsletter",
-    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-    "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-    "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
-    "topics": [
-     "product",
-     "growth",
-     "ai"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:50.506878+00:00"
-   },
-   {
-    "id": "bae0dc4be242725b",
-    "date": "2026-12-28",
-    "published": "2026-12-28T06:19:57+00:00",
-    "source": "Product Hunt",
-    "title": "ZigZag",
-    "link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
-    "summary": "Modern tools for machine embroidery Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:50.096171+00:00"
-   },
-   {
-    "id": "18a54fcbaffc1677",
-    "date": "2026-12-27",
-    "published": "2026-12-27T22:42:07+00:00",
-    "source": "Product Hunt",
-    "title": "Grind",
-    "link": "https://www.producthunt.com/products/grind-4",
-    "summary": "A macOS app for managing your beats and loops Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:50.096168+00:00"
-   },
-   {
-    "id": "ea17f8447dd42ce3",
-    "date": "2026-12-27",
-    "published": "2026-12-27T12:51:26+00:00",
-    "source": "Product Hunt",
-    "title": "visiongrep",
-    "link": "https://www.producthunt.com/products/visiongrep",
-    "summary": "grep for images, built for AI agents Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-28T21:29:50.096173+00:00"
-   },
-   {
-    "id": "a12ac58a2a37cc9f",
-    "date": "2026-12-27",
-    "published": "2026-12-27T05:57:05+00:00",
-    "source": "Product Hunt",
-    "title": "Tower of HN",
-    "link": "https://www.producthunt.com/products/tower-of-hn",
-    "summary": "Walk into Hacker News and hear the comments out loud Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790974+00:00"
-   },
-   {
-    "id": "c9e850bdcaa7fdeb",
-    "date": "2026-12-27",
-    "published": "2026-12-27T04:13:34+00:00",
-    "source": "Product Hunt",
-    "title": "Blood Browser",
-    "link": "https://www.producthunt.com/products/blood-browser",
-    "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790981+00:00"
-   },
-   {
-    "id": "7452ec7450737bab",
-    "date": "2026-12-26",
-    "published": "2026-12-26T23:44:00+00:00",
-    "source": "Vercel News",
-    "title": "Auto Routing is now available on AI Gateway",
-    "link": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
-    "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. Y",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T02:33:17.673717+00:00"
-   },
-   {
-    "id": "18b73d79cb82c7bb",
-    "date": "2026-12-26",
-    "published": "2026-12-26T18:48:05+00:00",
-    "source": "SVPG (Marty Cagan)",
-    "title": "2027 – The Year of the Product Model",
-    "link": "https://www.svpg.com/2027-the-year-of-the-product-model/",
-    "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that.",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T02:33:17.540208+00:00"
-   },
-   {
-    "id": "65db0159a29e117c",
-    "date": "2026-12-26",
-    "published": "2026-12-26T18:48:05+00:00",
-    "source": "SVPG (Marty Cagan)",
-    "title": "2027 – The Year of the Product Model",
-    "link": "https://www.svpg.com/year-of-the-product-model/",
-    "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that.",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-28T02:51:25.596335+00:00"
-   },
-   {
-    "id": "69777405d55f7ebd",
-    "date": "2026-12-26",
-    "published": "2026-12-26T18:28:51+00:00",
-    "source": "Product Hunt",
-    "title": "Learning Loop Lab",
-    "link": "https://www.producthunt.com/products/learning-loop-lab",
-    "summary": "AI with moving diagrams Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790980+00:00"
-   },
-   {
-    "id": "a9654f339640b02a",
-    "date": "2026-12-26",
-    "published": "2026-12-26T16:46:28+00:00",
-    "source": "Product Hunt",
-    "title": "whatthefuck.in",
-    "link": "https://www.producthunt.com/products/whatthefuck-in",
-    "summary": "Everyday things, cut in half. A new chart every day. Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790963+00:00"
-   },
-   {
-    "id": "92bcb7cfccfc858b",
-    "date": "2026-12-26",
-    "published": "2026-12-26T16:39:03+00:00",
-    "source": "Product Hunt",
-    "title": "Traversal: Remote Desktop",
-    "link": "https://www.producthunt.com/products/traversal-remote-desktop",
-    "summary": "Remote Desktop for Mac on iPhone Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790970+00:00"
-   },
-   {
-    "id": "64071f99477a8748",
-    "date": "2026-12-26",
-    "published": "2026-12-26T08:41:59+00:00",
-    "source": "Product Hunt",
-    "title": "Reverse API Engineer",
-    "link": "https://www.producthunt.com/products/reverse-api-engineer",
-    "summary": "Turn websites into typed API clients Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790975+00:00"
-   },
-   {
-    "id": "278b46be597019ac",
-    "date": "2026-12-26",
-    "published": "2026-12-26T08:41:55+00:00",
-    "source": "Product Hunt",
-    "title": "T3 Code v0.1.18",
-    "link": "https://www.producthunt.com/products/t3-code",
-    "summary": "Run all your coding agents from one open source app Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790978+00:00"
-   },
-   {
-    "id": "5a57d4c1fa06bb70",
-    "date": "2026-12-26",
-    "published": "2026-12-26T08:33:41+00:00",
-    "source": "Product Hunt",
-    "title": "KineForge Walker",
-    "link": "https://www.producthunt.com/products/kineforge-walker",
-    "summary": "Watch a small robot learn to walk, live in your browser Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790977+00:00"
-   },
-   {
-    "id": "36d32a9286bb2200",
-    "date": "2026-12-26",
-    "published": "2026-12-26T08:17:42+00:00",
-    "source": "Product Hunt",
-    "title": "ElevenLabs Voice Design v4",
-    "link": "https://www.producthunt.com/products/elevenlabs-academy",
-    "summary": "Create realistic AI voices from a simple text description Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-27T17:23:02.790972+00:00"
-   },
-   {
-    "id": "9eeab51075caeb85",
-    "date": "2026-12-25",
-    "published": "2026-12-25T19:48:52+00:00",
-    "source": "Product Hunt",
-    "title": "Google Stitch Skills",
-    "link": "https://www.producthunt.com/products/stitch-by-google",
-    "summary": "Give AI coding agents the power of Google Stitch Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-26T16:52:05.437791+00:00"
-   },
-   {
-    "id": "bafa0df746f36d12",
-    "date": "2026-12-25",
-    "published": "2026-12-25T12:39:59+00:00",
-    "source": "Product Hunt",
-    "title": "Google Flow Agent",
-    "link": "https://www.producthunt.com/products/google-flow",
-    "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-26T16:52:05.437776+00:00"
-   },
-   {
-    "id": "e5615f90579a03ed",
-    "date": "2026-12-25",
-    "published": "2026-12-25T04:18:39+00:00",
-    "source": "Product Hunt",
-    "title": "SolidCraft",
-    "link": "https://www.producthunt.com/products/solidcraft",
-    "summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-26T16:52:05.437787+00:00"
-   },
-   {
-    "id": "1cf72133ba84345a",
-    "date": "2026-12-25",
-    "published": "2026-12-25T03:25:06+00:00",
-    "source": "Product Hunt",
-    "title": "Neutrino-2",
-    "link": "https://www.producthunt.com/products/neutrino-2",
-    "summary": "Frontier 26B reasoning in 4.8GB Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773043+00:00"
-   },
-   {
-    "id": "564926b7cd41e303",
-    "date": "2026-12-25",
-    "published": "2026-12-25T00:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Kimi K3.2 Flash now available on AI Gateway",
-    "link": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic task",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-26T02:58:05.941540+00:00"
-   },
-   {
-    "id": "2d725f06b741e5f1",
-    "date": "2026-12-24",
-    "published": "2026-12-24T21:16:34+00:00",
-    "source": "Product Hunt",
-    "title": "Hey Mint",
-    "link": "https://www.producthunt.com/products/hey-mint",
-    "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773037+00:00"
-   },
-   {
-    "id": "3aefe50d305baad0",
-    "date": "2026-12-24",
-    "published": "2026-12-24T20:38:35+00:00",
-    "source": "Product Growth (Aakash Gupta)",
-    "title": "The Ultimate Guide to Managing a Team of Agents",
-    "link": "https://www.news.aakashg.com/p/grok-bot-for-pms",
-    "summary": "Which AI agents a PM should set up first, three learning loops that improve them every week, and Claude Code vs Grok Bot vs Hermes.",
-    "topics": [
-     "product",
-     "ai",
-     "growth"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-25T03:03:44.582478+00:00"
-   },
-   {
-    "id": "3be47f65739a647b",
-    "date": "2026-12-24",
-    "published": "2026-12-24T19:00:00+00:00",
-    "source": "Vercel News",
-    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-    "link": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-    "summary": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It s",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product",
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-25T03:03:44.488832+00:00"
-   },
-   {
-    "id": "e7c195b2292efbb2",
-    "date": "2026-12-24",
-    "published": "2026-12-24T16:59:58+00:00",
-    "source": "Product Hunt",
-    "title": "Bun 1.5",
-    "link": "https://www.producthunt.com/products/bun-4",
-    "summary": "Compile TypeScript and JavaScript to native executables Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773041+00:00"
-   },
-   {
-    "id": "a8f70a3441ee6465",
-    "date": "2026-12-24",
-    "published": "2026-12-24T16:55:54+00:00",
-    "source": "Product Hunt",
-    "title": "Comilla",
-    "link": "https://www.producthunt.com/products/comilla",
-    "summary": "Type on your Mac by moving your lips, no microphone Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773029+00:00"
-   },
-   {
-    "id": "bf1258f62bedd9af",
-    "date": "2026-12-24",
-    "published": "2026-12-24T16:22:47+00:00",
-    "source": "Product Hunt",
-    "title": "Vercel Drives",
-    "link": "https://www.producthunt.com/products/vercel",
-    "summary": "Persistent file storage for AI agents without a sandbox Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773033+00:00"
-   },
-   {
-    "id": "586b9164d5212297",
-    "date": "2026-12-24",
-    "published": "2026-12-24T13:52:45+00:00",
-    "source": "Product Hunt",
-    "title": "Apps in ElevenCreative",
-    "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-    "summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-25T17:44:13.773026+00:00"
-   },
-   {
-    "id": "fe61e45470026526",
-    "date": "2026-12-24",
-    "published": "2026-12-24T07:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Nitro v3 on Vercel",
-    "link": "https://vercel.com/blog/nitro-v3-on-vercel",
-    "summary": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its ent",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product",
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-25T03:03:44.488842+00:00"
-   },
-   {
-    "id": "63011f7c0b016dc7",
-    "date": "2026-12-24",
-    "published": "2026-12-24T07:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Building vgpu, a WebGPU library designed by and for agents",
-    "link": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-    "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team had",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-25T03:03:44.488844+00:00"
-   },
-   {
-    "id": "3e57cbc7361c31b1",
-    "date": "2026-12-24",
-    "published": "2026-12-24T05:00:00+00:00",
-    "source": "Vercel News",
-    "title": "Monitor delivery health for Vercel Drains",
-    "link": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
-    "summary": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain stat",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:21.550641+00:00"
-   },
-   {
-    "id": "c48e56b57fab5bed",
-    "date": "2026-12-24",
-    "published": "2026-12-24T03:10:34+00:00",
-    "source": "Product Hunt",
-    "title": "Skylight",
-    "link": "https://www.producthunt.com/products/skylight-5",
-    "summary": "The best open source dynamic island for Windows, Mac & Linux Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ux"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047890+00:00"
-   },
-   {
-    "id": "fb93d2a84feb387e",
-    "date": "2026-12-24",
-    "published": "2026-12-24T01:44:01+00:00",
-    "source": "Product Hunt",
-    "title": "PlainReq",
-    "link": "https://www.producthunt.com/products/plainreq",
-    "summary": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047899+00:00"
-   },
-   {
-    "id": "c1e453e57e1d1517",
-    "date": "2026-12-23",
-    "published": "2026-12-23T20:52:00+00:00",
-    "source": "Vercel News",
-    "title": "Vercel Drives are now accessible without a Sandbox",
-    "link": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
-    "summary": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directori",
-    "topics": [
-     "product",
-     "design"
-    ],
-    "tags": [
-     "ai-product",
-     "data"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-24T03:14:22.468036+00:00"
-   },
-   {
-    "id": "4314e036ac00a49d",
-    "date": "2026-12-23",
-    "published": "2026-12-23T20:16:52+00:00",
-    "source": "Product Hunt",
-    "title": "Fastdive",
-    "link": "https://www.producthunt.com/products/fastdive",
-    "summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047879+00:00"
-   },
-   {
-    "id": "e2074555f79dd4e3",
-    "date": "2026-12-23",
-    "published": "2026-12-23T20:02:40+00:00",
-    "source": "Product Hunt",
-    "title": "Clips Collect",
-    "link": "https://www.producthunt.com/products/clips-collect",
-    "summary": "Chord diagrams that sync to your guitar videos Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047898+00:00"
-   },
-   {
-    "id": "42769fb9c785bfb5",
-    "date": "2026-12-23",
-    "published": "2026-12-23T18:20:09+00:00",
-    "source": "Product Hunt",
-    "title": "Railway Express",
-    "link": "https://www.producthunt.com/products/railway-2",
-    "summary": "Give every coding agent its own copy of your cloud stack Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [
-     "ai-product"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047901+00:00"
-   },
-   {
-    "id": "6e146e00c52c5132",
-    "date": "2026-12-23",
-    "published": "2026-12-23T18:16:17+00:00",
-    "source": "Product Hunt",
-    "title": "Stream My Drone",
-    "link": "https://www.producthunt.com/products/dji-live-bridge",
-    "summary": "Live stream your DJI drone from your phone, no computer Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047893+00:00"
-   },
-   {
-    "id": "b7ce2e62baceab4d",
-    "date": "2026-12-23",
-    "published": "2026-12-23T18:15:22+00:00",
-    "source": "Product Hunt",
-    "title": "Flights by The Weather Channel",
-    "link": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-    "summary": "Know why your flight is late, not only that it is Discussion | Link",
-    "topics": [
-     "product"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-24T17:43:20.047892+00:00"
    }
   ],
   "macro": [
@@ -3194,88 +3146,6 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-15T16:46:25.497996+00:00"
-   },
-   {
-    "id": "c3c8ea6c7d990721",
-    "date": "2026-12-14",
-    "published": "2026-12-14T16:52:40+00:00",
-    "source": "CalculatedRisk Newsletter",
-    "title": "Part 1: Current State of the Housing Market; Overview for mid-December 2026",
-    "link": "https://calculatedrisk.substack.com/p/part-1-current-state-of-the-housing-fb3",
-    "summary": "This 2-part overview for mid-December provides a snapshot of the current housing market.",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T16:46:25.317098+00:00"
-   },
-   {
-    "id": "ae62735cb1626acb",
-    "date": "2026-12-14",
-    "published": "2026-12-14T14:00:00+00:00",
-    "source": "FRED Blog",
-    "title": "FOMC Summary of Economic Projections, December 2026",
-    "link": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
-    "summary": "",
-    "topics": [
-     "macro",
-     "dataviz",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-12T04:11:20.727762+00:00"
-   },
-   {
-    "id": "177a18ba5fa5222b",
-    "date": "2026-12-14",
-    "published": "2026-12-14T13:35:38+00:00",
-    "source": "CalculatedRisk Newsletter",
-    "title": "The \"Home ATM\" Somewhat Open in Q3",
-    "link": "https://calculatedrisk.substack.com/p/the-home-atm-somewhat-open-in-q3",
-    "summary": "Total Mortgage Equity Withdrawal (MEW) was Positive in Q3",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T16:46:25.317100+00:00"
-   },
-   {
-    "id": "ff09ed8a87278461",
-    "date": "2026-12-14",
-    "published": "2026-12-14T12:00:00+00:00",
-    "source": "Liberty Street Economics (NY Fed)",
-    "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
-    "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/",
-    "summary": "Policymakers face a difficult challenge: aligning insurance premiums more closely with risk without reducing coverage, particularly for lower-income households. In late 2021 and early 2022, the Federal Emergency Management Agency (FEMA), which administers the National Flood Insurance Program (NFIP),",
-    "topics": [
-     "macro",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T08:38:54.090448+00:00"
-   },
-   {
-    "id": "3577a3eb722b2639",
-    "date": "2026-12-14",
-    "published": "2026-12-14T00:00:00+00:00",
-    "source": "BIS Working Papers",
-    "title": "When a tariff announcement is not a trade shock: evidence from FX trading around the “Liberation Day”",
-    "link": "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
-    "summary": "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether the differences in trading patterns can tell us about the nature of the shock.",
-    "topics": [
-     "macro",
-     "crypto",
-     "finance"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T08:38:48.386176+00:00"
    }
   ],
   "ux": [
@@ -4415,72 +4285,6 @@
     "tags": [],
     "lang": "en",
     "first_seen": "2026-12-15T08:38:45.756371+00:00"
-   },
-   {
-    "id": "0de3cdc64709527e",
-    "date": "2026-12-14",
-    "published": "2026-12-14T16:50:50+00:00",
-    "source": "FT Alphaville",
-    "title": "And the FTAV charts quiz winner is…",
-    "link": "https://www.ft.com/content/8a77506c-ced9-4385-a8e7-3e492a4861af",
-    "summary": "Capped up",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [
-     "dashboard"
-    ],
-    "lang": "en",
-    "first_seen": "2026-12-15T08:38:45.756374+00:00"
-   },
-   {
-    "id": "03e9a31ec169c990",
-    "date": "2026-12-14",
-    "published": "2026-12-14T12:26:06+00:00",
-    "source": "FT Alphaville",
-    "title": "The secretive founder of Temu plans share sale: why now?",
-    "link": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
-    "summary": "Chop like a billionaire",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-15T08:38:45.756376+00:00"
-   },
-   {
-    "id": "bd1330a9c1de04ef",
-    "date": "2026-12-14",
-    "published": "2026-12-14T07:18:30+00:00",
-    "source": "FT Alphaville",
-    "title": "FTAV’s further reading",
-    "link": "https://www.ft.com/content/41eb4a18-cb79-4dc7-92c6-528b5de2dd66",
-    "summary": "Outlooks; slop; Blackstone; encryption; books; homes; Renoir; gilets; politicians; cats",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-14T10:42:48.866050+00:00"
-   },
-   {
-    "id": "faa4d286c868b2ed",
-    "date": "2026-12-14",
-    "published": "2026-12-14T06:00:10+00:00",
-    "source": "FT Alphaville",
-    "title": "Hyperscaler valuations are not OK",
-    "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
-    "summary": "The depreciation illusion that suppresses big-tech’s PE ratios",
-    "topics": [
-     "finance",
-     "macro"
-    ],
-    "tags": [],
-    "lang": "en",
-    "first_seen": "2026-12-14T10:42:48.866064+00:00"
    }
   ],
   "design": [
@@ -4573,14 +4377,14 @@
   ]
  },
  "tag_counts": {
-  "ai-product": 398,
-  "ux": 170,
-  "finance-product": 159,
+  "ai-product": 367,
+  "ux": 165,
+  "finance-product": 149,
   "growth": 122,
-  "data": 76,
-  "forecasting": 35,
+  "data": 71,
+  "forecasting": 34,
   "notification": 29,
-  "dashboard": 26,
+  "dashboard": 22,
   "retention": 21,
   "onboarding": 10
  },
