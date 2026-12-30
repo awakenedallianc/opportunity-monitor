@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T18:50:06.572063+00:00",
+ "generated_at": "2026-12-30T03:31:16.997848+00:00",
  "sources": 65,
  "ok": 57,
- "new_items": 114,
- "duration_s": 9.5,
+ "new_items": 63,
+ "duration_s": 14.0,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 28,
-   "last_item": "2026-12-29",
+   "new": 24,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -82,7 +82,7 @@
    "feed_url": "https://www.bridgewater.com/research-and-insights.rss",
    "ok": true,
    "items": 5,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -145,7 +145,7 @@
    "feed_url": "https://www.ft.com/visual-and-data-journalism?format=rss",
    "ok": true,
    "items": 25,
-   "new": 8,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -163,7 +163,7 @@
    "feed_url": "https://research.glassnode.com/rss/",
    "ok": true,
    "items": 15,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -181,7 +181,7 @@
    "feed_url": "https://blog.google/technology/ai/rss/",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -199,7 +199,7 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 8,
+   "new": 5,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -208,8 +208,8 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 7,
-   "last_item": "2026-12-29",
+   "new": 4,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -298,8 +298,8 @@
    "feed_url": "https://www.news.aakashg.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-28",
+   "new": 1,
+   "last_item": "2026-12-29",
    "error": null
   },
   {
@@ -307,7 +307,7 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 20,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -325,7 +325,7 @@
    "feed_url": "http://feeds.feedburner.com/Quantocracy",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -343,8 +343,8 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 0,
-   "last_item": "2026-12-27",
+   "new": 3,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -352,7 +352,7 @@
    "feed_url": "https://www.smashingmagazine.com/feed/",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -421,7 +421,7 @@
   },
   {
    "name": "The Pudding",
-   "feed_url": "https://pudding.cool/rss.xml",
+   "feed_url": "https://pudding.cool/feed/index.xml",
    "ok": true,
    "items": 20,
    "new": 0,
@@ -430,7 +430,7 @@
   },
   {
    "name": "The Pudding",
-   "feed_url": "https://pudding.cool/feed/index.xml",
+   "feed_url": "https://pudding.cool/rss.xml",
    "ok": true,
    "items": 20,
    "new": 0,
@@ -442,7 +442,7 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -451,7 +451,7 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 2,
+   "new": 1,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -469,7 +469,7 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 4,
+   "new": 2,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -487,8 +487,8 @@
    "feed_url": "https://www.woshipm.com/feed",
    "ok": true,
    "items": 15,
-   "new": 14,
-   "last_item": "2026-12-29",
+   "new": 15,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -497,7 +497,7 @@
    "ok": true,
    "items": 10,
    "new": 2,
-   "last_item": "2026-12-29",
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -505,8 +505,8 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 5,
-   "last_item": "2026-12-29",
+   "new": 4,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -514,7 +514,7 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 7,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
