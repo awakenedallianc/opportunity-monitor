@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T03:31:16.997848+00:00",
+ "generated_at": "2026-12-30T18:26:53.794970+00:00",
  "sources": 65,
- "ok": 57,
- "new_items": 63,
- "duration_s": 14.0,
+ "ok": 58,
+ "new_items": 133,
+ "duration_s": 7.5,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 24,
+   "new": 22,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -145,8 +145,8 @@
    "feed_url": "https://www.ft.com/visual-and-data-journalism?format=rss",
    "ok": true,
    "items": 25,
-   "new": 0,
-   "last_item": "2026-12-29",
+   "new": 2,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -154,8 +154,8 @@
    "feed_url": "https://flowingdata.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 1,
-   "last_item": "2026-12-29",
+   "new": 3,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -199,8 +199,8 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 5,
-   "last_item": "2026-12-29",
+   "new": 11,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -208,7 +208,7 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 4,
+   "new": 9,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "items": 20,
    "new": 1,
-   "last_item": "2026-12-29",
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -262,8 +262,8 @@
    "feed_url": "https://nightingaledvs.com/feed/",
    "ok": true,
    "items": 12,
-   "new": 0,
-   "last_item": "2026-12-22",
+   "new": 1,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -298,7 +298,7 @@
    "feed_url": "https://www.news.aakashg.com/feed",
    "ok": true,
    "items": 20,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -307,8 +307,8 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 0,
-   "last_item": "2026-12-29",
+   "new": 17,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -343,7 +343,7 @@
    "feed_url": "https://simonwillison.net/atom/everything/",
    "ok": true,
    "items": 30,
-   "new": 3,
+   "new": 1,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -406,8 +406,8 @@
    "feed_url": "https://newsletter.pragmaticengineer.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-23",
+   "new": 1,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -421,7 +421,7 @@
   },
   {
    "name": "The Pudding",
-   "feed_url": "https://pudding.cool/feed/index.xml",
+   "feed_url": "https://pudding.cool/rss.xml",
    "ok": true,
    "items": 20,
    "new": 0,
@@ -430,7 +430,7 @@
   },
   {
    "name": "The Pudding",
-   "feed_url": "https://pudding.cool/rss.xml",
+   "feed_url": "https://pudding.cool/feed/index.xml",
    "ok": true,
    "items": 20,
    "new": 0,
@@ -442,8 +442,8 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 0,
-   "last_item": "2026-12-29",
+   "new": 1,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -451,7 +451,7 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-29",
    "error": null
   },
@@ -469,8 +469,8 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 2,
-   "last_item": "2026-12-29",
+   "new": 4,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -496,7 +496,16 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 2,
+   "new": 3,
+   "last_item": "2026-12-30",
+   "error": null
+  },
+  {
+   "name": "极客公园",
+   "feed_url": "https://www.geekpark.net/rss",
+   "ok": true,
+   "items": 30,
+   "new": 30,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -505,7 +514,7 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 4,
+   "new": 2,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -514,8 +523,8 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-29",
+   "new": 10,
+   "last_item": "2026-12-30",
    "error": null
   },
   {
@@ -580,15 +589,6 @@
    "new": 0,
    "last_item": null,
    "error": "403 Client Error: Forbidden for url: https://themacrocompass.substack.com/feed"
-  },
-  {
-   "name": "极客公园",
-   "feed_url": "https://www.geekpark.net/rss",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "last_item": null,
-   "error": "403 Client Error: Forbidden for url: https://www.geekpark.net/rss"
   }
  ]
 }
