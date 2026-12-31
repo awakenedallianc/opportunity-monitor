@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T03:42:26.993150+00:00",
+ "generated_at": "2026-12-31T18:43:56.919472+00:00",
  "sources": 65,
  "ok": 58,
- "new_items": 67,
- "duration_s": 32.1,
+ "new_items": 108,
+ "duration_s": 14.4,
  "status": [
   {
    "name": "36氪",
    "feed_url": "https://www.36kr.com/feed",
    "ok": true,
    "items": 30,
-   "new": 23,
+   "new": 27,
    "last_item": "2026-12-31",
    "error": null
   },
@@ -99,18 +99,18 @@
    "name": "Datawrapper Blog",
    "feed_url": "https://blog.datawrapper.de/feed/",
    "ok": true,
-   "items": 1105,
-   "new": 0,
-   "last_item": "2026-12-24",
+   "items": 1106,
+   "new": 1,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
    "name": "Datawrapper Blog",
    "feed_url": "https://www.datawrapper.de/blog/feed/",
    "ok": true,
-   "items": 1105,
+   "items": 1106,
    "new": 0,
-   "last_item": "2026-12-24",
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -154,8 +154,8 @@
    "feed_url": "https://flowingdata.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-30",
+   "new": 2,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -199,8 +199,8 @@
    "feed_url": "https://hnrss.org/best",
    "ok": true,
    "items": 30,
-   "new": 12,
-   "last_item": "2026-12-30",
+   "new": 13,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -208,7 +208,7 @@
    "feed_url": "https://www.infoq.cn/feed",
    "ok": true,
    "items": 20,
-   "new": 5,
+   "new": 14,
    "last_item": "2026-12-31",
    "error": null
   },
@@ -227,7 +227,7 @@
    "ok": true,
    "items": 20,
    "new": 1,
-   "last_item": "2026-12-30",
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -298,7 +298,7 @@
    "feed_url": "https://www.news.aakashg.com/feed",
    "ok": true,
    "items": 20,
-   "new": 2,
+   "new": 0,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -307,8 +307,8 @@
    "feed_url": "https://www.producthunt.com/feed",
    "ok": true,
    "items": 50,
-   "new": 0,
-   "last_item": "2026-12-30",
+   "new": 3,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -379,7 +379,7 @@
    "feed_url": "https://www.economist.com/graphic-detail/rss.xml",
    "ok": true,
    "items": 300,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -397,8 +397,8 @@
    "feed_url": "https://news.polymarket.com/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-18",
+   "new": 1,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -415,8 +415,8 @@
    "feed_url": "https://www.productcompass.pm/feed",
    "ok": true,
    "items": 20,
-   "new": 0,
-   "last_item": "2026-12-22",
+   "new": 1,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -442,8 +442,8 @@
    "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
    "ok": true,
    "items": 1000,
-   "new": 0,
-   "last_item": "2026-12-30",
+   "new": 1,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -451,8 +451,8 @@
    "feed_url": "https://uxdesign.cc/feed",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-29",
+   "new": 4,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -460,7 +460,7 @@
    "feed_url": "https://vercel.com/atom",
    "ok": true,
    "items": 100,
-   "new": 1,
+   "new": 0,
    "last_item": "2026-12-30",
    "error": null
   },
@@ -469,8 +469,8 @@
    "feed_url": "https://www.visualcapitalist.com/feed/",
    "ok": true,
    "items": 10,
-   "new": 0,
-   "last_item": "2026-12-30",
+   "new": 4,
+   "last_item": "2026-12-31",
    "error": null
   },
   {
@@ -496,7 +496,7 @@
    "feed_url": "https://sspai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 3,
    "last_item": "2026-12-31",
    "error": null
   },
@@ -514,7 +514,7 @@
    "feed_url": "https://www.ifanr.com/feed",
    "ok": true,
    "items": 20,
-   "new": 4,
+   "new": 9,
    "last_item": "2026-12-31",
    "error": null
   },
@@ -523,7 +523,7 @@
    "feed_url": "https://www.qbitai.com/feed",
    "ok": true,
    "items": 10,
-   "new": 1,
+   "new": 8,
    "last_item": "2026-12-31",
    "error": null
   },
